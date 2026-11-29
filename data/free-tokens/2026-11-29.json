@@ -1,10 +1,10 @@
 {
   "meta": {
-    "sourceUpdatedAt": "2026-11-29 09:06",
-    "syncedAt": "2026-11-29T02:30:13.195Z",
-    "fetchedAt": "2026-11-29T02:30:13.195Z",
+    "sourceUpdatedAt": "2026-11-29 12:03",
+    "syncedAt": "2026-11-29T09:27:23.174Z",
+    "fetchedAt": "2026-11-29T09:27:23.174Z",
     "conversionRule": "valueCny 取自「能领多少」中的 ≈¥N / ¥N（人民币元）；标注「不折钱」或无法折算时为 null",
-    "etag": "W/\"free-tokens-1800-md-ef337b5ac7f2f007\"",
+    "etag": "W/\"free-tokens-1800-md-6b2d6b8b06f23b2e\"",
     "totalItems": 69
   },
   "sections": [
@@ -612,7 +612,7 @@
           ],
           "validity": null,
           "deadline": "2026-11-29 23:59（北京时间）",
-          "verifiedAt": "2026-11-27 22:03（北京时间）",
+          "verifiedAt": "2026-11-29 12:03（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://autoclaw.zhipuai.cn/blog/news/M11W4/",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/autoclaw.zhipuai.cn.png"
