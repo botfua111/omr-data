@@ -1,17 +1,17 @@
 {
   "meta": {
-    "sourceUpdatedAt": "2026-11-29 12:03",
-    "syncedAt": "2026-11-29T09:27:23.174Z",
-    "fetchedAt": "2026-11-29T09:27:23.174Z",
+    "sourceUpdatedAt": "2026-11-30 09:03",
+    "syncedAt": "2026-11-30T02:30:12.890Z",
+    "fetchedAt": "2026-11-30T02:30:12.890Z",
     "conversionRule": "valueCny 取自「能领多少」中的 ≈¥N / ¥N（人民币元）；标注「不折钱」或无法折算时为 null",
-    "etag": "W/\"free-tokens-1800-md-6b2d6b8b06f23b2e\"",
-    "totalItems": 69
+    "etag": "W/\"free-tokens-1800-md-dd6d44b98e4d0ad8\"",
+    "totalItems": 67
   },
   "sections": [
     {
       "key": "daily",
       "name": "每天都能领",
-      "declaredCount": 15,
+      "declaredCount": 14,
       "items": [
         {
           "id": "6fa7915f4b",
@@ -54,27 +54,6 @@
           "logo": null
         },
         {
-          "id": "959e780cb9",
-          "title": "华为果办 OfficeAce 免费版每日登录送 50 积分",
-          "provider": "华为云 OfficeAce",
-          "amountText": "50 积分（每天 · 暂无适用的积分单独售价，暂不折价）",
-          "amountNote": "每天 · 暂无适用的积分单独售价，暂不折价",
-          "valueCny": null,
-          "howTo": "个人体验版用户登录并使用果办 OfficeAce 客户端或微信小程序，每天赠送 50 积分。积分可用于在果办中调用平台预置模型。",
-          "scope": "果办平台预置模型，如 GLM-5.2",
-          "tags": [
-            "限产品内使用",
-            "客户端或微信小程序",
-            "限时活动"
-          ],
-          "validity": "当日有效",
-          "deadline": null,
-          "verifiedAt": "2026-11-18 09:04（北京时间）",
-          "verifiedSource": "官方页面",
-          "claimUrl": "https://activity.huaweicloud.com/officeace.html#section-3",
-          "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/activity.huaweicloud.com.png"
-        },
-        {
           "id": "8c7b1e0188",
           "title": "华为码道 Skill 创新赛每日签到领 100 积分",
           "provider": "华为云码道",
@@ -92,7 +71,7 @@
           ],
           "validity": "积分有效至 12 月 26 日 23:59:59",
           "deadline": "2026-12-05 23:59（北京时间）",
-          "verifiedAt": "2026-11-26 09:03（北京时间）",
+          "verifiedAt": "2026-11-29 22:05（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://support.huaweicloud.com/offers-codeartsagent/codeartsagent_offers_0008.html",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/support.huaweicloud.com.png"
@@ -113,7 +92,7 @@
           ],
           "validity": "当日领取当日有效",
           "deadline": "2026-12-31 23:59（北京时间）",
-          "verifiedAt": "2026-11-28 15:02（北京时间）",
+          "verifiedAt": "2026-11-29 22:04（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://support.huaweicloud.com/offers-codeartsagent/codeartsagent_offers_0004.html",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/support.huaweicloud.com.png"
@@ -194,7 +173,7 @@
           ],
           "validity": "每天北京时间 8 点重置，不累积",
           "deadline": null,
-          "verifiedAt": "2026-11-22 22:04（北京时间）",
+          "verifiedAt": "2026-11-29 22:02（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://developers.cloudflare.com/workers-ai/platform/pricing/",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/developers.cloudflare.com.png"
@@ -355,7 +334,7 @@
     {
       "key": "monthly",
       "name": "每月都能领",
-      "declaredCount": 9,
+      "declaredCount": 8,
       "items": [
         {
           "id": "beb6e6d565",
@@ -374,7 +353,7 @@
           ],
           "validity": "每月刷新，不结转",
           "deadline": null,
-          "verifiedAt": "2026-11-22 22:04（北京时间）",
+          "verifiedAt": "2026-11-29 22:04（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://www.rime.ai/pricing",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/www.rime.ai.png"
@@ -504,28 +483,6 @@
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/elevenlabs.io.png"
         },
         {
-          "id": "7b0d9bfed3",
-          "title": "MobileClaw 每月登录领 1000 万 Token",
-          "provider": "移动云 MobileClaw",
-          "amountText": "1000 万 Token（每月 · 仅限产品内使用，不按 API 官方价折价）",
-          "amountNote": "每月 · 仅限产品内使用，不按 API 官方价折价",
-          "valueCny": null,
-          "howTo": "完成移动云账号实名认证后，在 MobileClaw 电脑客户端登录领取，每个账号每月限领一次，11 月和 12 月共可领两次。额度用于免费体验模型，先到期的额度优先抵扣。",
-          "scope": "MobileClaw 免费体验模型，如 DeepSeek V4.1 Flash、GLM-5.3-Flash；仅产品内使用；GLM-5.3 Flash",
-          "tags": [
-            "要实名",
-            "限产品内使用",
-            "仅电脑端",
-            "呼和浩特资源池"
-          ],
-          "validity": "每次领取后 30 天有效，过期清零",
-          "deadline": "2026-12-31 23:59（北京时间）",
-          "verifiedAt": "2026-11-19 22:07（北京时间）",
-          "verifiedSource": "官方页面",
-          "claimUrl": "https://ecloud.10086.cn/mobilecloud/act/2026-double11",
-          "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/ecloud.10086.cn.png"
-        },
-        {
           "id": "5f8379ea36",
           "title": "TRAE 国内版每月 500 积分",
           "provider": "字节 TRAE",
@@ -540,7 +497,7 @@
           ],
           "validity": "当月有效",
           "deadline": null,
-          "verifiedAt": "2026-11-22 22:10（北京时间）",
+          "verifiedAt": "2026-11-29 22:04（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://www.trae.cn/pricing",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/www.trae.cn.png"
@@ -566,7 +523,7 @@
           ],
           "validity": "到账后 1 个月",
           "deadline": "2026-11-30 23:59（北京时间）",
-          "verifiedAt": "2026-11-26 22:03（北京时间）",
+          "verifiedAt": "2026-11-29 22:05（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://cloud.baidu.com/doc/qianfan/index.html",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/cloud.baidu.com.png"
@@ -593,29 +550,6 @@
           "verifiedSource": "官方页面",
           "claimUrl": "https://support.huaweicloud.com/offers-codeartsagent/codeartsagent_offers_0008.html",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/support.huaweicloud.com.png"
-        },
-        {
-          "id": "5fd1a07ba0",
-          "title": "智谱 AutoClaw 国内版本周登录领 1 万积分",
-          "provider": "智谱 AutoClaw",
-          "amountText": "1 万 积分（暂无适用的积分单独售价，暂不折价）",
-          "amountNote": "暂无适用的积分单独售价，暂不折价",
-          "valueCny": null,
-          "howTo": "活动期间使用手机号登录 AutoClaw 国内版桌面客户端，每个账号可领一次。1 万积分相当于官方所称的 1 亿 Tokens，仅在客户端内调用内置模型时使用；自接模型接口另计费。",
-          "scope": "AutoClaw 内置 GLM 模型，如 GLM-5.3、GLM-5.3-Flash、GLM-5-Turbo、GLM-5V-Turbo 及 Auto 模式",
-          "tags": [
-            "要实名",
-            "限产品内使用",
-            "仅电脑端",
-            "国内版账号",
-            "每账号一次"
-          ],
-          "validity": null,
-          "deadline": "2026-11-29 23:59（北京时间）",
-          "verifiedAt": "2026-11-29 12:03（北京时间）",
-          "verifiedSource": "官方页面",
-          "claimUrl": "https://autoclaw.zhipuai.cn/blog/news/M11W4/",
-          "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/autoclaw.zhipuai.cn.png"
         },
         {
           "id": "f153933410",
@@ -718,7 +652,7 @@
           ],
           "validity": null,
           "deadline": "2026-12-01 00:00（北京时间）",
-          "verifiedAt": "2026-11-25 22:02（北京时间）",
+          "verifiedAt": "2026-11-29 22:04（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://docs.qoder.com/zh/events/hungerg-free",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/docs.qoder.com.png"
@@ -741,7 +675,7 @@
           ],
           "validity": null,
           "deadline": "2026-12-01 00:00（北京时间）",
-          "verifiedAt": "2026-11-26 09:03（北京时间）",
+          "verifiedAt": "2026-11-29 18:01（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://docs.qoder.cn/events/hungerg-free",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/docs.qoder.cn.png"
@@ -763,10 +697,10 @@
           ],
           "validity": null,
           "deadline": "2026-11-30 23:59（北京时间）",
-          "verifiedAt": "2026-11-25 22:05（北京时间）",
+          "verifiedAt": "2026-11-29 22:04（北京时间）",
           "verifiedSource": "官方页面",
-          "claimUrl": "https://hunyuan.tencent.com/research/100145?langVersion=zh",
-          "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/hunyuan.tencent.com.png"
+          "claimUrl": "https://www.tencent.com/zh-cn/tencent-launches-hy4-flash-to-power-high-speed-cost-efficient-ai-deployment-for-everyday-workflows/",
+          "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/www.tencent.com.png"
         },
         {
           "id": "19631f9e79",
@@ -783,7 +717,7 @@
           ],
           "validity": "有效期以账户显示的剩余天数为准",
           "deadline": null,
-          "verifiedAt": "2026-11-22 22:08（北京时间）",
+          "verifiedAt": "2026-11-29 22:04（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://support.telnyx.com/en/articles/14327893-telnyx-pretrial-accounts",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/support.telnyx.com.png"
@@ -997,6 +931,25 @@
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/www.sina.cn.png"
         },
         {
+          "id": "d2e6b44f41",
+          "title": "华为云码道新用户送 300 积分",
+          "provider": "华为云码道",
+          "amountText": "300 积分（暂无适用的积分单独售价，暂不折价）",
+          "amountNote": "暂无适用的积分单独售价，暂不折价",
+          "valueCny": null,
+          "howTo": "新用户注册华为云码道代码智能体后获得 300 积分。个人体验版的活动积分用完后，模型调用会停止。",
+          "scope": "码道内置模型，如 Kimi K3.1 Pro、GLM-5.3-Flash、DeepSeek V4.1 Flash",
+          "tags": [
+            "限产品内使用"
+          ],
+          "validity": "自发放之日起 30 天内有效",
+          "deadline": "2026-12-31 00:00（北京时间）",
+          "verifiedAt": "2026-11-29 22:03（北京时间）",
+          "verifiedSource": "官方页面",
+          "claimUrl": "https://support.huaweicloud.com/wtsnew-codeartsagent/index.html",
+          "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/support.huaweicloud.com.png"
+        },
+        {
           "id": "79954514d8",
           "title": "秒悟新用户首月 5000 积分",
           "provider": "秒悟 Meoo",
@@ -1010,7 +963,7 @@
           ],
           "validity": "首月有效",
           "deadline": null,
-          "verifiedAt": "2026-11-22 22:07（北京时间）",
+          "verifiedAt": "2026-11-29 22:04（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://docs.meoo.com/pricing",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/docs.meoo.com.png"
@@ -1064,20 +1017,19 @@
           "amountText": "10 亿 Token（仅限产品内使用，不按 API 官方价折价）",
           "amountNote": "仅限产品内使用，不按 API 官方价折价",
           "valueCny": null,
-          "howTo": "需微信小程序账号，在公众平台报名成长计划，每账号一次。赠送额度限小程序基础库、小程序调用云函数或云托管、云开发控制台使用。Token 用完后，资源点套餐继续扣套餐，非资源点套餐调用失败。生图用完停止。改用 Hy-Image-3.5-preview 需手动适配。未有环境者另赠 6 个月个人版环境。",
-          "scope": "生文：hy4-flash、hy4、hy4-preview（12 月 7 日零点下线）、hy3、DeepSeek V4.1 Flash／1017；生图：hy-image-v3.5-preview 及旧 HY-Image-3.0 文生图、图生图（12 月 1 日零点下线）；Hy 4 Preview、Hy 3、DeepSeek V4.1 Flash 1017、HY-Image-3.0-Plus-4090-Tob-v1.0、HY-Image-v3.0-I2I-ToB-v1.0.1",
+          "howTo": "在微信公众平台报名，每个小程序账号限一次。额度限小程序基础库、小程序发起的云函数或云托管、云开发控制台。两款 3.0 生图模型于 12 月 1 日零点下线，需手动改用 hy-image-v3.5-preview，继续抵扣赠送生图额度。Token 用完后仅资源点套餐可继续抵扣，非资源点套餐调用失败。生图赠额用完后的费用以控制台为准。没有环境的可获赠 6 个月个人版环境。",
+          "scope": "生文：hy4-flash、hy4、hy4-preview（12 月 7 日零点下线）、hy3、DeepSeek V4.1 Flash／1017；生图：hy-image-v3.5-preview（文生图、图生图）；Hy 4 Preview、Hy 3、DeepSeek V4.1 Flash 1017",
           "tags": [
             "要实名",
             "限产品内使用",
             "需微信小程序账号",
             "仅限云开发内使用",
-            "Token 用完扣套餐",
             "文生图",
             "图生图"
           ],
           "validity": "资源包自申请成功起 6 个月有效",
           "deadline": "2026-12-31 23:59（北京时间）",
-          "verifiedAt": "2026-11-25 15:05（北京时间）",
+          "verifiedAt": "2026-11-30 09:03（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://docs.cloudbase.net/ai/ai-inspire-plan",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/docs.cloudbase.net.png"
@@ -1223,7 +1175,7 @@
           ],
           "validity": "体验期 5 天",
           "deadline": null,
-          "verifiedAt": "2026-11-25 09:03（北京时间）",
+          "verifiedAt": "2026-11-29 22:04（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://zcode.z.ai/cn/docs/configuration",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/zcode.z.ai.png"
@@ -1378,7 +1330,7 @@
           ],
           "validity": null,
           "deadline": null,
-          "verifiedAt": "2026-11-27 12:07（北京时间）",
+          "verifiedAt": "2026-11-29 22:04（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://opencode.ai/docs/console/models/",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/opencode.ai.png"
@@ -1398,7 +1350,7 @@
           ],
           "validity": null,
           "deadline": null,
-          "verifiedAt": "2026-11-23 00:36（北京时间）",
+          "verifiedAt": "2026-11-29 22:01（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://index-translate.bilibili.com/site/home.html",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/index-translate.bilibili.com.png"
