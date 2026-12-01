@@ -1,10 +1,10 @@
 {
   "meta": {
-    "sourceUpdatedAt": "2026-12-01 09:30",
-    "syncedAt": "2026-12-01T02:30:25.257Z",
-    "fetchedAt": "2026-12-01T02:30:25.257Z",
+    "sourceUpdatedAt": "2026-12-01 22:07",
+    "syncedAt": "2026-12-01T18:05:53.675Z",
+    "fetchedAt": "2026-12-01T18:05:53.675Z",
     "conversionRule": "valueCny 取自「能领多少」中的 ≈¥N / ¥N（人民币元）；标注「不折钱」或无法折算时为 null",
-    "etag": "W/\"free-tokens-1800-md-1eec1c8bbe0b90cc\"",
+    "etag": "W/\"free-tokens-1800-md-c0aa87c70ebc81f8\"",
     "totalItems": 62
   },
   "sections": [
@@ -395,7 +395,7 @@
           ],
           "validity": "每月 1 日刷新，未用额度不结转",
           "deadline": null,
-          "verifiedAt": "2026-11-24 22:07（北京时间）",
+          "verifiedAt": "2026-12-01 22:06（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://livekit.com/pricing",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/livekit.com.png"
@@ -533,27 +533,6 @@
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/support.huaweicloud.com.png"
         },
         {
-          "id": "f153933410",
-          "title": "fal Seedance 2.5 新账号登录送 2 段视频",
-          "provider": "fal",
-          "amountText": "2 段（按次赠送，暂不折价）",
-          "amountNote": "按次赠送，暂不折价",
-          "valueCny": null,
-          "howTo": "每段 10 秒、480p，参考生视频最多用 5 张参考图。注册后 7 天内添加付款方式验证可再得 3 段。次数不补充，工作流、接口调用和超额生成按量收费。",
-          "scope": "Seedance 2.5 文生视频、图生视频和参考生视频，限 fal 网页 Playground、Sandbox 和 fal Agent",
-          "tags": [
-            "限产品内使用",
-            "账号注册未满 7 天",
-            "每段 10 秒"
-          ],
-          "validity": null,
-          "deadline": "2026-12-01 23:59（北京时间）",
-          "verifiedAt": "2026-11-27 09:06（北京时间）",
-          "verifiedSource": "官方页面",
-          "claimUrl": "https://fal.ai/seedance-2.5",
-          "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/fal.ai.png"
-        },
-        {
           "id": "f7c35b8dae",
           "title": "千问办公限时免费用 MiniMax M3.1 Flash",
           "provider": "阿里 千问办公",
@@ -569,29 +548,10 @@
           ],
           "validity": null,
           "deadline": "2026-12-02 23:59（北京时间）",
-          "verifiedAt": "2026-11-27 22:09（北京时间）",
+          "verifiedAt": "2026-12-01 22:04（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://docs.qwenwork.cn/activity/minimax-m3-1-flash-free",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/docs.qwenwork.cn.png"
-        },
-        {
-          "id": "36061cbffc",
-          "title": "商汤小浣熊限时免费用 SenseNova 6.8 Flash",
-          "provider": "商汤小浣熊",
-          "amountText": "免费（限时免费体验）",
-          "amountNote": "限时免费体验",
-          "valueCny": null,
-          "howTo": "在商汤小浣熊内体验 SenseNova 6.8 Flash，可用于办公文档和设计生成。本次限免适用于小浣熊内的模型体验，开放平台的调用按其规则计费。",
-          "scope": "商汤小浣熊内的 SenseNova 6.8 Flash",
-          "tags": [
-            "限产品内使用"
-          ],
-          "validity": null,
-          "deadline": "2026-12-01 23:59（北京时间）",
-          "verifiedAt": "2026-11-30 22:08（北京时间）",
-          "verifiedSource": "官方页面",
-          "claimUrl": "https://sensetime.com/cn/news/sensenova-6-8-flash-release-20261103-1421",
-          "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/sensetime.com.png"
         },
         {
           "id": "6adc50c4a6",
@@ -712,9 +672,9 @@
             "仅电脑端",
             "与 Delta 共用额度"
           ],
-          "validity": "14 天",
+          "validity": "最长 14 天，5 美元额度用完即结束",
           "deadline": null,
-          "verifiedAt": "2026-11-24 22:03（北京时间）",
+          "verifiedAt": "2026-12-01 22:07（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://zed.dev/docs/account/plans-and-pricing",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/zed.dev.png"
@@ -977,17 +937,18 @@
           "amountText": "3000 积分（暂无适用的积分单独售价，暂不折价）",
           "amountNote": "暂无适用的积分单独售价，暂不折价",
           "valueCny": null,
-          "howTo": "用中国大陆手机号注册并完成短信验证，体验积分自动到账，可在 PhanthyWork 或 PhanthyCode 内调用模型。",
-          "scope": "体验期内可选全部模型，包括 GLM-5.4、Kimi K3 和 DeepSeek V4.1 Flash 1017。；GLM-5.3、GLM-5.3 Flash、Kimi K2.7 Code、Phai-A1",
+          "howTo": "使用中国大陆手机号注册并完成短信验证，登录桌面端。设备通过奖励资格核验后，可领取 3,000 体验积分。",
+          "scope": "体验版限时开放全部模型，包括 GLM-5.4、Kimi K3.1 Pro 和 DeepSeek V4.1 Flash 1017。；GLM-5.3、GLM-5.3 Flash、GLM-5.2、Kimi K3、Kimi K2.7 Code、Phai-A1",
           "tags": [
             "限产品内使用",
             "仅电脑端",
             "新用户",
-            "大陆手机号"
+            "大陆手机号",
+            "设备需符合奖励资格"
           ],
-          "validity": "体验权益 30 天",
+          "validity": null,
           "deadline": null,
-          "verifiedAt": "2026-11-28 22:05（北京时间）",
+          "verifiedAt": "2026-12-01 15:10（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://code.phanthy.com/token-plan",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/code.phanthy.com.png"
@@ -1131,6 +1092,25 @@
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/platform.modelbest.cn.png"
         },
         {
+          "id": "aa76194869",
+          "title": "模思 MOSS-VL 两款视觉理解模型限时免费",
+          "provider": "模思 MOSS",
+          "amountText": "免费（两款视觉理解模型调用均为 0 积分）",
+          "amountNote": "两款视觉理解模型调用均为 0 积分",
+          "valueCny": null,
+          "howTo": "在 MOSS 开放平台创建接口密钥。MOSS-VL-1.0 可分析图片或视频，每次最多 5 张图或 1 段视频。实时版可连续分析图像帧。两款均计入账号共享请求限额，每分钟最多 70 次、每天最多 3 万次。",
+          "scope": "MOSS-VL-1.0、MOSS-VL-Realtime-1.0",
+          "tags": [
+            "测试版"
+          ],
+          "validity": null,
+          "deadline": null,
+          "verifiedAt": "2026-12-01 22:07（北京时间）",
+          "verifiedSource": "官方页面",
+          "claimUrl": "https://platform.moss.cn/docs/models",
+          "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/platform.moss.cn.png"
+        },
+        {
           "id": "3da5f45b20",
           "title": "小红书 dots3-note Preview 免费调用",
           "provider": "小红书 Dots",
@@ -1161,7 +1141,7 @@
           ],
           "validity": null,
           "deadline": null,
-          "verifiedAt": "2026-11-24 22:03（北京时间）",
+          "verifiedAt": "2026-12-01 22:06（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://mimo.mi.com/docs/zh-CN/price/pay-as-you-go",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/mimo.mi.com.png"
@@ -1261,7 +1241,7 @@
           ],
           "validity": null,
           "deadline": null,
-          "verifiedAt": "2026-11-24 22:05（北京时间）",
+          "verifiedAt": "2026-12-01 22:06（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://www.qiniu.com/ai/models",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/www.qiniu.com.png"
@@ -1286,6 +1266,28 @@
           "verifiedSource": "官方页面",
           "claimUrl": "https://www.siliconflow.cn/pricing",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/www.siliconflow.cn.png"
+        },
+        {
+          "id": "e27199f960",
+          "title": "ImageFree 免费用 Z-Image-Turbo 生成图片",
+          "provider": "ImageFree.net",
+          "amountText": "免费（免费文生图，无每日配额）",
+          "amountNote": "免费文生图，无每日配额",
+          "valueCny": null,
+          "howTo": "在网页输入文字描述并选择尺寸即可生成图片，高峰时可能需要排队。",
+          "scope": "Z-Image-Turbo 文生图",
+          "tags": [
+            "限产品内使用",
+            "无需注册",
+            "年满 18 岁",
+            "有频率限制"
+          ],
+          "validity": null,
+          "deadline": null,
+          "verifiedAt": "2026-12-01 18:03（北京时间）",
+          "verifiedSource": "官方页面",
+          "claimUrl": "https://imagefree.net/zh",
+          "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/imagefree.net.png"
         },
         {
           "id": "eead932578",
