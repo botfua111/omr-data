@@ -1,11 +1,11 @@
 {
   "meta": {
-    "sourceUpdatedAt": "2026-11-30 09:03",
-    "syncedAt": "2026-11-30T10:36:34.803Z",
-    "fetchedAt": "2026-11-30T02:30:12.890Z",
+    "sourceUpdatedAt": "2026-12-01 09:30",
+    "syncedAt": "2026-12-01T02:30:25.257Z",
+    "fetchedAt": "2026-12-01T02:30:25.257Z",
     "conversionRule": "valueCny 取自「能领多少」中的 ≈¥N / ¥N（人民币元）；标注「不折钱」或无法折算时为 null",
-    "etag": "W/\"free-tokens-1800-md-dd6d44b98e4d0ad8\"",
-    "totalItems": 67
+    "etag": "W/\"free-tokens-1800-md-1eec1c8bbe0b90cc\"",
+    "totalItems": 62
   },
   "sections": [
     {
@@ -111,7 +111,7 @@
           ],
           "validity": "领取后 7 天",
           "deadline": null,
-          "verifiedAt": "2026-11-23 00:38（北京时间）",
+          "verifiedAt": "2026-11-30 22:08（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://docs.meoo.com/pricing",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/docs.meoo.com.png"
@@ -277,7 +277,7 @@
           ],
           "validity": "领取后 30 天",
           "deadline": null,
-          "verifiedAt": "2026-11-23 00:33（北京时间）",
+          "verifiedAt": "2026-11-30 22:08（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://docs.qoder.cn/events/100credits",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/docs.qoder.cn.png"
@@ -436,7 +436,7 @@
           ],
           "validity": null,
           "deadline": null,
-          "verifiedAt": "2026-11-23 00:35（北京时间）",
+          "verifiedAt": "2026-11-30 22:08（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://pages.edgeone.ai/zh/document/limits-and-quotas",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/pages.edgeone.ai.png"
@@ -507,27 +507,8 @@
     {
       "key": "other",
       "name": "其他福利",
-      "declaredCount": 44,
+      "declaredCount": 39,
       "items": [
-        {
-          "id": "a0bedf2335",
-          "title": "百度千帆新用户送 20 元代金券",
-          "provider": "百度千帆",
-          "amountText": "¥20（面值）",
-          "amountNote": "面值",
-          "valueCny": 20,
-          "howTo": "首次注册百度千帆并完成实名认证后，可获得 20 元代金券，用于千帆平台的模型调用。约合 GLM-5.3 345 万 Token。",
-          "scope": "千帆平台所有模型，如 DeepSeek V4.1、GLM-5.3",
-          "tags": [
-            "要实名"
-          ],
-          "validity": "到账后 1 个月",
-          "deadline": "2026-11-30 23:59（北京时间）",
-          "verifiedAt": "2026-11-29 22:05（北京时间）",
-          "verifiedSource": "官方页面",
-          "claimUrl": "https://cloud.baidu.com/doc/qianfan/index.html",
-          "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/cloud.baidu.com.png"
-        },
         {
           "id": "6431dc6a84",
           "title": "华为码道 Skill 创新赛报名领 2000 积分",
@@ -607,7 +588,7 @@
           ],
           "validity": null,
           "deadline": "2026-12-01 23:59（北京时间）",
-          "verifiedAt": "2026-11-27 22:03（北京时间）",
+          "verifiedAt": "2026-11-30 22:08（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://sensetime.com/cn/news/sensenova-6-8-flash-release-20261103-1421",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/sensetime.com.png"
@@ -633,74 +614,6 @@
           "verifiedSource": "官方页面",
           "claimUrl": "https://docs.devin.ai/desktop/models",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/docs.devin.ai.png"
-        },
-        {
-          "id": "56e621e391",
-          "title": "Qoder 国际版限时免费用 HungerG",
-          "provider": "阿里云 Qoder",
-          "amountText": "免费（不扣 Credits，每日次数以客户端为准）",
-          "amountNote": "不扣 Credits，每日次数以客户端为准",
-          "valueCny": null,
-          "howTo": "在最新版 Qoder 国际版桌面端或 Qoder IDE 选 HungerG。个人免费账号、零积分账号均可用，最高思考强度也不扣积分。达每日上限后次日恢复，付费账号上限更高。北京时间 11 月 30 日 24 点结束，此后按官方费率扣积分。",
-          "scope": "Qoder 国际版及其 IDE 中的 HungerG",
-          "tags": [
-            "限产品内使用",
-            "仅电脑端",
-            "限个人账号",
-            "每日次数有限",
-            "无需领取"
-          ],
-          "validity": null,
-          "deadline": "2026-12-01 00:00（北京时间）",
-          "verifiedAt": "2026-11-29 22:04（北京时间）",
-          "verifiedSource": "官方页面",
-          "claimUrl": "https://docs.qoder.com/zh/events/hungerg-free",
-          "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/docs.qoder.com.png"
-        },
-        {
-          "id": "bb1681adf0",
-          "title": "Qoder 国内版限时免费用 HungerG",
-          "provider": "阿里云 Qoder",
-          "amountText": "免费（HungerG 不扣积分，每日次数以客户端为准）",
-          "amountNote": "HungerG 不扣积分，每日次数以客户端为准",
-          "valueCny": null,
-          "howTo": "个人账号更新到最新版 Qoder 国内版或 Qoder 国内版 IDE，选择 HungerG 即可。零积分也能用，调用 HungerG 不扣积分。每个账号有每日使用上限，具体次数以客户端为准。到上限后等次日恢复，当天无法用积分继续。其他模型按各自规则计费。北京时间 11 月 30 日 24 点结束，之后按官方公布的费率扣积分。",
-          "scope": "Qoder 国内版及其 IDE 中的 HungerG",
-          "tags": [
-            "限产品内使用",
-            "仅电脑端",
-            "限个人账号",
-            "每日次数有限",
-            "无需领取"
-          ],
-          "validity": null,
-          "deadline": "2026-12-01 00:00（北京时间）",
-          "verifiedAt": "2026-11-29 18:01（北京时间）",
-          "verifiedSource": "官方页面",
-          "claimUrl": "https://docs.qoder.cn/events/hungerg-free",
-          "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/docs.qoder.cn.png"
-        },
-        {
-          "id": "a22f98e236",
-          "title": "WorkBuddy Hy4 flash 限时免费",
-          "provider": "腾讯 WorkBuddy",
-          "amountText": "免费（每天有免费额度，用完后继续使用消耗积分）",
-          "amountNote": "每天有免费额度，用完后继续使用消耗积分",
-          "valueCny": null,
-          "howTo": "在 WorkBuddy 模型选择器选 Hy4 flash。限免期间每天有免费额度，用完后继续使用消耗积分，额度和刷新时间以产品内显示为准。腾讯云 TokenHub 的 Hy4 flash 接口单独计费。",
-          "scope": "WorkBuddy 内的 Hy4 flash；其他模型及腾讯云 TokenHub 接口不包含在本次限免中",
-          "tags": [
-            "限产品内使用",
-            "仅电脑端",
-            "每日限额",
-            "用完后扣积分"
-          ],
-          "validity": null,
-          "deadline": "2026-11-30 23:59（北京时间）",
-          "verifiedAt": "2026-11-29 22:04（北京时间）",
-          "verifiedSource": "官方页面",
-          "claimUrl": "https://www.tencent.com/zh-cn/tencent-launches-hy4-flash-to-power-high-speed-cost-efficient-ai-deployment-for-everyday-workflows/",
-          "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/www.tencent.com.png"
         },
         {
           "id": "19631f9e79",
@@ -821,31 +734,10 @@
           ],
           "validity": null,
           "deadline": null,
-          "verifiedAt": "2026-11-25 09:10（北京时间）",
+          "verifiedAt": "2026-11-30 22:09（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://monkeycode.docs.baizhi.cloud/node/01a012e5-d949-76db-96d0-b9cf63283026",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/monkeycode.docs.baizhi.cloud.png"
-        },
-        {
-          "id": "2fb31b47d4",
-          "title": "UCloud 星图新客领 25 元算力金",
-          "provider": "UCloud 星图",
-          "amountText": "¥25（面值）",
-          "amountNote": "面值",
-          "valueCny": 25,
-          "howTo": "新客实名后领取星力卡，每人限领、限兑一张。卡密发到注册邮箱，在星图兑换后抵扣模型调用费。名额先到先得，超出可用额度按平台价格计费。约合 DeepSeek V4.1 Flash 1017 4072 万 Token。",
-          "scope": "星图模型调用，活动列出 DeepSeek、通义千问、Kimi、智谱 GLM、MiniMax 等系列，具体抵扣范围以兑换页为准；DeepSeek V4.1 Flash 1017、GLM-5.3、GLM-5.3 Flash、Kimi K3.1 Pro",
-          "tags": [
-            "要实名",
-            "限新用户",
-            "名额有限"
-          ],
-          "validity": "以星力卡兑换页为准",
-          "deadline": null,
-          "verifiedAt": "2026-11-22 09:10（北京时间）",
-          "verifiedSource": "官方页面",
-          "claimUrl": "https://www.ucloud.cn/site/active/astraflow-credit",
-          "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/www.ucloud.cn.png"
         },
         {
           "id": "776300e6d3",
@@ -861,7 +753,7 @@
           ],
           "validity": "领取后 180 天",
           "deadline": "2027-01-01 00:00（北京时间）",
-          "verifiedAt": "2026-11-23 00:33（北京时间）",
+          "verifiedAt": "2026-11-30 22:08（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://www.siliconflow.cn/news/od7wj9rr23p95uhihmhrombp",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/www.siliconflow.cn.png"
@@ -883,7 +775,7 @@
           ],
           "validity": "自开通、模型发布或获批较晚日起 90 天",
           "deadline": null,
-          "verifiedAt": "2026-11-28 22:02（北京时间）",
+          "verifiedAt": "2026-12-01 09:30（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://help.aliyun.com/zh/model-studio/new-free-quota",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/help.aliyun.com.png"
@@ -997,15 +889,15 @@
           "amountText": "100 积分（暂无适用的积分单独售价，暂不折价）",
           "amountNote": "暂无适用的积分单独售价，暂不折价",
           "valueCny": null,
-          "howTo": "首次开通后，在模型广场的新人免费体验入口选择混元生 3D。积分用于同名默认推理服务，额度分配以控制台为准。未开启按量付费时，用完即停。3.0 和 3.1 每次消耗 15 至 60 积分，极速版每次消耗 15 至 25 积分。",
-          "scope": "HY-3D-3.0、3.1、Express，以及 Component、Format、Motion、Retopology、Rigging、Texture、UV。领取时以控制台的可选型号为准。；HY-3D-3.1、HY-3D-Express、HY-3D-Component、HY-3D-Format、HY-3D-Motion、HY-3D-Retopology、HY-3D-Rigging、HY-3D-Texture、HY-3D-UV",
+          "howTo": "首次开通后，在模型广场的新人免费体验入口选择混元生 3D。积分用于同名默认推理服务，领取时以控制台显示的额度为准。未开启按量付费时，用完即停。3.6 每次消耗 25 至 75 积分，3.0 和 3.1 每次消耗 15 至 60 积分，极速版每次消耗 15 至 25 积分。",
+          "scope": "Hy3D 3.6、3.1、3.0、Express，以及 Component、Format、Motion、Retopology、Rigging、Texture、UV 和 Polygen Image／Mesh（含 3.0）。领取时以控制台的可选型号为准。；HY-3D-3.0、HY-3D-3.1、HY-3D-Express、HY-3D-Component、HY-3D-Format、HY-3D-Motion、HY-3D-Retopology、HY-3D-Rigging、HY-3D-Texture、HY-3D-UV、HY-3D-3.6、HY-3D-Polygen Image、HY-3D-Polygen Mesh、HY-3D-Polygen Image 3.0、HY-3D-Polygen Mesh 3.0",
           "tags": [
             "要实名",
             "限新用户"
           ],
           "validity": "领取后 1 年",
           "deadline": "2026-12-31 23:59（北京时间）",
-          "verifiedAt": "2026-11-27 12:06（北京时间）",
+          "verifiedAt": "2026-11-30 22:08（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://cloud.tencent.com/document/product/1823/130053",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/cloud.tencent.com.png"
@@ -1188,7 +1080,7 @@
           "amountNote": "面值",
           "valueCny": 300,
           "howTo": "中国高校在读学生完成学生实名认证后可领 300 元，认证有效期内每 12 个月可领一次。后付费调用须满足账户余额要求，余额须大于当月冻结金额。使用不适用的模型、超额或过期会按资费收费。",
-          "scope": "百炼后付费推理、训练、部署、知识库；可抵高校 AI 通行证一次。2026 年 7 月 14 日后领取的券不抵三方直供及 Happy、万相、向量排序、垂类、百聆语音、千问语音、千问全模态商品。已有优惠账单均不可抵扣，以账单商品名称为准。",
+          "scope": "百炼后付费推理、训练、部署、知识库；可抵高校 AI 通行证和 Qoder CN 专业版首月各一次。不抵三方直供、Happy、万相、向量排序、垂类、百聆语音、千问语音、千问全模态、百炼 Token Plan 订阅、万镜一刻和优惠账单，以商品名称为准。",
           "tags": [
             "仅在读学生",
             "要实名",
@@ -1199,7 +1091,7 @@
           ],
           "validity": "领取后一年",
           "deadline": "2027-03-31 23:59（北京时间）",
-          "verifiedAt": "2026-11-23 00:37（北京时间）",
+          "verifiedAt": "2026-11-30 22:08（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://help.aliyun.com/zh/model-studio/introduction-to-yungongkaiwu",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/help.aliyun.com.png"
@@ -1250,7 +1142,7 @@
           "tags": [],
           "validity": null,
           "deadline": null,
-          "verifiedAt": "2026-11-24 15:06（北京时间）",
+          "verifiedAt": "2026-11-30 22:08（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://dots.ai/platform/docs",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/dots.ai.png"
@@ -1320,7 +1212,7 @@
           "amountText": "免费（指定模型限免）",
           "amountNote": "指定模型限免",
           "valueCny": null,
-          "howTo": "在 OpenCode 内选择免费聊天模型，无需账号。Hy4 flash 限免到 11 月最后一个周末，结束时刻以客户端为准。Hy4 flash 和 DeepSeek V4.1 Flash 的输入不保留、不用于训练。Seaglass Alpha 支持约 105 万 Token 的上下文，使用数据会被保留并用于改进模型。部分其他试用模型也会用数据改进模型，Flint 保留 30 天。两款 Nemotron 仅供测试，勿提交个人或机密数据。Beam 排除中国大陆及港澳。",
+          "howTo": "在 OpenCode 内选择免费聊天模型，无需账号。Hy4 flash 限免结束时间以 OpenCode 公告为准。Hy4 flash 和 DeepSeek V4.1 Flash 的输入不保留、不用于训练。Seaglass Alpha 支持约 105 万 Token 的上下文，使用数据会被保留并用于改进模型。部分其他试用模型也会用数据改进模型，Flint 保留 30 天。两款 Nemotron 仅供测试，勿提交个人或机密数据。Beam 排除中国大陆及港澳。",
           "scope": "Hy4 flash、DeepSeek V4.1 Flash、MiMo-V2.6-Flash、Iceman、Flint 40B、Seaglass Alpha、Big Pickle 和两款 Nemotron 3.5 免费版；Nemotron 3.5 Lightning、Nemotron 3.5 Super VL",
           "tags": [
             "限产品内使用",
@@ -1330,7 +1222,7 @@
           ],
           "validity": null,
           "deadline": null,
-          "verifiedAt": "2026-11-29 22:04（北京时间）",
+          "verifiedAt": "2026-12-01 09:28（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://opencode.ai/docs/console/models/",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/opencode.ai.png"
@@ -1411,7 +1303,7 @@
           ],
           "validity": "开放至服务器承载上限",
           "deadline": null,
-          "verifiedAt": "2026-11-23 00:33（北京时间）",
+          "verifiedAt": "2026-11-30 22:08（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://somark.cn/oxr",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/somark.cn.png"
