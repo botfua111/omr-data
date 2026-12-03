@@ -1,11 +1,11 @@
 {
   "meta": {
-    "sourceUpdatedAt": "2026-12-02 22:09",
-    "syncedAt": "2026-12-02T23:23:31.076Z",
-    "fetchedAt": "2026-12-02T23:23:31.076Z",
+    "sourceUpdatedAt": "2026-12-03 09:13",
+    "syncedAt": "2026-12-03T02:30:14.365Z",
+    "fetchedAt": "2026-12-03T02:30:14.365Z",
     "conversionRule": "valueCny 取自「能领多少」中的 ≈¥N / ¥N（人民币元）；标注「不折钱」或无法折算时为 null",
-    "etag": "W/\"free-tokens-1800-md-085155047d661dd5\"",
-    "totalItems": 62
+    "etag": "W/\"free-tokens-1800-md-31b100852316861b\"",
+    "totalItems": 64
   },
   "sections": [
     {
@@ -507,7 +507,7 @@
     {
       "key": "other",
       "name": "其他福利",
-      "declaredCount": 39,
+      "declaredCount": 41,
       "items": [
         {
           "id": "6431dc6a84",
@@ -553,6 +553,26 @@
           "verifiedSource": "官方页面",
           "claimUrl": "https://docs.devin.ai/desktop/models",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/docs.devin.ai.png"
+        },
+        {
+          "id": "8f3ecdfd55",
+          "title": "Opper 限时免费调用 Kolibri 1.1",
+          "provider": "Opper",
+          "amountText": "免费（限时免费调用）",
+          "amountNote": "限时免费调用",
+          "valueCny": null,
+          "howTo": "在 Opper 注册后，可用体验台或模型接口调用由 Aleph Alpha 自行提供的 Kolibri 1.1。免费期间无需绑卡。限免结束后恢复官方计价。",
+          "scope": "Aleph Alpha Kolibri 1.1",
+          "tags": [
+            "无需绑卡",
+            "到期恢复计价"
+          ],
+          "validity": null,
+          "deadline": "2026-12-06 23:59（北京时间）",
+          "verifiedAt": "2026-12-03 09:13（北京时间）",
+          "verifiedSource": "官方页面",
+          "claimUrl": "https://opper.ai/blog/aleph-alpha-partnership",
+          "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/opper.ai.png"
         },
         {
           "id": "19631f9e79",
@@ -1207,6 +1227,29 @@
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/docs.scaledown.ai.png"
         },
         {
+          "id": "a22f98e236",
+          "title": "WorkBuddy Hy4 flash 限时免费",
+          "provider": "腾讯 WorkBuddy",
+          "amountText": "免费（每天有免费额度，用完后继续使用消耗积分）",
+          "amountNote": "每天有免费额度，用完后继续使用消耗积分",
+          "valueCny": null,
+          "howTo": "在 WorkBuddy 客户端的模型选择器选 Hy4 flash。订阅用户的每日免费额度更高，额度和刷新时间以客户端显示为准。达到限额后可消耗积分继续使用，生成图片和视频时会切换到其他模型并照常扣积分。",
+          "scope": "WorkBuddy 内的 Hy4 flash；其他模型及腾讯云 TokenHub 接口不包含在本次限免中",
+          "tags": [
+            "限产品内使用",
+            "仅电脑端",
+            "每日限额",
+            "用完后扣积分",
+            "图片和视频扣积分"
+          ],
+          "validity": null,
+          "deadline": "2026-12-31 23:59（北京时间）",
+          "verifiedAt": "2026-12-03 09:09（北京时间）",
+          "verifiedSource": "官方页面",
+          "claimUrl": "https://mp.weixin.qq.com/s/O2Sg_kDe1jaOxuDaA0L5SQ",
+          "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/mp.weixin.qq.com.png"
+        },
+        {
           "id": "93cd716588",
           "title": "哔哩哔哩 Index-Translate 免费图文翻译接口",
           "provider": "哔哩哔哩",
@@ -1261,7 +1304,7 @@
           ],
           "validity": null,
           "deadline": null,
-          "verifiedAt": "2026-11-28 22:02（北京时间）",
+          "verifiedAt": "2026-12-03 09:11（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://www.siliconflow.cn/pricing",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/www.siliconflow.cn.png"
