@@ -1,17 +1,17 @@
 {
   "meta": {
-    "sourceUpdatedAt": "2026-12-07 09:20",
-    "syncedAt": "2026-12-07T02:30:13.202Z",
-    "fetchedAt": "2026-12-07T02:30:13.202Z",
+    "sourceUpdatedAt": "2026-12-07 18:17",
+    "syncedAt": "2026-12-07T10:32:00.889Z",
+    "fetchedAt": "2026-12-07T10:32:00.889Z",
     "conversionRule": "valueCny 取自「能领多少」中的 ≈¥N / ¥N（人民币元）；标注「不折钱」或无法折算时为 null",
-    "etag": "W/\"free-tokens-1800-md-06fb27d264abb243\"",
-    "totalItems": 67
+    "etag": "W/\"free-tokens-1800-md-54282f7f4ba23038\"",
+    "totalItems": 68
   },
   "sections": [
     {
       "key": "daily",
       "name": "每天都能领",
-      "declaredCount": 13,
+      "declaredCount": 14,
       "items": [
         {
           "id": "6fa7915f4b",
@@ -73,6 +73,25 @@
           "verifiedSource": "官方页面",
           "claimUrl": "https://support.huaweicloud.com/offers-codeartsagent/codeartsagent_offers_0004.html",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/support.huaweicloud.com.png"
+        },
+        {
+          "id": "8f96fd5820",
+          "title": "扣子免费版限时每天登录领 120 积分",
+          "provider": "字节 扣子",
+          "amountText": "120 积分（每天 · 暂无适用的积分单独售价，暂不折价）",
+          "amountNote": "每天 · 暂无适用的积分单独售价，暂不折价",
+          "valueCny": null,
+          "howTo": "个人免费版登录扣子即可领取，每个账号每天一次，无需订阅。12 月 11 日起，扣子更名为 TRAE 轻量版。活动期间日领积分由 60 提高到 120。",
+          "scope": "可抵扣扣子智能体或工作流里的豆包·2.1·turbo 模型用量。",
+          "tags": [
+            "限产品内使用"
+          ],
+          "validity": null,
+          "deadline": "2026-12-16 00:00（北京时间）",
+          "verifiedAt": "2026-12-07 18:17（北京时间）",
+          "verifiedSource": "官方页面",
+          "claimUrl": "https://docs.coze.cn/coze-brand-upgrade-for-personal",
+          "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/docs.coze.cn.png"
         },
         {
           "id": "e8df1bd5b7",
