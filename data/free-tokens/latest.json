@@ -1,17 +1,17 @@
 {
   "meta": {
-    "sourceUpdatedAt": "2026-12-07 18:17",
-    "syncedAt": "2026-12-07T10:32:00.889Z",
-    "fetchedAt": "2026-12-07T10:32:00.889Z",
+    "sourceUpdatedAt": "2026-12-08 09:15",
+    "syncedAt": "2026-12-08T02:30:12.566Z",
+    "fetchedAt": "2026-12-08T02:30:12.566Z",
     "conversionRule": "valueCny 取自「能领多少」中的 ≈¥N / ¥N（人民币元）；标注「不折钱」或无法折算时为 null",
-    "etag": "W/\"free-tokens-1800-md-54282f7f4ba23038\"",
-    "totalItems": 68
+    "etag": "W/\"free-tokens-1800-md-d0782f9d859b0fed\"",
+    "totalItems": 74
   },
   "sections": [
     {
       "key": "daily",
       "name": "每天都能领",
-      "declaredCount": 14,
+      "declaredCount": 15,
       "items": [
         {
           "id": "6fa7915f4b",
@@ -107,7 +107,7 @@
           ],
           "validity": "领取后 7 天",
           "deadline": null,
-          "verifiedAt": "2026-12-02 15:08（北京时间）",
+          "verifiedAt": "2026-12-07 22:04（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://docs.meoo.com/pricing",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/docs.meoo.com.png"
@@ -154,6 +154,27 @@
           "verifiedSource": "官方页面",
           "claimUrl": "https://acemusic.ai/zh/pricing/",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/acemusic.ai.png"
+        },
+        {
+          "id": "6171d36d69",
+          "title": "Agenta 免费版每月最多 10 天送每日 75 积分",
+          "provider": "Agenta",
+          "amountText": "75 积分（每天 · 暂无适用的积分单独售价，暂不折价）",
+          "amountNote": "每天 · 暂无适用的积分单独售价，暂不折价",
+          "valueCny": null,
+          "howTo": "使用 Agenta 云端免费版的当天获赠 75 积分，每月最多 10 天。积分可调用产品内置模型和运行智能体，北京时间每天 8 点清零，不累计。无需信用卡，积分用完后新任务不会启动。",
+          "scope": "Agenta 内置的 Gemini 3.7 Flash、Gemini 3.8 Flash、Gemini 4 Hydrogen、Gemini 4 Argon、Gemini 4 Carbon、Gemini 4 Neon，积分也用于智能体运行时间。",
+          "tags": [
+            "限产品内使用",
+            "每月最多10天",
+            "无需绑卡"
+          ],
+          "validity": "至下一个北京时间 8 点",
+          "deadline": null,
+          "verifiedAt": "2026-12-07 22:06（北京时间）",
+          "verifiedSource": "官方页面",
+          "claimUrl": "https://www.agenta.ai/pricing",
+          "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/www.agenta.ai.png"
         },
         {
           "id": "8d4b249ecb",
@@ -272,7 +293,7 @@
           ],
           "validity": "领取后 30 天",
           "deadline": null,
-          "verifiedAt": "2026-11-30 22:08（北京时间）",
+          "verifiedAt": "2026-12-07 22:02（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://docs.qoder.cn/events/100credits",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/docs.qoder.cn.png"
@@ -335,9 +356,9 @@
           "id": "beb6e6d565",
           "title": "Rime 每月 50 美元语音模型额度",
           "provider": "Rime",
-          "amountText": "≈¥334（每月 · 50 美元，按模型榜汇率）",
+          "amountText": "≈¥333（每月 · 50 美元，按模型榜汇率）",
           "amountNote": "每月 · 50 美元，按模型榜汇率",
-          "valueCny": 334,
+          "valueCny": 333,
           "howTo": "可用于 Prism 语音对话、Mist v3 和 Coda v2 语音合成，以及 Rime STT 转文字。50 美元约可合成 1667 分钟 Mist v3。免费额度用完后，需自行升级并绑卡才能继续。免费档限评估和开发，不得上传来电录音、健康信息或他人个人数据，符合条款的输入输出可用于训练。",
           "scope": "所有模型；Prism、Mist v3、Coda v2、Rime STT",
           "tags": [
@@ -382,7 +403,7 @@
           "amountText": "≈¥17（每月 · 2.5 美元，按模型榜汇率）",
           "amountNote": "每月 · 2.5 美元，按模型榜汇率",
           "valueCny": 17,
-          "howTo": "Build 免费档通过 LiveKit Inference 调用文本、语音识别、语音合成和实时语音模型，支持 SDK 接入。额度用尽后停止新请求，不产生超额费用。另送的 1,000 分钟 Agent 托管时长不等于模型推理时长。约合 DeepSeek V4.1 Flash 2716 万 Token。",
+          "howTo": "Build 免费档通过 LiveKit Inference 调用文本、语音识别、语音合成和实时语音模型，支持 SDK 接入。额度用尽后停止新请求，不产生超额费用。另送的 1,000 分钟 Agent 托管时长不等于模型推理时长。约合 DeepSeek V4.1 Flash 2714 万 Token。",
           "scope": "LiveKit Inference 支持的模型，如 Gemma 4 31B、DeepSeek V4.1 Flash、GPT-6.1 Sol、Gemini 4 Hydrogen、Deepgram Flux、Cartesia Sonic 3.6；自带厂商 API Key 的插件费用不抵扣；Gemma 4 31 B、DeepSeek V4 Pro、Kimi K2.6、Gemini 3.8 Flash、GPT-6.1 Terra、GPT-6 Sol、GPT-6 Luna、GPT-5.6 Luna、GPT-5.6 Sol、GPT-5.6 Terra、Deepgram Nova-3、Fish Audio S2.1 Pro、AssemblyAI Universal-3.6 Pro Streaming、Rime Coda、Rime Prism、GPT Realtime 2.1、Gemini 3.8 Live、Gemini 4 Argon、Gemini 4 Neon",
           "tags": [
             "需开发接入"
@@ -422,7 +443,7 @@
           "amountNote": "每月 · 50 万 Token，按 DeepSeek V4.1 Flash 官方价",
           "valueCny": 0.3,
           "howTo": "Makers 免费版每个账号每月共享 50 万 Token，适合演示、教学和技术验证。聊天模型可通过兼容 OpenAI／Anthropic 的 API 调用；Jev 使用原生 System One 决策接口。内置模型勿用于生产环境，自带厂商密钥的调用按厂商账户另计费；额度商业化后可能调整。",
-          "scope": "内置 DeepSeek V4 Pro／V4 Flash／V4.1 Flash、Kimi K2.6、MiniMax M3／M2.7、混元 Hy3／Hy3 Preview、朱雀及 Jev 决策模型；自带厂商密钥的模型不使用此额度；DeepSeek V4.1 Flash",
+          "scope": "内置 DeepSeek V4 Pro／V4 Flash／V4.1 Flash、Kimi K2.6、MiniMax M3／M2.7、混元 Hy3、朱雀及 Jev 决策模型；自带厂商密钥的模型不使用此额度；DeepSeek V4.1 Flash",
           "tags": [
             "仅限技术验证",
             "账号共享额度",
@@ -430,7 +451,7 @@
           ],
           "validity": null,
           "deadline": null,
-          "verifiedAt": "2026-11-30 22:08（北京时间）",
+          "verifiedAt": "2026-12-07 22:06（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://pages.edgeone.ai/zh/document/limits-and-quotas",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/pages.edgeone.ai.png"
@@ -521,8 +542,95 @@
     {
       "key": "other",
       "name": "其他福利",
-      "declaredCount": 44,
+      "declaredCount": 49,
       "items": [
+        {
+          "id": "19bb25f79e",
+          "title": "Devin 命令行限时免费用 SWE-2.1",
+          "provider": "Devin CLI",
+          "amountText": "免费（标准 SWE-2.1 限时免费，账号可用状态以客户端为准）",
+          "amountNote": "标准 SWE-2.1 限时免费，账号可用状态以客户端为准",
+          "valueCny": null,
+          "howTo": "登录 Devin 后，在命令行客户端选择标准版 SWE-2.1。个人免费档也参加，限免调用不扣常规用量。活动到北京时间 12 月 9 日 16 点结束，之后按官方费率计费。Ultrafast 和云端会话不参加。",
+          "scope": "Devin 命令行客户端内的标准版 SWE-2.1",
+          "tags": [
+            "限产品内使用",
+            "仅电脑端",
+            "免费账号可用",
+            "免费期后收费"
+          ],
+          "validity": null,
+          "deadline": "2026-12-09 16:00（北京时间）",
+          "verifiedAt": "2026-12-08 09:15（北京时间）",
+          "verifiedSource": "官方页面",
+          "claimUrl": "https://docs.devin.ai/desktop/models",
+          "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/docs.devin.ai.png"
+        },
+        {
+          "id": "f9f669abdc",
+          "title": "fal HappyWan 登录免费生成 2 段视频",
+          "provider": "fal",
+          "amountText": "2 段（按次赠送，暂不折价）",
+          "amountNote": "按次赠送，暂不折价",
+          "valueCny": null,
+          "howTo": "首发周用免费 fal 账号登录，在 fal Agent 可免费生成 2 段 480p 视频。未登录没有免费次数，超出赠送次数按平台定价收费。",
+          "scope": "fal Agent 内的 HappyWan，赠送视频为 480p",
+          "tags": [
+            "限产品内使用",
+            "需登录",
+            "480p"
+          ],
+          "validity": "首发周内使用",
+          "deadline": "2026-12-14 23:59（北京时间）",
+          "verifiedAt": "2026-12-08 09:12（北京时间）",
+          "verifiedSource": "官方页面",
+          "claimUrl": "https://fal.ai/happy-wan",
+          "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/fal.ai.png"
+        },
+        {
+          "id": "b9ce07f222",
+          "title": "Qoder 国际版 MiniMax M4 每日限免",
+          "provider": "阿里云 Qoder",
+          "amountText": "免费（每日额度内不扣积分，具体次数以产品内为准）",
+          "amountNote": "每日额度内不扣积分，具体次数以产品内为准",
+          "valueCny": null,
+          "howTo": "新注册用户和个人版付费老用户（Lite、Pro、Pro+、Ultra）自动获得每日免费额度，各端共享，零积分也能用。每天北京时间 0 点重置，当日用完后继续使用会扣积分。试用期已结束的免费账号、团队版和企业版没有这份额度。12 月 12 日 24 点结束。",
+          "scope": "Qoder 国际版各适用产品内选择 MiniMax M4，同一账号多端共享",
+          "tags": [
+            "限产品内使用",
+            "自动发放",
+            "新用户可用",
+            "超额扣积分"
+          ],
+          "validity": null,
+          "deadline": "2026-12-13 00:00（北京时间）",
+          "verifiedAt": "2026-12-08 09:10（北京时间）",
+          "verifiedSource": "官方页面",
+          "claimUrl": "https://docs.qoder.com/zh/events/minimax-m4-discount",
+          "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/docs.qoder.com.png"
+        },
+        {
+          "id": "992fb7f17a",
+          "title": "Qoder 国内版 MiniMax M4 每日限免",
+          "provider": "阿里云 Qoder",
+          "amountText": "免费（每日额度内不扣积分，具体次数以产品内为准）",
+          "amountNote": "每日额度内不扣积分，具体次数以产品内为准",
+          "valueCny": null,
+          "howTo": "新注册用户和个人版付费老用户（含会员卡）自动获得每日免费额度，各端共享，零积分也能用。每天北京时间 0 点重置，当日用完后继续使用会扣积分。试用期已结束的免费账号、团队版和企业版没有这份额度。12 月 12 日 24 点结束。",
+          "scope": "Qoder 国内版各适用产品内选择 MiniMax M4，同一账号多端共享",
+          "tags": [
+            "限产品内使用",
+            "自动发放",
+            "新用户可用",
+            "超额扣积分"
+          ],
+          "validity": null,
+          "deadline": "2026-12-13 00:00（北京时间）",
+          "verifiedAt": "2026-12-08 09:10（北京时间）",
+          "verifiedSource": "官方页面",
+          "claimUrl": "https://docs.qoder.cn/events/minimax-m4-discount",
+          "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/docs.qoder.cn.png"
+        },
         {
           "id": "19631f9e79",
           "title": "Telnyx 新用户送 25 美元 AI 额度",
@@ -681,7 +789,7 @@
           ],
           "validity": "领取后 180 天",
           "deadline": "2027-01-01 00:00（北京时间）",
-          "verifiedAt": "2026-11-30 22:08（北京时间）",
+          "verifiedAt": "2026-12-07 22:02（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://www.siliconflow.cn/news/od7wj9rr23p95uhihmhrombp",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/www.siliconflow.cn.png"
@@ -693,7 +801,7 @@
           "amountText": "≈¥13（2 美元，按模型榜汇率）",
           "amountNote": "2 美元，按模型榜汇率",
           "valueCny": 13,
-          "howTo": "用企业邮箱注册的新用户获赠 2 美元，可用于 Runware 的模型调用，包括自营推理的 DeepSeek V4.1 Flash、GLM-5.3、Kimi K3.1 Pro 等。调用从余额扣减，自动充值需自行设置。约合 DeepSeek V4.1 Flash 2173 万 Token。",
+          "howTo": "用企业邮箱注册的新用户获赠 2 美元，可用于 Runware 的模型调用，包括自营推理的 DeepSeek V4.1 Flash、GLM-5.3、Kimi K3.1 Pro 等。调用从余额扣减，自动充值需自行设置。约合 DeepSeek V4.1 Flash 2171 万 Token。",
           "scope": "所有模型，包括自营推理的 DeepSeek V4.1 Flash、GLM-5.3、Kimi K3.1 Pro，以及图像、视频和语音模型",
           "tags": [
             "需企业邮箱"
@@ -743,7 +851,7 @@
           ],
           "validity": "领券后 10 日内核销",
           "deadline": "2026-12-15 23:59（北京时间）",
-          "verifiedAt": "2026-12-02 22:09（北京时间）",
+          "verifiedAt": "2026-12-08 09:11（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://console.teleai.com.cn/model-service-web/coupon",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/console.teleai.com.cn.png"
@@ -831,21 +939,21 @@
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/docs.qwenwork.cn.png"
         },
         {
-          "id": "e28673d676",
-          "title": "腾讯云混元生 3D 新人领 100 积分",
+          "id": "2442205281",
+          "title": "腾讯云混元生 3D 新人领 100 或 500 积分",
           "provider": "腾讯云 TokenHub",
-          "amountText": "100 积分（暂无适用的积分单独售价，暂不折价）",
-          "amountNote": "暂无适用的积分单独售价，暂不折价",
+          "amountText": "免费（按型号领 100 或 500 积分）",
+          "amountNote": "按型号领 100 或 500 积分",
           "valueCny": null,
-          "howTo": "首次开通后，在模型广场的新人免费体验入口选择混元生 3D。积分用于同名默认推理服务，领取时以控制台显示的额度为准。未开启按量付费时，用完即停。3.6 每次消耗 25 至 75 积分，3.0 和 3.1 每次消耗 15 至 60 积分，极速版每次消耗 15 至 25 积分。",
-          "scope": "Hy3D 3.6、3.1、3.0、Express，以及 Component、Format、Motion、Retopology、Rigging、Texture、UV 和 Polygen Image／Mesh（含 3.0）。领取时以控制台的可选型号为准。；HY-3D-3.0、HY-3D-3.1、HY-3D-Express、HY-3D-Component、HY-3D-Format、HY-3D-Motion、HY-3D-Retopology、HY-3D-Rigging、HY-3D-Texture、HY-3D-UV、HY-3D-3.6、HY-3D-Polygen Image、HY-3D-Polygen Mesh、HY-3D-Polygen Image 3.0、HY-3D-Polygen Mesh 3.0",
+          "howTo": "首次开通后，在模型广场的新人免费体验入口选择混元生 3D。Hy3D 3.6、Texture 3.6 和 Polygen 3.0 系列标示 500 积分，其余表列型号 100 积分。实际可领数量以控制台为准。积分仅抵同名默认推理服务，未开启按量付费时用完即停。",
+          "scope": "Hy3D 3.6、3.1、3.0、Express、Component、Format、Motion、Retopology、Rigging、Texture（含 3.6）、UV 和 Polygen Image／Mesh（含 3.0 和 Flash 3.0）。；HY-3D-3.0、HY-3D-3.1、HY-3D-Express、HY-3D-Component、HY-3D-Format、HY-3D-Motion、HY-3D-Retopology、HY-3D-Rigging、HY-3D-Texture、HY-3D-UV、HY-3D-3.6、HY-3D-Polygen Image、HY-3D-Polygen Mesh、HY-3D-Polygen Image 3.0、HY-3D-Polygen Mesh 3.0、HY-3D-Texture 3.6、HY-3D-Polygen Flash Image 3.0、HY-3D-Polygen Flash Mesh 3.0",
           "tags": [
             "要实名",
             "限新用户"
           ],
           "validity": "领取后 1 年",
           "deadline": "2026-12-31 23:59（北京时间）",
-          "verifiedAt": "2026-11-30 22:08（北京时间）",
+          "verifiedAt": "2026-12-07 22:05（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://cloud.tencent.com/document/product/1823/130053",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/cloud.tencent.com.png"
@@ -917,6 +1025,27 @@
           "verifiedSource": "官方页面",
           "claimUrl": "https://bigmodel.cn/activity/trial-card/PU9MTWG0PM",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/bigmodel.cn.png"
+        },
+        {
+          "id": "42d06b1858",
+          "title": "Agenta 免费版注册赠 500 积分",
+          "provider": "Agenta",
+          "amountText": "500 积分（暂无适用的积分单独售价，暂不折价）",
+          "amountNote": "暂无适用的积分单独售价，暂不折价",
+          "valueCny": null,
+          "howTo": "注册 Agenta 云端免费版，账户创建的组织获赠 500 积分，可在产品内调用内置模型和运行智能体。无需信用卡或另备模型密钥，积分用完后新任务不会启动。",
+          "scope": "Agenta 内置的 Gemini 3.7 Flash、Gemini 3.8 Flash、Gemini 4 Hydrogen、Gemini 4 Argon、Gemini 4 Carbon、Gemini 4 Neon，积分也用于智能体运行时间。",
+          "tags": [
+            "限产品内使用",
+            "限新用户",
+            "无需绑卡"
+          ],
+          "validity": "领取后 12 个月",
+          "deadline": null,
+          "verifiedAt": "2026-12-07 22:05（北京时间）",
+          "verifiedSource": "官方页面",
+          "claimUrl": "https://www.agenta.ai/pricing",
+          "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/www.agenta.ai.png"
         },
         {
           "id": "993cc6d0e1",
@@ -1060,7 +1189,7 @@
           ],
           "validity": "领取后一年",
           "deadline": "2027-03-31 23:59（北京时间）",
-          "verifiedAt": "2026-11-30 22:08（北京时间）",
+          "verifiedAt": "2026-12-07 22:06（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://help.aliyun.com/zh/model-studio/introduction-to-yungongkaiwu",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/help.aliyun.com.png"
@@ -1080,7 +1209,7 @@
           ],
           "validity": null,
           "deadline": "2026-12-15 23:59（北京时间）",
-          "verifiedAt": "2026-12-03 22:02（北京时间）",
+          "verifiedAt": "2026-12-08 09:11（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://www.siliconflow.cn/news/aa52fbe4-3577-4929-8934-b4f3d4981e91",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/www.siliconflow.cn.png"
@@ -1150,7 +1279,7 @@
           "tags": [],
           "validity": null,
           "deadline": null,
-          "verifiedAt": "2026-11-30 22:08（北京时间）",
+          "verifiedAt": "2026-12-07 22:04（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://dots.ai/platform/docs",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/dots.ai.png"
@@ -1416,7 +1545,7 @@
           ],
           "validity": "开放至服务器承载上限",
           "deadline": null,
-          "verifiedAt": "2026-11-30 22:08（北京时间）",
+          "verifiedAt": "2026-12-07 22:02（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://somark.cn/oxr",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/somark.cn.png"
