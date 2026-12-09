@@ -1,10 +1,10 @@
 {
   "meta": {
-    "sourceUpdatedAt": "2026-12-08 15:09",
-    "syncedAt": "2026-12-08T12:22:23.399Z",
-    "fetchedAt": "2026-12-08T12:22:23.399Z",
+    "sourceUpdatedAt": "2026-12-09 09:19",
+    "syncedAt": "2026-12-09T02:30:13.231Z",
+    "fetchedAt": "2026-12-09T02:30:13.231Z",
     "conversionRule": "valueCny 取自「能领多少」中的 ≈¥N / ¥N（人民币元）；标注「不折钱」或无法折算时为 null",
-    "etag": "W/\"free-tokens-1800-md-7a1bb4881bd9efb0\"",
+    "etag": "W/\"free-tokens-1800-md-d20a4bc4bbd2788a\"",
     "totalItems": 73
   },
   "sections": [
@@ -88,7 +88,7 @@
           ],
           "validity": null,
           "deadline": "2026-12-16 00:00（北京时间）",
-          "verifiedAt": "2026-12-07 18:17（北京时间）",
+          "verifiedAt": "2026-12-09 09:19（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://docs.coze.cn/coze-brand-upgrade-for-personal",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/docs.coze.cn.png"
@@ -336,9 +336,9 @@
           "id": "beb6e6d565",
           "title": "Rime 每月 50 美元语音模型额度",
           "provider": "Rime",
-          "amountText": "≈¥333（每月 · 50 美元，按模型榜汇率）",
+          "amountText": "≈¥334（每月 · 50 美元，按模型榜汇率）",
           "amountNote": "每月 · 50 美元，按模型榜汇率",
-          "valueCny": 333,
+          "valueCny": 334,
           "howTo": "可用于 Prism 语音对话、Mist v3 和 Coda v2 语音合成，以及 Rime STT 转文字。50 美元约可合成 1667 分钟 Mist v3。免费额度用完后，需自行升级并绑卡才能继续。免费档限评估和开发，不得上传来电录音、健康信息或他人个人数据，符合条款的输入输出可用于训练。",
           "scope": "所有模型；Prism、Mist v3、Coda v2、Rime STT",
           "tags": [
@@ -383,7 +383,7 @@
           "amountText": "≈¥17（每月 · 2.5 美元，按模型榜汇率）",
           "amountNote": "每月 · 2.5 美元，按模型榜汇率",
           "valueCny": 17,
-          "howTo": "Build 免费档通过 LiveKit Inference 调用文本、语音识别、语音合成和实时语音模型，支持 SDK 接入。额度用尽后停止新请求，不产生超额费用。另送的 1,000 分钟 Agent 托管时长不等于模型推理时长。约合 DeepSeek V4.1 Flash 2714 万 Token。",
+          "howTo": "Build 免费档通过 LiveKit Inference 调用文本、语音识别、语音合成和实时语音模型，支持 SDK 接入。额度用尽后停止新请求，不产生超额费用。另送的 1,000 分钟 Agent 托管时长不等于模型推理时长。约合 DeepSeek V4.1 Flash 2717 万 Token。",
           "scope": "LiveKit Inference 支持的模型，如 Gemma 4 31B、DeepSeek V4.1 Flash、GPT-6.1 Sol、Gemini 4 Hydrogen、Deepgram Flux、Cartesia Sonic 3.6；自带厂商 API Key 的插件费用不抵扣；Gemma 4 31 B、DeepSeek V4 Pro、Kimi K2.6、Gemini 3.8 Flash、GPT-6.1 Terra、GPT-6 Sol、GPT-6 Luna、GPT-5.6 Luna、GPT-5.6 Sol、GPT-5.6 Terra、Deepgram Nova-3、Fish Audio S2.1 Pro、AssemblyAI Universal-3.6 Pro Streaming、Rime Coda、Rime Prism、GPT Realtime 2.1、Gemini 3.8 Live、Gemini 4 Argon、Gemini 4 Neon",
           "tags": [
             "需开发接入"
@@ -525,26 +525,45 @@
       "declaredCount": 49,
       "items": [
         {
-          "id": "19bb25f79e",
-          "title": "Devin 命令行限时免费用 SWE-2.1",
-          "provider": "Devin CLI",
-          "amountText": "免费（标准 SWE-2.1 限时免费，账号可用状态以客户端为准）",
-          "amountNote": "标准 SWE-2.1 限时免费，账号可用状态以客户端为准",
+          "id": "045917ad31",
+          "title": "电信星辰 MaaS 领 10 亿 Token",
+          "provider": "中国电信 星辰MaaS",
+          "amountText": "10 亿 Token（模型未收录于模型榜，暂不折价）",
+          "amountNote": "模型未收录于模型榜，暂不折价",
           "valueCny": null,
-          "howTo": "登录 Devin 后，在命令行客户端选择标准版 SWE-2.1。个人免费档也参加，限免调用不扣常规用量。活动到北京时间 12 月 9 日 16 点结束，之后按官方费率计费。Ultrafast 和云端会话不参加。",
-          "scope": "Devin 命令行客户端内的标准版 SWE-2.1",
+          "howTo": "主账号限领一次，子账号不能领。领券后在电脑端登录星辰 MaaS，到「开通管理」用券 0 元购买资源包。平台另有按量后付费，开通前在控制台确认额度用完后的计费规则。",
+          "scope": "Xing4.1-Preview",
           "tags": [
-            "限产品内使用",
-            "仅电脑端",
-            "免费账号可用",
+            "仅主账号",
+            "每账号限领一次",
+            "电脑端核销"
+          ],
+          "validity": "领券后 10 日内核销",
+          "deadline": "2026-12-15 23:59（北京时间）",
+          "verifiedAt": "2026-12-08 09:11（北京时间）",
+          "verifiedSource": "官方页面",
+          "claimUrl": "https://console.teleai.com.cn/model-service-web/coupon",
+          "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/console.teleai.com.cn.png"
+        },
+        {
+          "id": "e6d8f8b124",
+          "title": "硅基流动 Xing4.1-Preview 限时免费",
+          "provider": "硅基流动",
+          "amountText": "免费（输入、输出和缓存命中限时免费）",
+          "amountNote": "输入、输出和缓存命中限时免费",
+          "valueCny": null,
+          "howTo": "完成实名认证后可直接通过硅基流动的模型接口调用。限免期间输入、输出和缓存命中均免费，12 月 16 日起恢复收费。",
+          "scope": "Xing4.1-Preview",
+          "tags": [
+            "要实名",
             "免费期后收费"
           ],
           "validity": null,
-          "deadline": "2026-12-09 16:00（北京时间）",
-          "verifiedAt": "2026-12-08 09:15（北京时间）",
+          "deadline": "2026-12-15 23:59（北京时间）",
+          "verifiedAt": "2026-12-09 09:19（北京时间）",
           "verifiedSource": "官方页面",
-          "claimUrl": "https://docs.devin.ai/desktop/models",
-          "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/docs.devin.ai.png"
+          "claimUrl": "https://www.siliconflow.cn/news/aa52fbe4-3577-4929-8934-b4f3d4981e91",
+          "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/www.siliconflow.cn.png"
         },
         {
           "id": "f9f669abdc",
@@ -566,6 +585,25 @@
           "verifiedSource": "官方页面",
           "claimUrl": "https://fal.ai/happy-wan",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/fal.ai.png"
+        },
+        {
+          "id": "487a7be140",
+          "title": "Opper 限时免费调用 Bienenelfe 1.1",
+          "provider": "Opper",
+          "amountText": "免费（限时免费调用）",
+          "amountNote": "限时免费调用",
+          "valueCny": null,
+          "howTo": "Aleph Alpha 的 Bienenelfe 1.1 原名 Kolibri 1.1。在 Opper 注册后可用体验台或模型接口调用 Aleph Alpha 直供线路。限免期间输入和输出均为 0 美元，到期恢复计价。",
+          "scope": "Aleph Alpha 直供的 Bienenelfe 1.1（原 Kolibri 1.1）",
+          "tags": [
+            "到期恢复计价"
+          ],
+          "validity": null,
+          "deadline": "2026-12-15 08:00（北京时间）",
+          "verifiedAt": "2026-12-05 22:09（北京时间）",
+          "verifiedSource": "官方页面",
+          "claimUrl": "https://opper.ai/aleph-alpha/bienenelfe-1-1",
+          "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/opper.ai.png"
         },
         {
           "id": "b9ce07f222",
@@ -730,7 +768,7 @@
           ],
           "validity": "最长 14 天，5 美元额度用完即结束",
           "deadline": null,
-          "verifiedAt": "2026-12-01 22:07（北京时间）",
+          "verifiedAt": "2026-12-08 22:02（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://zed.dev/docs/account/plans-and-pricing",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/zed.dev.png"
@@ -781,7 +819,7 @@
           "amountText": "≈¥13（2 美元，按模型榜汇率）",
           "amountNote": "2 美元，按模型榜汇率",
           "valueCny": 13,
-          "howTo": "用企业邮箱注册的新用户获赠 2 美元，可用于 Runware 的模型调用，包括自营推理的 DeepSeek V4.1 Flash、GLM-5.3、Kimi K3.1 Pro 等。调用从余额扣减，自动充值需自行设置。约合 DeepSeek V4.1 Flash 2171 万 Token。",
+          "howTo": "用企业邮箱注册的新用户获赠 2 美元，可用于 Runware 的模型调用，包括自营推理的 DeepSeek V4.1 Flash、GLM-5.3、Kimi K3.1 Pro 等。调用从余额扣减，自动充值需自行设置。约合 DeepSeek V4.1 Flash 2174 万 Token。",
           "scope": "所有模型，包括自营推理的 DeepSeek V4.1 Flash、GLM-5.3、Kimi K3.1 Pro，以及图像、视频和语音模型",
           "tags": [
             "需企业邮箱"
@@ -814,27 +852,6 @@
           "verifiedSource": "官方页面",
           "claimUrl": "https://help.aliyun.com/zh/model-studio/new-free-quota",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/help.aliyun.com.png"
-        },
-        {
-          "id": "045917ad31",
-          "title": "电信星辰 MaaS 领 10 亿 Token",
-          "provider": "中国电信 星辰MaaS",
-          "amountText": "10 亿 Token（模型未收录于模型榜，暂不折价）",
-          "amountNote": "模型未收录于模型榜，暂不折价",
-          "valueCny": null,
-          "howTo": "主账号限领一次，子账号不能领。领券后在电脑端登录星辰 MaaS，到「开通管理」用券 0 元购买资源包。平台另有按量后付费，开通前在控制台确认额度用完后的计费规则。",
-          "scope": "Xing4.1-Preview",
-          "tags": [
-            "仅主账号",
-            "每账号限领一次",
-            "电脑端核销"
-          ],
-          "validity": "领券后 10 日内核销",
-          "deadline": "2026-12-15 23:59（北京时间）",
-          "verifiedAt": "2026-12-08 09:11（北京时间）",
-          "verifiedSource": "官方页面",
-          "claimUrl": "https://console.teleai.com.cn/model-service-web/coupon",
-          "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/console.teleai.com.cn.png"
         },
         {
           "id": "e855344407",
@@ -917,6 +934,27 @@
           "verifiedSource": "官方页面",
           "claimUrl": "https://docs.qwenwork.cn/activity/desktop-activation-benefit",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/docs.qwenwork.cn.png"
+        },
+        {
+          "id": "c450fdd842",
+          "title": "千问创作首次生成 HappyWan 视频免费",
+          "provider": "千问创作",
+          "amountText": "1 段（按次赠送，暂不折价）",
+          "amountNote": "按次赠送，暂不折价",
+          "valueCny": null,
+          "howTo": "登录千问创作网页版或千问 App，在视频生成中选择 HappyWan，可免费生成首段视频，无需开会员。官方未公布活动截止日。",
+          "scope": "千问创作网页端和千问 App 内的 HappyWan 视频生成",
+          "tags": [
+            "限产品内使用",
+            "无需会员",
+            "需登录"
+          ],
+          "validity": null,
+          "deadline": null,
+          "verifiedAt": "2026-12-08 22:04（北京时间）",
+          "verifiedSource": "官方页面",
+          "claimUrl": "https://create.qianwen.com/",
+          "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/create.qianwen.com.png"
         },
         {
           "id": "2442205281",
@@ -1152,26 +1190,6 @@
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/help.aliyun.com.png"
         },
         {
-          "id": "e6d8f8b124",
-          "title": "硅基流动 Xing4.1-Preview 限时免费",
-          "provider": "硅基流动",
-          "amountText": "免费（输入、输出和缓存命中限时免费）",
-          "amountNote": "输入、输出和缓存命中限时免费",
-          "valueCny": null,
-          "howTo": "完成实名认证后可直接通过硅基流动的模型接口调用。限免期间输入、输出和缓存命中均免费，12 月 16 日起恢复收费。",
-          "scope": "Xing4.1-Preview",
-          "tags": [
-            "要实名",
-            "免费期后收费"
-          ],
-          "validity": null,
-          "deadline": "2026-12-15 23:59（北京时间）",
-          "verifiedAt": "2026-12-08 09:11（北京时间）",
-          "verifiedSource": "官方页面",
-          "claimUrl": "https://www.siliconflow.cn/news/aa52fbe4-3577-4929-8934-b4f3d4981e91",
-          "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/www.siliconflow.cn.png"
-        },
-        {
           "id": "05a1636b1c",
           "title": "面壁 MiniCPM-OCR API 限时免费",
           "provider": "面壁智能 MiniCPM",
@@ -1255,7 +1273,7 @@
           ],
           "validity": null,
           "deadline": null,
-          "verifiedAt": "2026-12-01 22:06（北京时间）",
+          "verifiedAt": "2026-12-08 22:02（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://mimo.mi.com/docs/zh-CN/price/pay-as-you-go",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/mimo.mi.com.png"
@@ -1319,25 +1337,6 @@
           "verifiedSource": "官方页面",
           "claimUrl": "https://opencode.ai/docs/console/models/",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/opencode.ai.png"
-        },
-        {
-          "id": "487a7be140",
-          "title": "Opper 限时免费调用 Bienenelfe 1.1",
-          "provider": "Opper",
-          "amountText": "免费（限时免费调用）",
-          "amountNote": "限时免费调用",
-          "valueCny": null,
-          "howTo": "Aleph Alpha 的 Bienenelfe 1.1 原名 Kolibri 1.1。在 Opper 注册后可用体验台或模型接口调用 Aleph Alpha 直供线路。限免期间输入和输出均为 0 美元，到期恢复计价。",
-          "scope": "Aleph Alpha 直供的 Bienenelfe 1.1（原 Kolibri 1.1）",
-          "tags": [
-            "到期恢复计价"
-          ],
-          "validity": null,
-          "deadline": "2026-12-15 08:00（北京时间）",
-          "verifiedAt": "2026-12-05 22:09（北京时间）",
-          "verifiedSource": "官方页面",
-          "claimUrl": "https://opper.ai/aleph-alpha/bienenelfe-1-1",
-          "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/opper.ai.png"
         },
         {
           "id": "a6e4f08764",
@@ -1459,7 +1458,7 @@
           ],
           "validity": null,
           "deadline": null,
-          "verifiedAt": "2026-12-01 22:06（北京时间）",
+          "verifiedAt": "2026-12-08 22:02（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://www.qiniu.com/ai/models",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/www.qiniu.com.png"
