@@ -1,11 +1,11 @@
 {
   "meta": {
-    "sourceUpdatedAt": "2026-12-10 06:41",
-    "syncedAt": "2026-12-10T02:30:14.069Z",
-    "fetchedAt": "2026-12-10T02:30:14.069Z",
+    "sourceUpdatedAt": "2026-12-10 18:22",
+    "syncedAt": "2026-12-10T15:58:56.707Z",
+    "fetchedAt": "2026-12-10T15:58:56.707Z",
     "conversionRule": "valueCny 取自「能领多少」中的 ≈¥N / ¥N（人民币元）；标注「不折钱」或无法折算时为 null",
-    "etag": "W/\"free-tokens-1800-md-5e29bf6e9b939867\"",
-    "totalItems": 59
+    "etag": "W/\"free-tokens-1494-md-09a191d332869dbd\"",
+    "totalItems": 60
   },
   "sections": [
     {
@@ -403,7 +403,7 @@
     {
       "key": "other",
       "name": "其他福利",
-      "declaredCount": 41,
+      "declaredCount": 42,
       "items": [
         {
           "id": "045917ad31",
@@ -572,6 +572,26 @@
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/vmodel.ai.png"
         },
         {
+          "id": "5c44e6f50f",
+          "title": "商汤小浣熊新用户免费领最高 9,000 积分",
+          "provider": "商汤 小浣熊",
+          "amountText": "≈¥51（9000 积分，按按官方积分规则中个人升级版大包 19.90 元 / 3500 积分折算）",
+          "amountNote": "9000 积分，按按官方积分规则中个人升级版大包 19.90 元 / 3500 积分折算",
+          "valueCny": 51,
+          "howTo": "首次注册自动得 3,000 积分，首次登录桌面端和手机应用各再得 3,000 积分，三个任务合计最高 9,000 积分，无须邀请或付费。桌面端请使用当前版本。积分用于小浣熊内的问答、数据分析等任务，奖励积分到账后有效 1 年。活动页上的 12,000 积分上限还包含受邀活跃和首次付费奖励。",
+          "scope": "小浣熊内可用的日日新 SenseNova 模型及 AI 办公任务，按实际用量扣积分",
+          "tags": [
+            "限新用户",
+            "最高额度需两端登录"
+          ],
+          "validity": "奖励积分到账后 1 年",
+          "deadline": null,
+          "verifiedAt": "2026-12-10 18:22（北京时间）",
+          "verifiedSource": "官方页面",
+          "claimUrl": "https://xiaohuanxiong.com/events/tasks",
+          "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/xiaohuanxiong.com.png"
+        },
+        {
           "id": "e7892c7499",
           "title": "Drex 新人 5 美元模型调用额度",
           "provider": "Nace AI",
@@ -730,7 +750,7 @@
           ],
           "validity": "激活会员后 30 天",
           "deadline": null,
-          "verifiedAt": "2026-12-10 00:37（北京时间）",
+          "verifiedAt": "2026-12-10 18:22（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://docs.qwenwork.cn/activity/desktop-activation-benefit",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/docs.qwenwork.cn.png"
