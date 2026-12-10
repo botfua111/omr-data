@@ -1,17 +1,17 @@
 {
   "meta": {
-    "sourceUpdatedAt": "2026-12-09 18:07",
-    "syncedAt": "2026-12-09T13:39:18.374Z",
-    "fetchedAt": "2026-12-09T13:39:18.374Z",
+    "sourceUpdatedAt": "2026-12-10 06:41",
+    "syncedAt": "2026-12-10T02:30:14.069Z",
+    "fetchedAt": "2026-12-10T02:30:14.069Z",
     "conversionRule": "valueCny 取自「能领多少」中的 ≈¥N / ¥N（人民币元）；标注「不折钱」或无法折算时为 null",
-    "etag": "W/\"free-tokens-1800-md-296edf6fb024ad81\"",
-    "totalItems": 72
+    "etag": "W/\"free-tokens-1800-md-5e29bf6e9b939867\"",
+    "totalItems": 59
   },
   "sections": [
     {
       "key": "daily",
       "name": "每天都能领",
-      "declaredCount": 13,
+      "declaredCount": 10,
       "items": [
         {
           "id": "e606001285",
@@ -28,7 +28,7 @@
           ],
           "validity": "按积分条款，登录积分次日凌晨 5 点清零",
           "deadline": null,
-          "verifiedAt": "2026-12-05 22:08（北京时间）",
+          "verifiedAt": "2026-12-10 00:37（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://lf3-cdn-tos.draftstatic.com/obj/ies-hotsoon-draft/music/credit_terms.html",
           "logo": null
@@ -49,7 +49,7 @@
           ],
           "validity": "当日领取当日有效",
           "deadline": "2026-12-31 23:59（北京时间）",
-          "verifiedAt": "2026-12-06 22:04（北京时间）",
+          "verifiedAt": "2026-12-10 00:37（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://support.huaweicloud.com/offers-codeartsagent/codeartsagent_offers_0004.html",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/support.huaweicloud.com.png"
@@ -61,14 +61,14 @@
           "amountText": "120 积分（每天 · 暂无适用的积分单独售价，暂不折价）",
           "amountNote": "每天 · 暂无适用的积分单独售价，暂不折价",
           "valueCny": null,
-          "howTo": "个人免费版登录扣子即可领取，每个账号每天一次，无需订阅。12 月 11 日起，扣子更名为 TRAE 轻量版。活动期间日领积分由 60 提高到 120。",
+          "howTo": "个人免费版登录即可领取，每个账号每天限领 1 次，无需订阅。活动期间每日登录积分由 60 翻倍至 120。12 月 11 日起扣子升级为 TRAE 轻量版（lite.trae.cn），绑定 TRAE 账号后无论是否付费会员，双端积分余额均可共享通用。",
           "scope": "可抵扣扣子智能体或工作流里的豆包·2.1·turbo 模型用量。",
           "tags": [
             "限产品内使用"
           ],
-          "validity": null,
+          "validity": "领取后 1 天有效",
           "deadline": "2026-12-16 00:00（北京时间）",
-          "verifiedAt": "2026-12-09 09:19（北京时间）",
+          "verifiedAt": "2026-12-10 01:56（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://docs.coze.cn/coze-brand-upgrade-for-personal",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/docs.coze.cn.png"
@@ -87,7 +87,7 @@
           ],
           "validity": "领取后 7 天",
           "deadline": null,
-          "verifiedAt": "2026-12-07 22:04（北京时间）",
+          "verifiedAt": "2026-12-10 00:37（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://docs.meoo.com/pricing",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/docs.meoo.com.png"
@@ -108,7 +108,7 @@
           ],
           "validity": "日赠当日有效，具体到期时间见账户",
           "deadline": null,
-          "verifiedAt": "2026-12-07 09:20（北京时间）",
+          "verifiedAt": "2026-12-10 00:37（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://modelscope.cn/docs/magicube/intro",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/modelscope.cn.png"
@@ -130,31 +130,10 @@
           ],
           "validity": "每天重置，未用额度不累积",
           "deadline": null,
-          "verifiedAt": "2026-12-02 22:05（北京时间）",
+          "verifiedAt": "2026-12-10 00:37（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://acemusic.ai/zh/pricing/",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/acemusic.ai.png"
-        },
-        {
-          "id": "6171d36d69",
-          "title": "Agenta 免费版每月最多 10 天送每日 75 积分",
-          "provider": "Agenta",
-          "amountText": "75 积分（每天 · 暂无适用的积分单独售价，暂不折价）",
-          "amountNote": "每天 · 暂无适用的积分单独售价，暂不折价",
-          "valueCny": null,
-          "howTo": "使用 Agenta 云端免费版的当天获赠 75 积分，每月最多 10 天。积分可调用产品内置模型和运行智能体，北京时间每天 8 点清零，不累计。无需信用卡，积分用完后新任务不会启动。",
-          "scope": "Agenta 内置的 Gemini 3.7 Flash、Gemini 3.8 Flash、Gemini 4 Hydrogen、Gemini 4 Argon、Gemini 4 Carbon、Gemini 4 Neon，积分也用于智能体运行时间。",
-          "tags": [
-            "限产品内使用",
-            "每月最多10天",
-            "无需绑卡"
-          ],
-          "validity": "至下一个北京时间 8 点",
-          "deadline": null,
-          "verifiedAt": "2026-12-07 22:06（北京时间）",
-          "verifiedSource": "官方页面",
-          "claimUrl": "https://www.agenta.ai/pricing",
-          "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/www.agenta.ai.png"
         },
         {
           "id": "8d4b249ecb",
@@ -170,31 +149,10 @@
           ],
           "validity": "每天北京时间 8 点重置，不累积",
           "deadline": null,
-          "verifiedAt": "2026-12-06 22:03（北京时间）",
+          "verifiedAt": "2026-12-10 01:56（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://developers.cloudflare.com/workers-ai/platform/pricing/",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/developers.cloudflare.com.png"
-        },
-        {
-          "id": "e25056571c",
-          "title": "EKHOS AI 每天免费本地转写 1 次，最长 30 分钟",
-          "provider": "EKHOS AI",
-          "amountText": "1 次（每天 · 按次赠送，暂不折价）",
-          "amountNote": "每天 · 按次赠送，暂不折价",
-          "valueCny": null,
-          "howTo": "在 Windows 10 或更新版本安装 EKHOS AI。免费档需验证邮箱，每天登录一次，即可在电脑上离线转写音频、视频或录音。每台电脑限一位用户。",
-          "scope": "EKHOS AI 免费档的本地 Whisper 语音转写",
-          "tags": [
-            "限产品内使用",
-            "仅电脑端",
-            "仅 Windows"
-          ],
-          "validity": null,
-          "deadline": null,
-          "verifiedAt": "2026-12-04 22:07（北京时间）",
-          "verifiedSource": "官方页面",
-          "claimUrl": "https://ekhos.ai/membership-account/pricing/",
-          "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/ekhos.ai.png"
         },
         {
           "id": "1055341ff0",
@@ -212,7 +170,7 @@
           ],
           "validity": "免费版下架时间未公布",
           "deadline": null,
-          "verifiedAt": "2026-12-06 22:07（北京时间）",
+          "verifiedAt": "2026-12-10 00:37（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://docs.fortytwo.network/docs/limits",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/docs.fortytwo.network.png"
@@ -233,30 +191,10 @@
           ],
           "validity": "每笔到账后 30 天",
           "deadline": null,
-          "verifiedAt": "2026-11-28 22:05（北京时间）",
+          "verifiedAt": "2026-12-10 00:37（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://code.phanthy.com/work/daily",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/code.phanthy.com.png"
-        },
-        {
-          "id": "5131d8a505",
-          "title": "Qoder 国内版免费试用期每天领 100 Credits",
-          "provider": "阿里云 Qoder",
-          "amountText": "100 Credits（每天 · 暂无适用的Credits单独售价，暂不折价）",
-          "amountNote": "每天 · 暂无适用的Credits单独售价，暂不折价",
-          "valueCny": null,
-          "howTo": "北京时间每天 10 点至次日 10 点前，在 Qoder CN 桌面端、手机端或 IDE 主动领 100 通用 Credits，每轮一次。免费账号可在两周 Pro 试用期内领取，个人付费订阅和会员卡有效期内也可领。已领额度可在 Qoder CN 全系产品使用，不能当 API。",
-          "scope": "Qoder CN 的通用 Credits，试用期可用 Qwen3.8-Max、Qwen3.8-Flash 等模型，各功能按账号权益开放；Qwen3.8 Max",
-          "tags": [
-            "限产品内使用",
-            "需在试用期或会员有效期"
-          ],
-          "validity": "领取后 30 天",
-          "deadline": null,
-          "verifiedAt": "2026-12-07 22:02（北京时间）",
-          "verifiedSource": "官方页面",
-          "claimUrl": "https://docs.qoder.cn/events/100credits",
-          "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/docs.qoder.cn.png"
         },
         {
           "id": "b15d022cb8",
@@ -273,7 +211,7 @@
           ],
           "validity": "领取后 31 天",
           "deadline": null,
-          "verifiedAt": "2026-12-04 22:07（北京时间）",
+          "verifiedAt": "2026-12-10 00:37（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://docs.trae.cn/ide_plans-and-billing",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/docs.trae.cn.png"
@@ -300,7 +238,7 @@
           ],
           "validity": "从开通时起每 7 天刷新，未用不结转",
           "deadline": null,
-          "verifiedAt": "2026-12-03 22:06（北京时间）",
+          "verifiedAt": "2026-12-10 00:37（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://maas.unisound.com/docs/token-plan/overview",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/maas.unisound.com.png"
@@ -310,7 +248,7 @@
     {
       "key": "monthly",
       "name": "每月都能领",
-      "declaredCount": 9,
+      "declaredCount": 7,
       "items": [
         {
           "id": "beb6e6d565",
@@ -319,17 +257,18 @@
           "amountText": "≈¥334（每月 · 50 美元，按模型榜汇率）",
           "amountNote": "每月 · 50 美元，按模型榜汇率",
           "valueCny": 334,
-          "howTo": "可用于 Prism 语音对话、Mist v3 和 Coda v2 语音合成，以及 Rime STT 转文字。50 美元约可合成 1667 分钟 Mist v3。免费额度用完后，需自行升级并绑卡才能继续。免费档限评估和开发，不得上传来电录音、健康信息或他人个人数据，符合条款的输入输出可用于训练。",
+          "howTo": "全系模型不支持中文（仅支持英语、西语、日语等外语）。每月 50 美元可用于 Prism、Mist v3、Coda v2 语音合成及 Rime STT（约 1667 分钟 Mist v3），用完须自行升级绑卡。免费档限评估和开发，不得上传来电录音或健康信息，输入输出可用于训练。",
           "scope": "所有模型；Prism、Mist v3、Coda v2、Rime STT",
           "tags": [
             "无需绑卡",
             "限商业用途",
             "限评估和开发",
-            "年满 18 岁"
+            "年满 18 岁",
+            "不支持中文"
           ],
           "validity": "每月刷新，不结转",
           "deadline": null,
-          "verifiedAt": "2026-12-06 22:03（北京时间）",
+          "verifiedAt": "2026-12-10 01:56（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://www.rime.ai/pricing",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/www.rime.ai.png"
@@ -351,7 +290,7 @@
           ],
           "validity": "按注册日发放，下次发放时过期",
           "deadline": null,
-          "verifiedAt": "2026-12-03 22:06（北京时间）",
+          "verifiedAt": "2026-12-10 00:37（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://console.nace.ai/docs/drex/reference/pricing",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/console.nace.ai.png"
@@ -363,14 +302,14 @@
           "amountText": "≈¥17（每月 · 2.5 美元，按模型榜汇率）",
           "amountNote": "每月 · 2.5 美元，按模型榜汇率",
           "valueCny": 17,
-          "howTo": "Build 免费档通过 LiveKit Inference 调用文本、语音识别、语音合成和实时语音模型，支持 SDK 接入。额度用尽后停止新请求，不产生超额费用。另送的 1,000 分钟 Agent 托管时长不等于模型推理时长。约合 DeepSeek V4.1 Flash 2717 万 Token。",
+          "howTo": "Build 免费档通过 LiveKit Inference 调用文本、语音识别、语音合成和实时语音模型，支持 SDK 接入。额度用尽后停止新请求，不产生超额费用。另送的 1,000 分钟 Agent 托管时长不等于模型推理时长。约合 DeepSeek V4.1 Flash 2718 万 Token。",
           "scope": "LiveKit Inference 支持的模型，如 Gemma 4 31B、DeepSeek V4.1 Flash、GPT-6.1 Sol、Gemini 4 Hydrogen、Deepgram Flux、Cartesia Sonic 3.6；自带厂商 API Key 的插件费用不抵扣；Gemma 4 31 B、DeepSeek V4 Pro、Kimi K2.6、Gemini 3.8 Flash、GPT-6.1 Terra、GPT-6 Sol、GPT-6 Luna、GPT-5.6 Luna、GPT-5.6 Sol、GPT-5.6 Terra、Deepgram Nova-3、Fish Audio S2.1 Pro、AssemblyAI Universal-3.6 Pro Streaming、Rime Coda、Rime Prism、GPT Realtime 2.1、Gemini 3.8 Live、Gemini 4 Argon、Gemini 4 Neon",
           "tags": [
             "需开发接入"
           ],
           "validity": "每月 1 日刷新，未用额度不结转",
           "deadline": null,
-          "verifiedAt": "2026-12-01 22:06（北京时间）",
+          "verifiedAt": "2026-12-10 00:37（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://livekit.com/pricing",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/livekit.com.png"
@@ -382,59 +321,19 @@
           "amountText": "¥10（每月 · 面值）",
           "amountNote": "每月 · 面值",
           "valueCny": 10,
-          "howTo": "每月 1 日向已使用百灵新计费平台的计费账户发 10 元 Token 抵扣券，可抵扣模型 API；当月有效、不结转。月中完成升级不补发当月券，从下月 1 日开始发放。",
-          "scope": "百灵开放平台上的所有模型，按各模型实际计费金额抵扣",
+          "howTo": "每月 1 日向已使用百灵新计费平台的计费账户发 10 元 Token 抵扣券（当月有效、不结转；月中升级次月 1 日起发），新用户注册另送 20 元券。需完成支付宝账号绑定后获取密钥，同时兼容 OpenAI 与 Anthropic 协议，默认限流 2 QPS。约合 Ling-3.2-flash 781 万 Token。",
+          "scope": "百灵开放平台全系模型，含 Ling-3.2-flash、Ling-3.2-air、Ling-3.1-flash 与 Ming-Flash-Omni 等，按实际计费抵扣；Ling 3.1 Flash",
           "tags": [
+            "要实名",
             "新计费平台",
             "月中升级不补发"
           ],
           "validity": "当月有效",
           "deadline": null,
-          "verifiedAt": "2026-12-05 22:09（北京时间）",
+          "verifiedAt": "2026-12-10 01:56（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://developer.ant-ling.com/zh-CN/docs/getting-started/changelog/billing-upgrade/",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/developer.ant-ling.com.png"
-        },
-        {
-          "id": "b6acc3a18b",
-          "title": "EdgeOne Makers 每月 50 万 Token",
-          "provider": "腾讯 EdgeOne",
-          "amountText": "≈¥0.3（每月 · 50 万 Token，按 DeepSeek V4.1 Flash 官方价）",
-          "amountNote": "每月 · 50 万 Token，按 DeepSeek V4.1 Flash 官方价",
-          "valueCny": 0.3,
-          "howTo": "Makers 免费版每个账号每月共享 50 万 Token，适合演示、教学和技术验证。聊天模型可通过兼容 OpenAI／Anthropic 的 API 调用；Jev 使用原生 System One 决策接口。内置模型勿用于生产环境，自带厂商密钥的调用按厂商账户另计费；额度商业化后可能调整。",
-          "scope": "内置 DeepSeek V4 Pro／V4 Flash／V4.1 Flash、Kimi K2.6、MiniMax M3／M2.7、混元 Hy3、朱雀及 Jev 决策模型；自带厂商密钥的模型不使用此额度；DeepSeek V4.1 Flash",
-          "tags": [
-            "仅限技术验证",
-            "账号共享额度",
-            "自接密钥另收费"
-          ],
-          "validity": null,
-          "deadline": null,
-          "verifiedAt": "2026-12-07 22:06（北京时间）",
-          "verifiedSource": "官方页面",
-          "claimUrl": "https://pages.edgeone.ai/zh/document/limits-and-quotas",
-          "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/pages.edgeone.ai.png"
-        },
-        {
-          "id": "6298ea8057",
-          "title": "书生·端砚测试期每月送免费墨点",
-          "provider": "书生·端砚",
-          "amountText": "免费（测试期每月免费墨点，数量以账户为准）",
-          "amountNote": "测试期每月免费墨点，数量以账户为准",
-          "valueCny": null,
-          "howTo": "测试期每月赠送墨点，具体数量在「科研模型」查看；创建 API Key 后可调用平台模型，多个 Key 共用余额。调用按模型当前价格扣点，可在用量查询中查看消耗。",
-          "scope": "Token Plan 所有模型，如 DeepSeek-V4.1-Flash-1017、GLM-5.3、Qwen3.8-27B；各模型按当前价格消耗墨点；DeepSeek V4.1 Flash 1017",
-          "tags": [
-            "测试期福利",
-            "额度以账户为准"
-          ],
-          "validity": "开通次日为计费日，按账户月度周期清空",
-          "deadline": null,
-          "verifiedAt": "2026-11-27 22:11（北京时间）",
-          "verifiedSource": "官方页面",
-          "claimUrl": "https://www.shlab.org.cn/news/5444294",
-          "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/www.shlab.org.cn.png"
         },
         {
           "id": "d330ca8f99",
@@ -452,30 +351,32 @@
           ],
           "validity": "每个订阅周期重置，不结转",
           "deadline": null,
-          "verifiedAt": "2026-12-03 22:06（北京时间）",
+          "verifiedAt": "2026-12-10 00:37（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://elevenlabs.io/pricing",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/elevenlabs.io.png"
         },
         {
-          "id": "a643678479",
-          "title": "Synthesia 免费档每月领 500 积分",
-          "provider": "Synthesia",
-          "amountText": "500 积分（每月 · 暂无适用的积分单独售价，暂不折价）",
+          "id": "fa683fb0d8",
+          "title": "PhanthyWork 体验版每 30 天发 3000 积分",
+          "provider": "范式 PhanthyWork",
+          "amountText": "3000 积分（每月 · 暂无适用的积分单独售价，暂不折价）",
           "amountNote": "每月 · 暂无适用的积分单独售价，暂不折价",
           "valueCny": null,
-          "howTo": "Basic 免费档每月有 500 积分，另含 10 分钟 Studio 视频创作或配音。积分可在网页生成配图或短视频，一条带声音的 720p Veo 3.1 Fast 短片消耗 48 积分，每月最多生成 3 条这类视频素材。",
-          "scope": "Synthesia 网页内的 Veo 3.1、Veo 3.1 Fast、FLUX.2 等可用模型",
+          "howTo": "体验版限时免费。使用中国大陆手机号完成注册和短信验证后，免费套餐每 30 天发放 3,000 积分，登录桌面端并通过设备奖励资格核验后即可使用，可与每日自动签到 300 积分叠加。",
+          "scope": "体验版限时开放全部模型，含 GLM-5.4、GLM-5.3、Kimi K3.1 Pro、DeepSeek V4.1 Flash 1017、Phai-A1 等；GLM-5.3 Flash、Kimi K3、Kimi K2.7 Code",
           "tags": [
             "限产品内使用",
-            "每月最多 3 条短片"
+            "仅电脑端",
+            "大陆手机号",
+            "设备需符合奖励资格"
           ],
-          "validity": "每月刷新",
+          "validity": "每 30 天发放",
           "deadline": null,
-          "verifiedAt": "2026-12-05 22:10（北京时间）",
+          "verifiedAt": "2026-12-10 01:56（北京时间）",
           "verifiedSource": "官方页面",
-          "claimUrl": "https://www.synthesia.io/pricing",
-          "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/www.synthesia.io.png"
+          "claimUrl": "https://code.phanthy.com/token-plan",
+          "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/code.phanthy.com.png"
         },
         {
           "id": "5f8379ea36",
@@ -492,7 +393,7 @@
           ],
           "validity": "当月有效",
           "deadline": null,
-          "verifiedAt": "2026-12-06 22:08（北京时间）",
+          "verifiedAt": "2026-12-10 00:37（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://www.trae.cn/pricing",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/www.trae.cn.png"
@@ -502,7 +403,7 @@
     {
       "key": "other",
       "name": "其他福利",
-      "declaredCount": 49,
+      "declaredCount": 41,
       "items": [
         {
           "id": "045917ad31",
@@ -511,16 +412,17 @@
           "amountText": "10 亿 Token（模型未收录于模型榜，暂不折价）",
           "amountNote": "模型未收录于模型榜，暂不折价",
           "valueCny": null,
-          "howTo": "主账号限领一次，子账号不能领。领券后在电脑端登录星辰 MaaS，到「开通管理」用券 0 元购买资源包。平台另有按量后付费，开通前在控制台确认额度用完后的计费规则。",
+          "howTo": "主账号限领一次，子账号不能领。领券后须在电脑端登录星辰 MaaS 控制台完成实名认证，到「开通管理」用券 0 元购买资源包。平台另有按量后付费，开通前在控制台确认额度用完后的计费规则。",
           "scope": "Xing4.1-Preview",
           "tags": [
+            "要实名",
             "仅主账号",
             "每账号限领一次",
             "电脑端核销"
           ],
           "validity": "领券后 10 日内核销",
           "deadline": "2026-12-15 23:59（北京时间）",
-          "verifiedAt": "2026-12-08 09:11（北京时间）",
+          "verifiedAt": "2026-12-10 01:56（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://console.teleai.com.cn/model-service-web/coupon",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/console.teleai.com.cn.png"
@@ -540,50 +442,10 @@
           ],
           "validity": null,
           "deadline": "2026-12-15 23:59（北京时间）",
-          "verifiedAt": "2026-12-09 09:19（北京时间）",
+          "verifiedAt": "2026-12-10 00:37（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://www.siliconflow.cn/news/aa52fbe4-3577-4929-8934-b4f3d4981e91",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/www.siliconflow.cn.png"
-        },
-        {
-          "id": "f9f669abdc",
-          "title": "fal HappyWan 登录免费生成 2 段视频",
-          "provider": "fal",
-          "amountText": "2 段（按次赠送，暂不折价）",
-          "amountNote": "按次赠送，暂不折价",
-          "valueCny": null,
-          "howTo": "首发周用免费 fal 账号登录，在 fal Agent 可免费生成 2 段 480p 视频。未登录没有免费次数，超出赠送次数按平台定价收费。",
-          "scope": "fal Agent 内的 HappyWan，赠送视频为 480p",
-          "tags": [
-            "限产品内使用",
-            "需登录",
-            "480p"
-          ],
-          "validity": "首发周内使用",
-          "deadline": "2026-12-14 23:59（北京时间）",
-          "verifiedAt": "2026-12-08 09:12（北京时间）",
-          "verifiedSource": "官方页面",
-          "claimUrl": "https://fal.ai/happy-wan",
-          "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/fal.ai.png"
-        },
-        {
-          "id": "487a7be140",
-          "title": "Opper 限时免费调用 Bienenelfe 1.1",
-          "provider": "Opper",
-          "amountText": "免费（限时免费调用）",
-          "amountNote": "限时免费调用",
-          "valueCny": null,
-          "howTo": "Aleph Alpha 的 Bienenelfe 1.1 原名 Kolibri 1.1。在 Opper 注册后可用体验台或模型接口调用 Aleph Alpha 直供线路。限免期间输入和输出均为 0 美元，到期恢复计价。",
-          "scope": "Aleph Alpha 直供的 Bienenelfe 1.1（原 Kolibri 1.1）",
-          "tags": [
-            "到期恢复计价"
-          ],
-          "validity": null,
-          "deadline": "2026-12-15 08:00（北京时间）",
-          "verifiedAt": "2026-12-05 22:09（北京时间）",
-          "verifiedSource": "官方页面",
-          "claimUrl": "https://opper.ai/aleph-alpha/bienenelfe-1-1",
-          "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/opper.ai.png"
         },
         {
           "id": "b9ce07f222",
@@ -602,7 +464,7 @@
           ],
           "validity": null,
           "deadline": "2026-12-13 00:00（北京时间）",
-          "verifiedAt": "2026-12-08 09:10（北京时间）",
+          "verifiedAt": "2026-12-10 00:37（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://docs.qoder.com/zh/events/minimax-m4-discount",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/docs.qoder.com.png"
@@ -624,7 +486,7 @@
           ],
           "validity": null,
           "deadline": "2026-12-13 00:00（北京时间）",
-          "verifiedAt": "2026-12-08 09:10（北京时间）",
+          "verifiedAt": "2026-12-10 00:37（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://docs.qoder.cn/events/minimax-m4-discount",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/docs.qoder.cn.png"
@@ -644,7 +506,7 @@
           ],
           "validity": "有效期以账户显示的剩余天数为准",
           "deadline": null,
-          "verifiedAt": "2026-12-06 22:03（北京时间）",
+          "verifiedAt": "2026-12-10 00:37（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://support.telnyx.com/en/articles/14327893-telnyx-pretrial-accounts",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/support.telnyx.com.png"
@@ -664,10 +526,30 @@
           ],
           "validity": "注册后 90 天",
           "deadline": null,
-          "verifiedAt": "2026-12-05 22:09（北京时间）",
+          "verifiedAt": "2026-12-10 00:37（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://landing.ai/pricing-agentic-apis",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/landing.ai.png"
+        },
+        {
+          "id": "fcde17168e",
+          "title": "VLM Run 新用户送 10 美元",
+          "provider": "VLM Run",
+          "amountText": "≈¥67（10 美元，按模型榜汇率）",
+          "amountNote": "10 美元，按模型榜汇率",
+          "valueCny": 67,
+          "howTo": "新账号自动获得一次性 10 美元余额，无需绑卡。Starter 每分钟最多 10 次请求，可用 Orion 2 的视觉接口处理文档、图片和视频。赠额用完后请先看账户余额和价目表。",
+          "scope": "Starter 内调用 VLM Run 自研 Orion 2，如 Fast、Auto 和 Pro 模式。",
+          "tags": [
+            "免绑卡",
+            "每分钟10次"
+          ],
+          "validity": null,
+          "deadline": null,
+          "verifiedAt": "2026-12-10 00:37（北京时间）",
+          "verifiedSource": "官方页面",
+          "claimUrl": "https://vlm.run/pricing",
+          "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/vlm.run.png"
         },
         {
           "id": "fd3cf00ca3",
@@ -684,7 +566,7 @@
           ],
           "validity": "赠金有效期以账户显示为准",
           "deadline": null,
-          "verifiedAt": "2026-12-05 22:08（北京时间）",
+          "verifiedAt": "2026-12-10 00:37（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://vmodel.ai/docs/api/pricing.html",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/vmodel.ai.png"
@@ -696,7 +578,7 @@
           "amountText": "≈¥33（5 美元，按模型榜汇率）",
           "amountNote": "5 美元，按模型榜汇率",
           "valueCny": 33,
-          "howTo": "用 Google 或注册满 30 天的 GitHub 账号认证，可免绑卡领 5 美元；也可验卡，验证不扣费。可调用 Drex 决策、NDI 文档理解与 Drex Search；按 Drex Max v1.2 输入价约可用 1.67 亿 Token。不支持临时邮箱，同网普通邮箱及同企业域名每天最多 3 个账号获赠金。不开自动付费，余额不足即停；手动启用后超额会扣费。",
+          "howTo": "免绑卡领 5 美元须用 Google 或注册满 30 天的 GitHub 账号认证，否则需验非预付卡（验证不扣费）。按 Drex Max v1.2 现价（$0.04/百万输入）约可用 1.25 亿 Token，也可用于文档理解与 Drex Search。不支持临时邮箱，同网普通邮箱及同企业域名每天最多 3 个账号获赠；不开自动付费余额用尽即停。",
           "scope": "所有模型：Drex Max v1.2、Drex Max Finance 等当前可用型号，另可用于文档理解与 Drex Search。",
           "tags": [
             "新人专享",
@@ -706,31 +588,10 @@
           ],
           "validity": "注册后 3 个月有效，每人一次",
           "deadline": null,
-          "verifiedAt": "2026-12-03 22:06（北京时间）",
+          "verifiedAt": "2026-12-10 01:56（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://console.nace.ai/docs/drex/reference/pricing",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/console.nace.ai.png"
-        },
-        {
-          "id": "fc804b579a",
-          "title": "Hanzo AI 新用户送 5 美元模型调用额度",
-          "provider": "Hanzo AI",
-          "amountText": "≈¥33（5 美元，按模型榜汇率）",
-          "amountNote": "5 美元，按模型榜汇率",
-          "valueCny": 33,
-          "howTo": "新账号自动领试用余额，可用于 Hanzo 自家的 Zen 模型接口。调用时账户需保有至少 1 美元余额，从赠送的余额里扣，用完需手动充值。",
-          "scope": "Hanzo 自家的 Zen 模型接口，包括 Zen 6 和 Zen 6 Flash。",
-          "tags": [
-            "新用户",
-            "免绑卡",
-            "需保有 1 美元余额"
-          ],
-          "validity": "领取后 30 天",
-          "deadline": null,
-          "verifiedAt": "2026-12-03 22:06（北京时间）",
-          "verifiedSource": "官方页面",
-          "claimUrl": "https://zen.hanzo.ai/docs/api/pricing",
-          "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/zen.hanzo.ai.png"
         },
         {
           "id": "cf0914a0d6",
@@ -748,7 +609,7 @@
           ],
           "validity": "最长 14 天，5 美元额度用完即结束",
           "deadline": null,
-          "verifiedAt": "2026-12-08 22:02（北京时间）",
+          "verifiedAt": "2026-12-10 00:37（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://zed.dev/docs/account/plans-and-pricing",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/zed.dev.png"
@@ -768,7 +629,7 @@
           ],
           "validity": null,
           "deadline": null,
-          "verifiedAt": "2026-11-30 22:09（北京时间）",
+          "verifiedAt": "2026-12-10 00:37（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://monkeycode.docs.baizhi.cloud/node/01a012e5-d949-76db-96d0-b9cf63283026",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/monkeycode.docs.baizhi.cloud.png"
@@ -787,29 +648,10 @@
           ],
           "validity": "领取后 180 天",
           "deadline": "2027-01-01 00:00（北京时间）",
-          "verifiedAt": "2026-12-07 22:02（北京时间）",
+          "verifiedAt": "2026-12-10 00:37（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://www.siliconflow.cn/news/od7wj9rr23p95uhihmhrombp",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/www.siliconflow.cn.png"
-        },
-        {
-          "id": "4add75c3b6",
-          "title": "Runware 企业邮箱新用户送 2 美元",
-          "provider": "Runware",
-          "amountText": "≈¥13（2 美元，按模型榜汇率）",
-          "amountNote": "2 美元，按模型榜汇率",
-          "valueCny": 13,
-          "howTo": "用企业邮箱注册的新用户获赠 2 美元，可用于 Runware 的模型调用，包括自营推理的 DeepSeek V4.1 Flash、GLM-5.3、Kimi K3.1 Pro 等。调用从余额扣减，自动充值需自行设置。约合 DeepSeek V4.1 Flash 2174 万 Token。",
-          "scope": "所有模型，包括自营推理的 DeepSeek V4.1 Flash、GLM-5.3、Kimi K3.1 Pro，以及图像、视频和语音模型",
-          "tags": [
-            "需企业邮箱"
-          ],
-          "validity": "官方未公布赠额有效期",
-          "deadline": null,
-          "verifiedAt": "2026-12-06 22:08（北京时间）",
-          "verifiedSource": "官方页面",
-          "claimUrl": "https://runware.ai/pricing",
-          "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/runware.ai.png"
         },
         {
           "id": "700afbdd8b",
@@ -828,32 +670,10 @@
           ],
           "validity": "自开通、模型发布或获批较晚日起 90 天",
           "deadline": null,
-          "verifiedAt": "2026-12-05 22:07（北京时间）",
+          "verifiedAt": "2026-12-10 00:37（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://help.aliyun.com/zh/model-studio/new-free-quota",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/help.aliyun.com.png"
-        },
-        {
-          "id": "e855344407",
-          "title": "豆包电脑版新用户领 30 天免费体验",
-          "provider": "豆包",
-          "amountText": "免费（30 天免费体验套餐，不含生视频和 Pro 模型）",
-          "amountNote": "30 天免费体验套餐，不含生视频和 Pro 模型",
-          "valueCny": null,
-          "howTo": "新用户下载并登录豆包电脑版或豆包工作电脑版，在体验套餐弹窗领取。可用于工作任务、PPT、表格、文档和代码等；这份体验权益不等于线上标准套餐。",
-          "scope": "豆包电脑版和豆包工作电脑版里的非 Pro 模型与工作能力，如豆包 2.1 Turbo；不含生视频、Pro 模型，也不是开放平台 API 余额",
-          "tags": [
-            "限产品内使用",
-            "仅电脑端",
-            "不含 Pro",
-            "不含视频生成"
-          ],
-          "validity": "领取后 30 天",
-          "deadline": null,
-          "verifiedAt": "2026-11-28 22:02（北京时间）",
-          "verifiedSource": "官方页面",
-          "claimUrl": "https://www.sina.cn/news/detail/5360778855319190.html",
-          "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/www.sina.cn.png"
         },
         {
           "id": "d2e6b44f41",
@@ -869,7 +689,7 @@
           ],
           "validity": "自发放之日起 30 天内有效",
           "deadline": "2026-12-31 00:00（北京时间）",
-          "verifiedAt": "2026-12-04 22:07（北京时间）",
+          "verifiedAt": "2026-12-10 00:37（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://support.huaweicloud.com/wtsnew-codeartsagent/index.html",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/support.huaweicloud.com.png"
@@ -888,7 +708,7 @@
           ],
           "validity": "首月有效",
           "deadline": null,
-          "verifiedAt": "2026-12-06 22:03（北京时间）",
+          "verifiedAt": "2026-12-10 00:37（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://docs.meoo.com/pricing",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/docs.meoo.com.png"
@@ -910,31 +730,31 @@
           ],
           "validity": "激活会员后 30 天",
           "deadline": null,
-          "verifiedAt": "2026-11-27 22:05（北京时间）",
+          "verifiedAt": "2026-12-10 00:37（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://docs.qwenwork.cn/activity/desktop-activation-benefit",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/docs.qwenwork.cn.png"
         },
         {
-          "id": "c450fdd842",
-          "title": "千问创作首次生成 HappyWan 视频免费",
-          "provider": "千问创作",
-          "amountText": "1 段（按次赠送，暂不折价）",
-          "amountNote": "按次赠送，暂不折价",
+          "id": "7c2a676c90",
+          "title": "腾讯云 TokenHub 语言与多模态各送 100 万 Token",
+          "provider": "腾讯云 TokenHub",
+          "amountText": "免费（语言与多模态理解模型各送 100 万 Token）",
+          "amountNote": "语言与多模态理解模型各送 100 万 Token",
           "valueCny": null,
-          "howTo": "登录千问创作网页版或千问 App，在视频生成中选择 HappyWan，可免费生成首段视频，无需开会员。官方未公布活动截止日。",
-          "scope": "千问创作网页端和千问 App 内的 HappyWan 视频生成",
+          "howTo": "开通 TokenHub 后，在模型广场或开通管理勾选领取（首次调用也可自动领），语言与多模态理解模型提供 100 万 Token 体验包（1 年有效）。每主账号每模型限领一次，仅抵同名默认推理服务（自建服务独立计费），未开后付费自动停止。文档另注主账号下共享额度，实际以控制台展示为准。",
+          "scope": "TokenHub 全部语言模型与多模态理解模型（含 Hy4、Hy4 flash、DeepSeek V4 Pro／V4.1 Flash、GLM-5.4／5.3、Kimi K3.1 Pro／K3、MiniMax-M4 等），视觉生成另计额度；hy4-flash、DeepSeek V4 Pro 0813、DeepSeek V4.1 Flash 1017、GLM-5.3、Kimi K3",
           "tags": [
-            "限产品内使用",
-            "无需会员",
-            "需登录"
+            "要实名",
+            "未开后付费自动停",
+            "额度以控制台为准"
           ],
-          "validity": null,
-          "deadline": null,
-          "verifiedAt": "2026-12-08 22:04（北京时间）",
+          "validity": "领取后 1 年",
+          "deadline": "2026-12-31 23:59（北京时间）",
+          "verifiedAt": "2026-12-10 01:56（北京时间）",
           "verifiedSource": "官方页面",
-          "claimUrl": "https://create.qianwen.com/",
-          "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/create.qianwen.com.png"
+          "claimUrl": "https://cloud.tencent.com/document/product/1823/130053",
+          "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/cloud.tencent.com.png"
         },
         {
           "id": "2442205281",
@@ -951,7 +771,7 @@
           ],
           "validity": "领取后 1 年",
           "deadline": "2026-12-31 23:59（北京时间）",
-          "verifiedAt": "2026-12-09 18:07（北京时间）",
+          "verifiedAt": "2026-12-10 00:37（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://cloud.tencent.com/document/product/1823/130053",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/cloud.tencent.com.png"
@@ -963,8 +783,8 @@
           "amountText": "10 亿 Token（仅限产品内使用，不按 API 官方价折价）",
           "amountNote": "仅限产品内使用，不按 API 官方价折价",
           "valueCny": null,
-          "howTo": "在微信公众平台报名，小程序账号限一次。额度限小程序基础库、小程序调用云函数或云托管、云开发控制台。hy4-preview 12 月 7 日零点转 hy4，hy3 12 月 30 日零点转 hy4-flash，按新模型计费。使用 hunyuan-v3 的代码要一并改为 cloudbase。生图需手动切至 hy-image-v3.5-preview，可抵扣赠额。赠送 Token 用完后仅资源点套餐可继续抵扣。",
-          "scope": "生文：hy4-flash、hy4、hy4-preview（12 月 7 日零点下线）、hy3（12 月 30 日零点下线）、DeepSeek V4.1 Flash／1017；生图：hy-image-v3.5-preview（文生图、图生图）；Hy 4 Preview、Hy 3、DeepSeek V4.1 Flash 1017",
+          "howTo": "在微信公众平台报名，小程序账号限一次。额度限小程序基础库、小程序调用云函数或云托管、云开发控制台。hy3 将于 12 月 30 日零点下线并转 hy4-flash，使用 hunyuan-v3 的代码须一并改为 cloudbase。生图需手动切至 hy-image-v3.5-preview，可抵扣赠额。赠送 Token 用完后仅资源点套餐可继续抵扣。",
+          "scope": "生文：hy4-flash、hy4、hy3（12 月 30 日零点下线）、DeepSeek V4.1 Flash／1017；生图：hy-image-v3.5-preview（文生图、图生图）；Hy 3、DeepSeek V4.1 Flash 1017",
           "tags": [
             "要实名",
             "限产品内使用",
@@ -975,33 +795,10 @@
           ],
           "validity": "资源包自申请成功起 6 个月有效",
           "deadline": "2026-12-31 23:59（北京时间）",
-          "verifiedAt": "2026-12-06 22:03（北京时间）",
+          "verifiedAt": "2026-12-10 01:56（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://docs.cloudbase.net/ai/ai-inspire-plan",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/docs.cloudbase.net.png"
-        },
-        {
-          "id": "763073094f",
-          "title": "智谱 AutoClaw 升级领 5000 积分",
-          "provider": "智谱 AutoClaw",
-          "amountText": "5000 积分（暂无适用的积分单独售价，暂不折价）",
-          "amountNote": "暂无适用的积分单独售价，暂不折价",
-          "valueCny": null,
-          "howTo": "AutoClaw 国内版升级至 2.2.0 或更高版本并登录后，自动获得 5000 积分（官方称约 5000 万 Tokens）。积分可用于客户端内置模型，自接模型另行计费。",
-          "scope": "AutoClaw 内置 GLM 模型，如 GLM-5.3、GLM-5.3-Flash、GLM-5-Turbo、GLM-5V-Turbo 及 Auto 模式；自接 API 另计费",
-          "tags": [
-            "要实名",
-            "限产品内使用",
-            "仅电脑端",
-            "国内版账号",
-            "升级并登录"
-          ],
-          "validity": "到账后 7 天有效",
-          "deadline": null,
-          "verifiedAt": "2026-12-04 22:02（北京时间）",
-          "verifiedSource": "官方页面",
-          "claimUrl": "https://autoclaw.zhipuai.cn/blog/news/autoclaw-2-2-0-upgrade-data-migration/",
-          "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/autoclaw.zhipuai.cn.png"
         },
         {
           "id": "8c4b6341f1",
@@ -1031,7 +828,7 @@
           "amountText": "500 积分（暂无适用的积分单独售价，暂不折价）",
           "amountNote": "暂无适用的积分单独售价，暂不折价",
           "valueCny": null,
-          "howTo": "注册 Agenta 云端免费版，账户创建的组织获赠 500 积分，可在产品内调用内置模型和运行智能体。无需信用卡或另备模型密钥，积分用完后新任务不会启动。",
+          "howTo": "注册 Agenta 云端免费版，组织获赠 500 积分（12 个月有效）；另每月最多 10 天每日赠 75 积分（北京时间 8 点清零）。免绑卡、用完即停。智能体运行时按 50 积分/小时扣分，Gemini 3.7/3.8 Flash 将于 2027 年 1 月起单价翻倍。",
           "scope": "Agenta 内置的 Gemini 3.7 Flash、Gemini 3.8 Flash、Gemini 4 Hydrogen、Gemini 4 Argon、Gemini 4 Carbon、Gemini 4 Neon，积分也用于智能体运行时间。",
           "tags": [
             "限产品内使用",
@@ -1040,30 +837,10 @@
           ],
           "validity": "领取后 12 个月",
           "deadline": null,
-          "verifiedAt": "2026-12-07 22:05（北京时间）",
+          "verifiedAt": "2026-12-10 01:56（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://www.agenta.ai/pricing",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/www.agenta.ai.png"
-        },
-        {
-          "id": "993cc6d0e1",
-          "title": "Loomy 体验送 5,000 积分",
-          "provider": "讯飞 Loomy",
-          "amountText": "5000 积分（暂无适用的积分单独售价，暂不折价）",
-          "amountNote": "暂无适用的积分单独售价，暂不折价",
-          "valueCny": null,
-          "howTo": "下载 Loomy 后用手机号或微信登录。支持搭载 Apple 芯片的 macOS 14 及以上版本，以及 Windows 10 及以上的 x64 电脑。赠分到账与有效期以客户端显示为准。",
-          "scope": "Loomy 默认模型，如 MiniMax M2.5、豆包 Seed 2.0 Pro、DeepSeek V3.2 和 Qwen3.5 Plus。自配模型由服务商计费。",
-          "tags": [
-            "限产品内使用",
-            "仅电脑端"
-          ],
-          "validity": null,
-          "deadline": null,
-          "verifiedAt": "2026-12-04 12:08（北京时间）",
-          "verifiedSource": "官方页面",
-          "claimUrl": "https://loomy.xunfei.cn/download",
-          "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/loomy.xunfei.cn.png"
         },
         {
           "id": "7c7aed0b6a",
@@ -1072,37 +849,17 @@
           "amountText": "300 Credits（暂无适用的Credits单独售价，暂不折价）",
           "amountNote": "暂无适用的Credits单独售价，暂不折价",
           "valueCny": null,
-          "howTo": "在 Qoder CN 官网注册后，首次登录国内版客户端可获两周 Pro 试用和 300 Credits。支持桌面端、插件、命令行及支持的网页、手机端，额度用于 Qoder CN 产品。",
-          "scope": "Qoder CN 试用期可用 Qwen3.8 Max、Qwen3.8 Flash 等高级模型，具体按账号权益开放。；Qwen3.8-Max、Qwen3.8-Flash",
+          "howTo": "在 Qoder CN 官网注册后，首次登录国内版客户端可获 2 周 Pro 试用及 300 Credits；2 周试用期内每日北京时间 10:00 后还可在桌面端、手机端或 IDE 另领 100 通用 Credits（领取后 30 天有效）。额度支持全家桶客户端，不能当 API 使用。",
+          "scope": "Qoder CN 试用期可用 Qwen4-Max、GLM-5.3、MiniMax-M3.1-Flash、Qwen3.8-Max、Qwen3.8-Flash 等模型，按账号权益开放；Qwen4 Max、Qwen3.8 Max、Qwen3.8 Flash",
           "tags": [
             "限产品内使用"
           ],
-          "validity": null,
+          "validity": "试用期 2 周",
           "deadline": null,
-          "verifiedAt": "2026-12-05 22:08（北京时间）",
+          "verifiedAt": "2026-12-10 01:56（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://docs.qoder.cn/product-overview/billing-description",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/docs.qoder.cn.png"
-        },
-        {
-          "id": "dc9bd75571",
-          "title": "Rev AI 新用户送约 5 小时 Reverb 语音转写额度",
-          "provider": "Rev AI",
-          "amountText": "5 小时（按次赠送，暂不折价）",
-          "amountNote": "按次赠送，暂不折价",
-          "valueCny": null,
-          "howTo": "开新账号可领相当于 5 小时 Reverb 语音转写的额度，无需绑定信用卡。额度也可用于 Whisper Large 等其他产品，换用其他型号或语言时，可转写时长按各自费率计算。",
-          "scope": "所有模型，如 Reverb ASR、Whisper Large",
-          "tags": [
-            "新用户",
-            "无需绑卡"
-          ],
-          "validity": null,
-          "deadline": null,
-          "verifiedAt": "2026-12-05 22:08（北京时间）",
-          "verifiedSource": "官方页面",
-          "claimUrl": "https://www.rev.ai/pricing",
-          "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/www.rev.ai.png"
         },
         {
           "id": "87516b67c9",
@@ -1119,7 +876,7 @@
           ],
           "validity": "领取后 31 天",
           "deadline": null,
-          "verifiedAt": "2026-12-04 22:07（北京时间）",
+          "verifiedAt": "2026-12-10 00:37（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://docs.trae.cn/ide_plans-and-billing",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/docs.trae.cn.png"
@@ -1140,7 +897,7 @@
           ],
           "validity": "体验期 5 天",
           "deadline": null,
-          "verifiedAt": "2026-12-06 22:03（北京时间）",
+          "verifiedAt": "2026-12-10 00:37（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://zcode.z.ai/cn/docs/configuration",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/zcode.z.ai.png"
@@ -1164,7 +921,7 @@
           ],
           "validity": "领取后一年",
           "deadline": "2027-03-31 23:59（北京时间）",
-          "verifiedAt": "2026-12-07 22:06（北京时间）",
+          "verifiedAt": "2026-12-10 00:37（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://help.aliyun.com/zh/model-studio/introduction-to-yungongkaiwu",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/help.aliyun.com.png"
@@ -1181,7 +938,7 @@
           "tags": [],
           "validity": null,
           "deadline": null,
-          "verifiedAt": "2026-11-26 22:06（北京时间）",
+          "verifiedAt": "2026-12-09 22:07（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://platform.modelbest.cn/console/docs/models",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/platform.modelbest.cn.png"
@@ -1198,10 +955,30 @@
           "tags": [],
           "validity": null,
           "deadline": null,
-          "verifiedAt": "2026-12-03 15:10（北京时间）",
+          "verifiedAt": "2026-12-09 22:07（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://platform.modelbest.cn/console/docs/models",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/platform.modelbest.cn.png"
+        },
+        {
+          "id": "fc062586bf",
+          "title": "模思 MOSS-Live-1.1 实时音视频对话限免",
+          "provider": "模思 MOSS",
+          "amountText": "免费（实时音视频对话与会话内搜索均 ¥0/分钟）",
+          "amountNote": "实时音视频对话与会话内搜索均 ¥0/分钟",
+          "valueCny": 0,
+          "howTo": "在 MOSS 开放平台创建接口密钥，通过 WebSocket /v1/realtime 调用 moss-live-1.1 进行实时语音、视频与屏幕共享对话。原价活跃语音 ¥0.25/分、活跃视频 ¥0.40/分，限免期间对话与会话内 WebSearch 均为 ¥0（0 积分、不冻结额度）。每用户最多 3 路并发，单次最长 60 分钟。",
+          "scope": "MOSS-Live-1.1（moss-live-1.1 / moss-live-1.1-2026-12-03）",
+          "tags": [
+            "实时音视频",
+            "最多 3 路并发"
+          ],
+          "validity": null,
+          "deadline": null,
+          "verifiedAt": "2026-12-10 01:56（北京时间）",
+          "verifiedSource": "官方页面",
+          "claimUrl": "https://platform.moss.cn/docs/models/moss-live-1.1",
+          "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/platform.moss.cn.png"
         },
         {
           "id": "aa76194869",
@@ -1217,7 +994,7 @@
           ],
           "validity": null,
           "deadline": null,
-          "verifiedAt": "2026-12-04 22:07（北京时间）",
+          "verifiedAt": "2026-12-10 00:37（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://platform.moss.cn/docs/models",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/platform.moss.cn.png"
@@ -1234,7 +1011,7 @@
           "tags": [],
           "validity": null,
           "deadline": null,
-          "verifiedAt": "2026-12-07 22:04（北京时间）",
+          "verifiedAt": "2026-12-10 00:37（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://dots.ai/platform/docs",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/dots.ai.png"
@@ -1253,7 +1030,7 @@
           ],
           "validity": null,
           "deadline": null,
-          "verifiedAt": "2026-12-08 22:02（北京时间）",
+          "verifiedAt": "2026-12-10 06:41（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://mimo.mi.com/docs/zh-CN/price/pay-as-you-go",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/mimo.mi.com.png"
@@ -1272,7 +1049,7 @@
           ],
           "validity": null,
           "deadline": null,
-          "verifiedAt": "2026-12-02 22:09（北京时间）",
+          "verifiedAt": "2026-12-10 00:37（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://maas.unisound.com/model-hub/u2-decision",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/maas.unisound.com.png"
@@ -1292,7 +1069,7 @@
           ],
           "validity": null,
           "deadline": null,
-          "verifiedAt": "2026-12-04 09:10（北京时间）",
+          "verifiedAt": "2026-12-10 06:41（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://wiki.agnes-ai.cn/zh-Hans/docs/pricing",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/wiki.agnes-ai.cn.png"
@@ -1304,8 +1081,8 @@
           "amountText": "免费（指定模型限免）",
           "amountNote": "指定模型限免",
           "valueCny": null,
-          "howTo": "在 OpenCode 内选择免费版。SubQ Savant 1.4 有每日请求上限，数据留存用于防滥用，不用于训练。Hy4 flash 和 DeepSeek V4.1 Flash 不留存数据，也不用于训练。Seaglass Alpha 支持约 105 万 Token 上下文。Seaglass Alpha、Iceman、Big Pickle 和 Flint 40B 的数据可用于改进模型。Flint 40B 留存 30 天。两款 Nemotron 仅供测试，勿提交个人或机密数据。",
-          "scope": "Hy4 flash、DeepSeek V4.1 Flash、MiMo-V2.6-Flash、Iceman、Flint 40B、Seaglass Alpha、Big Pickle、SubQ Savant 1.4 和两款 Nemotron 3.5 免费版；Nemotron 3.5 Lightning、Nemotron 3.5 Super VL",
+          "howTo": "在 OpenCode 内选用免费模型。Hy4 flash 和 DeepSeek V4.1 Flash 零留存不训练。Muse Ember 1.1 限部分地区、有每日上限且留存 30 天（不训练）；SubQ Savant 1.4 有每日上限且留存防滥用。Tidepool Alpha、Seaglass Alpha、Iceman、Big Pickle 与 Flint 40B 数据可用于改进模型。两款 Nemotron 仅供测试。",
+          "scope": "Hy4 flash、DeepSeek V4.1 Flash、Muse Ember 1.1、MiMo-V2.6-Flash、Jev 1.13、Tidepool Alpha、SubQ Savant 1.4、Seaglass Alpha、Flint 40B、Iceman、Big Pickle 和两款 Nemotron 3.5；Nemotron 3.5 Lightning、Nemotron 3.5 Super VL",
           "tags": [
             "限产品内使用",
             "部分数据用于训练",
@@ -1313,29 +1090,29 @@
           ],
           "validity": null,
           "deadline": null,
-          "verifiedAt": "2026-12-06 09:09（北京时间）",
+          "verifiedAt": "2026-12-10 01:56（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://opencode.ai/docs/console/models/",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/opencode.ai.png"
         },
         {
-          "id": "a6e4f08764",
-          "title": "ScaleDown 四款专用模型免费额度",
+          "id": "6ade88cb4c",
+          "title": "ScaleDown 12 月限免五款专用模型",
           "provider": "ScaleDown",
           "amountText": "免费（免费额度以控制台为准）",
           "amountNote": "免费额度以控制台为准",
           "valueCny": null,
-          "howTo": "定价页列出新账户可免费使用 5000 万 Token，无需绑卡。邮箱注册后在控制台创建 API 密钥，可做分类、字段提取、长文摘要和上下文压缩。具体可用额度、适用模型及超量计费以控制台为准。",
-          "scope": "Classify、Extract、Summarize、Compress；ScaleDown Classify、ScaleDown Extract、ScaleDown Summarize、ScaleDown Compress",
+          "howTo": "官方文档说明 12 月自助注册创建 API 密钥即可免费使用五款专用解码模型（分类、字段提取、工具调用、长文摘要、上下文压缩），无需绑卡；定价页另标注新账户赠送 5000 万 Token 起步额度，具体可用限额以控制台为准。",
+          "scope": "Classify、Extract、Toolcall、Summarize、Compress 五款专用模型；ScaleDown Classify、ScaleDown Extract、ScaleDown Toolcall、ScaleDown Summarize、ScaleDown Compress",
           "tags": [
             "无需绑卡"
           ],
           "validity": null,
-          "deadline": null,
-          "verifiedAt": "2026-12-02 22:07（北京时间）",
+          "deadline": "2026-12-31 23:59（北京时间）",
+          "verifiedAt": "2026-12-10 01:56（北京时间）",
           "verifiedSource": "官方页面",
-          "claimUrl": "https://scaledown.ai/pricing/",
-          "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/scaledown.ai.png"
+          "claimUrl": "https://docs.scaledown.ai/introduction",
+          "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/docs.scaledown.ai.png"
         },
         {
           "id": "eae0592e89",
@@ -1355,7 +1132,7 @@
           ],
           "validity": null,
           "deadline": "2026-12-17 12:00（北京时间）",
-          "verifiedAt": "2026-12-03 15:11（北京时间）",
+          "verifiedAt": "2026-12-10 00:37（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://docs.trae.cn/ide_kuka-t-model-two-week-free-trial",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/docs.trae.cn.png"
@@ -1398,7 +1175,7 @@
           ],
           "validity": null,
           "deadline": null,
-          "verifiedAt": "2026-12-06 22:03（北京时间）",
+          "verifiedAt": "2026-12-10 00:37（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://index-translate.bilibili.com/site/home.html",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/index-translate.bilibili.com.png"
@@ -1419,7 +1196,7 @@
           ],
           "validity": null,
           "deadline": null,
-          "verifiedAt": "2026-12-05 09:03（北京时间）",
+          "verifiedAt": "2026-12-10 00:37（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://www.siliconflow.cn/pricing",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/www.siliconflow.cn.png"
@@ -1438,54 +1215,10 @@
           ],
           "validity": null,
           "deadline": null,
-          "verifiedAt": "2026-12-08 22:02（北京时间）",
+          "verifiedAt": "2026-12-10 00:37（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://www.qiniu.com/ai/models",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/www.qiniu.com.png"
-        },
-        {
-          "id": "e27199f960",
-          "title": "ImageFree 免费用 Z-Image-Turbo 生成图片",
-          "provider": "ImageFree.net",
-          "amountText": "免费（免费文生图，无每日配额）",
-          "amountNote": "免费文生图，无每日配额",
-          "valueCny": null,
-          "howTo": "在网页输入文字描述并选择尺寸即可生成图片，高峰时可能需要排队。",
-          "scope": "Z-Image-Turbo 文生图",
-          "tags": [
-            "限产品内使用",
-            "无需注册",
-            "年满 18 岁",
-            "有频率限制"
-          ],
-          "validity": null,
-          "deadline": null,
-          "verifiedAt": "2026-12-04 22:07（北京时间）",
-          "verifiedSource": "官方页面",
-          "claimUrl": "https://imagefree.net/zh",
-          "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/imagefree.net.png"
-        },
-        {
-          "id": "3c3d235a69",
-          "title": "PhanthyWork 免费套餐每 30 天发 3000 积分",
-          "provider": "范式 PhanthyWork",
-          "amountText": "3000 积分（暂无适用的积分单独售价，暂不折价）",
-          "amountNote": "暂无适用的积分单独售价，暂不折价",
-          "valueCny": null,
-          "howTo": "使用中国大陆手机号完成注册和短信验证后，免费套餐每 30 天发放 3,000 积分。登录桌面端并通过设备奖励资格核验后即可使用。",
-          "scope": "免费套餐限时开放全部模型，包括 GLM-5.4、Kimi K3.1 Pro 和 Phai-A1。；GLM-5.3、GLM-5.3 Flash、GLM-5.2、Kimi K3、Kimi K2.7 Code、DeepSeek V4.1 Flash 1017",
-          "tags": [
-            "限产品内使用",
-            "仅电脑端",
-            "大陆手机号",
-            "设备需符合奖励资格"
-          ],
-          "validity": null,
-          "deadline": null,
-          "verifiedAt": "2026-12-08 15:09（北京时间）",
-          "verifiedSource": "官方页面",
-          "claimUrl": "https://code.phanthy.com/token-plan",
-          "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/code.phanthy.com.png"
         },
         {
           "id": "eead932578",
@@ -1503,7 +1236,7 @@
           ],
           "validity": "开放至服务器承载上限",
           "deadline": null,
-          "verifiedAt": "2026-12-07 22:02（北京时间）",
+          "verifiedAt": "2026-12-10 00:37（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://somark.cn/oxr",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/somark.cn.png"
