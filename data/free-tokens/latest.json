@@ -1,10 +1,10 @@
 {
   "meta": {
-    "sourceUpdatedAt": "2026-12-11 10:05",
-    "syncedAt": "2026-12-11T02:30:16.130Z",
-    "fetchedAt": "2026-12-11T02:30:16.130Z",
+    "sourceUpdatedAt": "2026-12-11 18:41",
+    "syncedAt": "2026-12-11T17:09:11.275Z",
+    "fetchedAt": "2026-12-11T17:09:11.275Z",
     "conversionRule": "valueCny 取自「能领多少」中的 ≈¥N / ¥N（人民币元）；标注「不折钱」或无法折算时为 null",
-    "etag": "W/\"free-tokens-3600-md-d54a20ef32b0c4ad\"",
+    "etag": "W/\"free-tokens-3600-md-cff7667e1b1878c2\"",
     "totalItems": 60
   },
   "sections": [
@@ -609,7 +609,7 @@
           ],
           "validity": "奖励积分到账后 1 年",
           "deadline": null,
-          "verifiedAt": "2026-12-10 18:22（北京时间）",
+          "verifiedAt": "2026-12-11 18:41（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://xiaohuanxiong.com/events/tasks",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/xiaohuanxiong.com.png"
@@ -631,7 +631,7 @@
           ],
           "validity": "注册后 3 个月有效，每人一次",
           "deadline": null,
-          "verifiedAt": "2026-12-10 01:56（北京时间）",
+          "verifiedAt": "2026-12-11 12:41（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://console.nace.ai/docs/drex/reference/pricing",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/console.nace.ai.png"
