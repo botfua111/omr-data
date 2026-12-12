@@ -1,11 +1,11 @@
 {
   "meta": {
-    "sourceUpdatedAt": "2026-12-12 06:41",
-    "syncedAt": "2026-12-12T02:30:16.812Z",
-    "fetchedAt": "2026-12-12T02:30:16.812Z",
+    "sourceUpdatedAt": "2026-12-12 18:41",
+    "syncedAt": "2026-12-12T16:04:54.036Z",
+    "fetchedAt": "2026-12-12T16:04:54.036Z",
     "conversionRule": "valueCny 取自「能领多少」中的 ≈¥N / ¥N（人民币元）；标注「不折钱」或无法折算时为 null",
-    "etag": "W/\"free-tokens-3600-md-c6f04155e5cb7324\"",
-    "totalItems": 60
+    "etag": "W/\"free-tokens-3600-md-4139b09ac1f5f57b\"",
+    "totalItems": 61
   },
   "sections": [
     {
@@ -303,7 +303,7 @@
           "amountNote": "每月 · 2.5 美元，按模型榜汇率",
           "valueCny": 17,
           "howTo": "Build 免费档通过 LiveKit Inference 调用文本、语音识别、语音合成和实时语音模型，支持 SDK 接入。额度用尽后停止新请求，不产生超额费用。另送的 1,000 分钟 Agent 托管时长不等于模型推理时长。约合 DeepSeek V4.1 Flash 2720 万 Token。",
-          "scope": "LiveKit Inference 支持的模型，如 Gemma 4 31B、DeepSeek V4.1 Flash、GPT-6.1 Sol、Gemini 4 Hydrogen、Deepgram Flux、Cartesia Sonic 3.6；自带厂商 API Key 的插件费用不抵扣；Gemma 4 31 B、DeepSeek V4 Pro、Kimi K2.6、Gemini 3.8 Flash、GPT-6.1 Terra、GPT-6 Sol、GPT-6 Luna、GPT-5.6 Luna、GPT-5.6 Sol、GPT-5.6 Terra、Deepgram Nova-3、Fish Audio S2.1 Pro、AssemblyAI Universal-3.6 Pro Streaming、Rime Coda、Rime Prism、GPT Realtime 2.1、Gemini 3.8 Live、Gemini 4 Argon、Gemini 4 Neon",
+          "scope": "LiveKit Inference 支持的模型，如 Gemma 4 31B、DeepSeek V4.1 Flash、GPT-6.1 Sol、Gemini 4 Hydrogen、Deepgram Flux、Cartesia Sonic 3.6、Gemini Transcribe Live 1、AssemblyAI TTS 1.1；自带厂商 API Key 的插件费用不抵扣；Gemma 4 31 B、DeepSeek V4 Pro、Kimi K2.6、Gemini 3.8 Flash、GPT-6.1 Terra、GPT-6 Sol、GPT-6 Luna、GPT-5.6 Luna、GPT-5.6 Sol、GPT-5.6 Terra、Deepgram Nova-3、Fish Audio S2.1 Pro、AssemblyAI Universal-3.6 Pro Streaming、Rime Coda、Rime Prism、GPT Realtime 2.1、Gemini 3.8 Live、Gemini 4 Neon、Microsoft MAI-Voice-2",
           "tags": [
             "需开发接入"
           ],
@@ -403,7 +403,7 @@
     {
       "key": "other",
       "name": "其他福利",
-      "declaredCount": 42,
+      "declaredCount": 43,
       "items": [
         {
           "id": "045917ad31",
@@ -515,6 +515,28 @@
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/docs.trae.cn.png"
         },
         {
+          "id": "0801dcf0c1",
+          "title": "TRAE 国内版新用户限时免费用 MiniMax M4",
+          "provider": "字节 TRAE",
+          "amountText": "免费（新注册用户限时免费用 MiniMax M4）",
+          "amountNote": "新注册用户限时免费用 MiniMax M4",
+          "valueCny": null,
+          "howTo": "北京时间 12 月 9 日 0 点至 12 月 16 日 23:59 新注册 TRAE 国内版账号的用户，登录国内版桌面端即可限时免费使用 MiniMax M4。具体可用量以客户端提示为准。",
+          "scope": "TRAE 国内版桌面端内的 MiniMax M4；MiniMax-M4",
+          "tags": [
+            "限产品内使用",
+            "仅电脑端",
+            "限新注册用户",
+            "限时福利"
+          ],
+          "validity": null,
+          "deadline": "2026-12-16 23:59（北京时间）",
+          "verifiedAt": "2026-12-12 11:41（北京时间）",
+          "verifiedSource": "官方页面",
+          "claimUrl": "https://forum.trae.cn/t/topic/610660",
+          "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/forum.trae.cn.png"
+        },
+        {
           "id": "19631f9e79",
           "title": "Telnyx 新用户送 25 美元 AI 额度",
           "provider": "Telnyx",
@@ -609,7 +631,7 @@
           ],
           "validity": "奖励积分到账后 1 年",
           "deadline": null,
-          "verifiedAt": "2026-12-11 18:41（北京时间）",
+          "verifiedAt": "2026-12-12 18:41（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://xiaohuanxiong.com/events/tasks",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/xiaohuanxiong.com.png"
@@ -631,7 +653,7 @@
           ],
           "validity": "注册后 3 个月有效，每人一次",
           "deadline": null,
-          "verifiedAt": "2026-12-11 12:41（北京时间）",
+          "verifiedAt": "2026-12-12 12:41（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://console.nace.ai/docs/drex/reference/pricing",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/console.nace.ai.png"
@@ -674,7 +696,7 @@
           ],
           "validity": null,
           "deadline": null,
-          "verifiedAt": "2026-12-11 10:05（北京时间）",
+          "verifiedAt": "2026-12-12 12:41（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://www.ucloud.cn/site/active/astraflow-credit",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/www.ucloud.cn.png"
@@ -702,10 +724,10 @@
           "id": "700afbdd8b",
           "title": "阿里云百炼新人部分模型各送 100 万 Token",
           "provider": "阿里云百炼",
-          "amountText": "≈¥5.4 起（100 万 Token，按 Qwen4 Max 官方价，每个模型各一份）",
-          "amountNote": "100 万 Token，按 Qwen4 Max 官方价，每个模型各一份",
-          "valueCny": 5.4,
-          "howTo": "首次开通百炼自动发放，需实名认证。每个参与模型（含单独发放的快照）额度独立。请用通用 API Key 调用实时推理，Batch、调优、部署、存储和套餐专属 Key 不使用这份额度。旧额度仍可用至耗尽或到期。用完后按量收费，可开启「免费额度用完即停」。",
+          "amountText": "≈¥0.6 起（100 万 Token，按 DeepSeek V4.1 Flash 官方价，每个模型各一份）",
+          "amountNote": "100 万 Token，按 DeepSeek V4.1 Flash 官方价，每个模型各一份",
+          "valueCny": 0.6,
+          "howTo": "首次开通百炼自动发放，需实名认证。同一人只可领一次，证件、手机号或邮箱等信息关联的账号也适用。其他账号已领过时，当前账号调用会按量收费。每个参与模型（含单独发放的快照）额度独立。请用通用 API Key 调用实时推理，Batch、调优、部署、存储和套餐专属 Key 不使用这份额度。旧额度仍可用至耗尽或到期。用完后按量收费，可开启「免费额度用完即停」。",
           "scope": "北京地域的部分模型，例如 qwen4-max、qwen3.8-max、qwen3.8-flash、kimi-k3.1-pro、kimi-k2.7-code、deepseek-v4.1-flash 和 deepseek-v4-pro-0813。带 1017 的 V4.1 Flash、带 0902 的 Qwen3.8 Max、无后缀的 DeepSeek V4 Pro 和 Kimi K3 无新手额度。；Qwen4 Max、Kimi K3.1 Pro、Kimi K2.7 Code、DeepSeek V4.1 Flash、DeepSeek V4 Pro 0813",
           "tags": [
             "要实名",
