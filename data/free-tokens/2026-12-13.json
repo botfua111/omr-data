@@ -1,10 +1,10 @@
 {
   "meta": {
-    "sourceUpdatedAt": "2026-12-13 10:24",
-    "syncedAt": "2026-12-13T02:30:15.868Z",
-    "fetchedAt": "2026-12-13T02:30:15.868Z",
+    "sourceUpdatedAt": "2026-12-13 18:41",
+    "syncedAt": "2026-12-13T15:02:06.939Z",
+    "fetchedAt": "2026-12-13T15:02:06.939Z",
     "conversionRule": "valueCny 取自「能领多少」中的 ≈¥N / ¥N（人民币元）；标注「不折钱」或无法折算时为 null",
-    "etag": "W/\"free-tokens-3600-md-6721b6869d2a32b9\"",
+    "etag": "W/\"free-tokens-3600-md-eb5d917b086a232f\"",
     "totalItems": 59
   },
   "sections": [
@@ -493,24 +493,24 @@
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/forum.trae.cn.png"
         },
         {
-          "id": "19631f9e79",
-          "title": "Telnyx 新用户送 25 美元 AI 额度",
-          "provider": "Telnyx",
-          "amountText": "≈¥167（25 美元，按模型榜汇率）",
-          "amountNote": "25 美元，按模型榜汇率",
-          "valueCny": 167,
-          "howTo": "用邮箱注册预试用账户后自动到账，无需绑卡；可抵 Telnyx Inference 等 AI 产品用量，用完即停。主动升级为完整账户后，原 25 美元优惠会被替换为 5 美元通用额度。约合 DeepSeek V4.1 Flash 1017 2.7 亿 Token。",
-          "scope": "Telnyx AI 产品中的所有模型，包括自营 Inference 的 DeepSeek V4.1 Flash、GLM-5.3、GLM-5.3 Flash、Kimi K3 等；也会与其他 AI 产品共用这份额度；DeepSeek V4.1 Flash 1017",
+          "id": "c16922cf7f",
+          "title": "ZCode 周末限量领 1 亿 GLM-5.4 Token",
+          "provider": "智谱 ZCode",
+          "amountText": "免费（每账号限领 1 亿 GLM-5.4 Token，领完即止）",
+          "amountNote": "每账号限领 1 亿 GLM-5.4 Token，领完即止",
+          "valueCny": null,
+          "howTo": "更新并登录 ZCode 桌面端，在活动弹窗领取，然后在模型设置切换到 Start Plan 使用。每个账号限领一次，第二批于北京时间 12 月 13 日 0 点开放，领完即止。领取后可用至 12 月 14 日 9 点。",
+          "scope": "GLM-5.4，仅限 ZCode 桌面端 Start Plan",
           "tags": [
-            "无需绑卡",
-            "升级后改为 5 美元"
+            "限产品内使用",
+            "仅电脑端"
           ],
-          "validity": "有效期以账户显示的剩余天数为准",
-          "deadline": null,
-          "verifiedAt": "2026-12-13 00:41（北京时间）",
+          "validity": "北京时间 12 月 14 日 9 点到期",
+          "deadline": "2026-12-14 09:00（北京时间）",
+          "verifiedAt": "2026-12-13 18:10（北京时间）",
           "verifiedSource": "官方页面",
-          "claimUrl": "https://support.telnyx.com/en/articles/14327893-telnyx-pretrial-accounts",
-          "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/support.telnyx.com.png"
+          "claimUrl": "https://zcode.z.ai/cn",
+          "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/zcode.z.ai.png"
         },
         {
           "id": "8aa3b7e71d",
@@ -587,7 +587,7 @@
           ],
           "validity": "奖励积分到账后 1 年",
           "deadline": null,
-          "verifiedAt": "2026-12-12 18:41（北京时间）",
+          "verifiedAt": "2026-12-13 18:41（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://xiaohuanxiong.com/events/tasks",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/xiaohuanxiong.com.png"
@@ -609,7 +609,7 @@
           ],
           "validity": "注册后 3 个月有效，每人一次",
           "deadline": null,
-          "verifiedAt": "2026-12-12 12:41（北京时间）",
+          "verifiedAt": "2026-12-13 12:41（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://console.nace.ai/docs/drex/reference/pricing",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/console.nace.ai.png"
@@ -652,7 +652,7 @@
           ],
           "validity": null,
           "deadline": null,
-          "verifiedAt": "2026-12-12 12:41（北京时间）",
+          "verifiedAt": "2026-12-13 12:41（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://www.ucloud.cn/site/active/astraflow-credit",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/www.ucloud.cn.png"
