@@ -1,10 +1,10 @@
 {
   "meta": {
-    "sourceUpdatedAt": "2026-12-16 09:26",
-    "syncedAt": "2026-12-16T02:30:15.023Z",
-    "fetchedAt": "2026-12-16T02:30:15.023Z",
+    "sourceUpdatedAt": "2026-12-16 18:41",
+    "syncedAt": "2026-12-16T12:53:11.015Z",
+    "fetchedAt": "2026-12-16T12:53:11.015Z",
     "conversionRule": "valueCny 取自「能领多少」中的 ≈¥N / ¥N（人民币元）；标注「不折钱」或无法折算时为 null",
-    "etag": "W/\"free-tokens-3600-md-9ae2beb49464b68e\"",
+    "etag": "W/\"free-tokens-3600-md-850912e97bca28dd\"",
     "totalItems": 55
   },
   "sections": [
@@ -506,7 +506,7 @@
           ],
           "validity": "奖励积分到账后 1 年",
           "deadline": null,
-          "verifiedAt": "2026-12-15 18:41（北京时间）",
+          "verifiedAt": "2026-12-16 18:41（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://xiaohuanxiong.com/events/tasks",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/xiaohuanxiong.com.png"
@@ -526,7 +526,7 @@
           ],
           "validity": "领取后有效 31 个自然日",
           "deadline": null,
-          "verifiedAt": "2026-12-15 18:41（北京时间）",
+          "verifiedAt": "2026-12-16 18:41（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://docs.trae.cn/ide_plans-and-billing",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/docs.trae.cn.png"
@@ -548,7 +548,7 @@
           ],
           "validity": "注册后 3 个月有效，每人一次",
           "deadline": null,
-          "verifiedAt": "2026-12-15 12:41（北京时间）",
+          "verifiedAt": "2026-12-16 12:41（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://console.nace.ai/docs/drex/reference/pricing",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/console.nace.ai.png"
@@ -591,7 +591,7 @@
           ],
           "validity": null,
           "deadline": null,
-          "verifiedAt": "2026-12-15 12:41（北京时间）",
+          "verifiedAt": "2026-12-16 12:41（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://www.ucloud.cn/site/active/astraflow-credit",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/www.ucloud.cn.png"
