@@ -1,10 +1,10 @@
 {
   "meta": {
-    "sourceUpdatedAt": "2026-12-16 00:41",
-    "syncedAt": "2026-12-15T20:53:38.731Z",
-    "fetchedAt": "2026-12-15T20:53:38.731Z",
+    "sourceUpdatedAt": "2026-12-16 09:26",
+    "syncedAt": "2026-12-16T02:30:15.023Z",
+    "fetchedAt": "2026-12-16T02:30:15.023Z",
     "conversionRule": "valueCny 取自「能领多少」中的 ≈¥N / ¥N（人民币元）；标注「不折钱」或无法折算时为 null",
-    "etag": "W/\"free-tokens-3600-md-14106915f344db68\"",
+    "etag": "W/\"free-tokens-3600-md-9ae2beb49464b68e\"",
     "totalItems": 55
   },
   "sections": [
@@ -28,7 +28,7 @@
           ],
           "validity": "领取后有效 31 个自然日",
           "deadline": null,
-          "verifiedAt": "2026-12-15 06:41（北京时间）",
+          "verifiedAt": "2026-12-16 06:41（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://docs.trae.cn/ide_plans-and-billing",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/docs.trae.cn.png"
@@ -131,7 +131,7 @@
           ],
           "validity": "每天重置，未用额度不累积",
           "deadline": null,
-          "verifiedAt": "2026-12-15 06:41（北京时间）",
+          "verifiedAt": "2026-12-16 06:41（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://acemusic.ai/zh/pricing/",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/acemusic.ai.png"
@@ -150,7 +150,7 @@
           ],
           "validity": "每天北京时间 8 点重置，不累积",
           "deadline": null,
-          "verifiedAt": "2026-12-15 06:41（北京时间）",
+          "verifiedAt": "2026-12-16 06:41（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://developers.cloudflare.com/workers-ai/platform/pricing/",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/developers.cloudflare.com.png"
@@ -249,7 +249,7 @@
           ],
           "validity": "每月刷新，不结转",
           "deadline": null,
-          "verifiedAt": "2026-12-15 06:41（北京时间）",
+          "verifiedAt": "2026-12-16 06:41（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://www.rime.ai/pricing",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/www.rime.ai.png"
@@ -311,7 +311,7 @@
           ],
           "validity": "当月有效",
           "deadline": null,
-          "verifiedAt": "2026-12-15 06:41（北京时间）",
+          "verifiedAt": "2026-12-16 06:41（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://developer.ant-ling.com/zh-CN/docs/getting-started/changelog/billing-upgrade/",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/developer.ant-ling.com.png"
@@ -354,7 +354,7 @@
           ],
           "validity": "每 30 天发放",
           "deadline": null,
-          "verifiedAt": "2026-12-15 06:41（北京时间）",
+          "verifiedAt": "2026-12-16 06:41（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://code.phanthy.com/token-plan",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/code.phanthy.com.png"
@@ -610,7 +610,7 @@
           ],
           "validity": "领取后 180 天",
           "deadline": "2027-01-01 00:00（北京时间）",
-          "verifiedAt": "2026-12-15 06:41（北京时间）",
+          "verifiedAt": "2026-12-16 06:41（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://www.siliconflow.cn/news/od7wj9rr23p95uhihmhrombp",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/www.siliconflow.cn.png"
@@ -713,7 +713,7 @@
           ],
           "validity": "领取后 1 年",
           "deadline": "2026-12-31 23:59（北京时间）",
-          "verifiedAt": "2026-12-15 10:07（北京时间）",
+          "verifiedAt": "2026-12-16 06:41（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://cloud.tencent.com/document/product/1823/130053",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/cloud.tencent.com.png"
@@ -757,7 +757,7 @@
           ],
           "validity": "资源包自申请成功起 6 个月有效",
           "deadline": "2026-12-31 23:59（北京时间）",
-          "verifiedAt": "2026-12-15 06:41（北京时间）",
+          "verifiedAt": "2026-12-16 06:41（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://docs.cloudbase.net/ai/ai-inspire-plan",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/docs.cloudbase.net.png"
@@ -799,7 +799,7 @@
           ],
           "validity": "领取后 12 个月",
           "deadline": null,
-          "verifiedAt": "2026-12-15 06:41（北京时间）",
+          "verifiedAt": "2026-12-16 06:41（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://www.agenta.ai/pricing",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/www.agenta.ai.png"
@@ -818,7 +818,7 @@
           ],
           "validity": "试用期 2 周",
           "deadline": null,
-          "verifiedAt": "2026-12-15 06:41（北京时间）",
+          "verifiedAt": "2026-12-16 06:41（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://docs.qoder.cn/product-overview/billing-description",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/docs.qoder.cn.png"
@@ -1023,8 +1023,8 @@
           "amountText": "免费（指定模型限免）",
           "amountNote": "指定模型限免",
           "valueCny": null,
-          "howTo": "在 OpenCode 内选用免费模型。Hy4 flash 和 DeepSeek V4.1 Flash 不留存、不训练。Muse Ember 1.1 限部分地区，每日有上限，留存 30 天、不训练。SubQ Savant 1.4 每日有上限，留存请求防滥用、不训练。Tidepool Alpha、Iceman、Big Pickle 和 Flint 1.1 的数据可用于改进模型，Flint 1.1 留存 30 天。两款 Nemotron 仅供测试，请勿提交个人或保密数据。",
-          "scope": "Hy4 flash、DeepSeek V4.1 Flash、Muse Ember 1.1、MiMo-V2.6-Flash、Jev 1.13、Tidepool Alpha、SubQ Savant 1.4、Flint 1.1、Iceman、Big Pickle 和两款 Nemotron 3.5；Nemotron 3.5 Lightning、Nemotron 3.5 Super VL",
+          "howTo": "选带 Free 的模型。DeepSeek 1214 免费，Fast 和 Ultra Fast 收费。Hy4 flash、DeepSeek 免费版零留存、不训练。Muse Ember 1.1 限地区和日用量，留存30天、不训练。SubQ Savant 1.4 限日用量，留存防滥用、不训练。Tidepool Alpha、Iceman、Big Pickle、Flint 1.1 可用数据改进模型，Flint 留存30天。Nemotron 仅测试，勿提交个人或保密数据。",
+          "scope": "Hy4 flash、DeepSeek V4.1 Flash 1214 免费版、Muse Ember 1.1、MiMo-V2.6-Flash、Jev 1.13、Tidepool Alpha、SubQ Savant 1.4、Flint 1.1、Iceman、Big Pickle 和两款 Nemotron 3.5；DeepSeek V4.1 Flash、Nemotron 3.5 Lightning、Nemotron 3.5 Super VL",
           "tags": [
             "限产品内使用",
             "部分数据用于训练",
@@ -1115,7 +1115,7 @@
           ],
           "validity": null,
           "deadline": null,
-          "verifiedAt": "2026-12-15 00:41（北京时间）",
+          "verifiedAt": "2026-12-16 09:26（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://www.siliconflow.cn/pricing",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/www.siliconflow.cn.png"
