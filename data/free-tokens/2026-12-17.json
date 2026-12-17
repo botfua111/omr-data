@@ -1,11 +1,11 @@
 {
   "meta": {
-    "sourceUpdatedAt": "2026-12-17 10:17",
-    "syncedAt": "2026-12-17T02:30:20.588Z",
-    "fetchedAt": "2026-12-17T02:30:20.588Z",
+    "sourceUpdatedAt": "2026-12-17 12:41",
+    "syncedAt": "2026-12-17T07:46:27.666Z",
+    "fetchedAt": "2026-12-17T07:46:27.666Z",
     "conversionRule": "valueCny 取自「能领多少」中的 ≈¥N / ¥N（人民币元）；标注「不折钱」或无法折算时为 null",
-    "etag": "W/\"free-tokens-3600-md-01333518bf062cf8\"",
-    "totalItems": 55
+    "etag": "W/\"free-tokens-3600-md-837f3995fd8d0212\"",
+    "totalItems": 54
   },
   "sections": [
     {
@@ -384,31 +384,8 @@
     {
       "key": "other",
       "name": "其他福利",
-      "declaredCount": 38,
+      "declaredCount": 37,
       "items": [
-        {
-          "id": "f3081ae59d",
-          "title": "TRAE 国内版限时免费用 Coze-2.2-Turbo",
-          "provider": "TRAE",
-          "amountText": "免费（每日限额内免费使用 Coze-2.2-Turbo）",
-          "amountNote": "每日限额内免费使用 Coze-2.2-Turbo",
-          "valueCny": null,
-          "howTo": "TRAE 国内版个人版用户可在每日限额内使用 Coze-2.2-Turbo，扣 0 积分。次数按账号在各设备和会话间共享，北京时间每天零点重置。付费只影响排队顺序，免费次数相同。活动于北京时间 12 月 17 日中午 12 点结束。",
-          "scope": "TRAE 国内版个人版内的 Coze-2.2-Turbo",
-          "tags": [
-            "限产品内使用",
-            "仅电脑端",
-            "个人版用户",
-            "每日限额",
-            "中午 12 点截止"
-          ],
-          "validity": null,
-          "deadline": "2026-12-17 12:00（北京时间）",
-          "verifiedAt": "2026-12-16 00:41（北京时间）",
-          "verifiedSource": "官方页面",
-          "claimUrl": "https://docs.trae.cn/ide_kuka-t-model-two-week-free-trial",
-          "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/docs.trae.cn.png"
-        },
         {
           "id": "8aa3b7e71d",
           "title": "LandingAI 新用户领 1000 文档识别积分",
@@ -569,7 +546,7 @@
           ],
           "validity": null,
           "deadline": null,
-          "verifiedAt": "2026-12-16 12:41（北京时间）",
+          "verifiedAt": "2026-12-17 12:41（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://www.ucloud.cn/site/active/astraflow-credit",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/www.ucloud.cn.png"
