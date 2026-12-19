@@ -1,10 +1,10 @@
 {
   "meta": {
-    "sourceUpdatedAt": "2026-12-19 06:41",
-    "syncedAt": "2026-12-19T02:30:20.531Z",
-    "fetchedAt": "2026-12-19T02:30:20.531Z",
+    "sourceUpdatedAt": "2026-12-19 12:41",
+    "syncedAt": "2026-12-19T06:58:00.760Z",
+    "fetchedAt": "2026-12-19T06:58:00.760Z",
     "conversionRule": "valueCny 取自「能领多少」中的 ≈¥N / ¥N（人民币元）；标注「不折钱」或无法折算时为 null",
-    "etag": "W/\"free-tokens-3600-md-49faf9c065756569\"",
+    "etag": "W/\"free-tokens-3600-md-feaa74244826fb53\"",
     "totalItems": 56
   },
   "sections": [
@@ -608,7 +608,7 @@
           ],
           "validity": null,
           "deadline": null,
-          "verifiedAt": "2026-12-18 12:41（北京时间）",
+          "verifiedAt": "2026-12-19 12:41（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://www.ucloud.cn/site/active/astraflow-credit",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/www.ucloud.cn.png"
