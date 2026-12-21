@@ -1,17 +1,17 @@
 {
   "meta": {
-    "sourceUpdatedAt": "2026-12-21 06:41",
-    "syncedAt": "2026-12-21T02:30:16.595Z",
-    "fetchedAt": "2026-12-21T02:30:16.595Z",
+    "sourceUpdatedAt": "2026-12-21 12:41",
+    "syncedAt": "2026-12-21T07:54:19.558Z",
+    "fetchedAt": "2026-12-21T07:54:19.558Z",
     "conversionRule": "valueCny 取自「能领多少」中的 ≈¥N / ¥N（人民币元）；标注「不折钱」或无法折算时为 null",
-    "etag": "W/\"free-tokens-3600-md-8e07d67600f02391\"",
-    "totalItems": 56
+    "etag": "W/\"free-tokens-3600-md-5bff225b7b65dc12\"",
+    "totalItems": 55
   },
   "sections": [
     {
       "key": "daily",
       "name": "每天都能领",
-      "declaredCount": 10,
+      "declaredCount": 11,
       "items": [
         {
           "id": "508601f1e5",
@@ -32,6 +32,26 @@
           "verifiedSource": "官方页面",
           "claimUrl": "https://docs.trae.cn/ide_plans-and-billing",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/docs.trae.cn.png"
+        },
+        {
+          "id": "df557e1ac1",
+          "title": "商汤小浣熊免费版每天领 300 积分",
+          "provider": "商汤 小浣熊",
+          "amountText": "≈¥1.7（每天 · 300 积分，按按官方积分规则中个人升级版大包 19.90 元 / 3500 积分折算）",
+          "amountNote": "每天 · 300 积分，按按官方积分规则中个人升级版大包 19.90 元 / 3500 积分折算",
+          "valueCny": 1.7,
+          "howTo": "免费版登录后点击每日积分弹窗领取并完成验证，也可在设置的资源用量中领取。当日24点前领取，每笔积分可用7天。同一账号各端只领一次，旧版客户端需升级。仅限标准模型，按实际任务用量扣积分。",
+          "scope": "小浣熊免费版标准模型及AI办公任务；日日新 SenseNova",
+          "tags": [
+            "每日手动领取",
+            "需完成验证"
+          ],
+          "validity": "每笔领取后7天",
+          "deadline": null,
+          "verifiedAt": "2026-12-21 10:54（北京时间）",
+          "verifiedSource": "官方页面",
+          "claimUrl": "https://doc.xiaohuanxiong.com/zh-hans/saas-user/user_manual/office_app/points_rules.html",
+          "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/doc.xiaohuanxiong.com.png"
         },
         {
           "id": "e606001285",
@@ -407,47 +427,8 @@
     {
       "key": "other",
       "name": "其他福利",
-      "declaredCount": 38,
+      "declaredCount": 36,
       "items": [
-        {
-          "id": "fc062586bf",
-          "title": "模思 MOSS-Live-1.1 实时音视频对话限免",
-          "provider": "模思 MOSS",
-          "amountText": "免费（实时音视频对话与会话内搜索均 ¥0/分钟）",
-          "amountNote": "实时音视频对话与会话内搜索均 ¥0/分钟",
-          "valueCny": 0,
-          "howTo": "在 MOSS 开放平台创建接口密钥。语音对话可用 WebRTC 或 WebSocket，视频输入和屏幕共享须用 WebSocket。原价活跃语音 ¥0.25/分、活跃视频 ¥0.40/分，限免期内对话和会话内搜索均扣 0 积分，也不冻结额度。两种接入方式合计最多同时 3 路，每路最长 60 分钟，以服务实际返回的时长为准。",
-          "scope": "MOSS-Live-1.1（moss-live-1.1 / moss-live-1.1-2026-12-03）",
-          "tags": [
-            "实时音视频",
-            "最多 3 路并发"
-          ],
-          "validity": null,
-          "deadline": "2026-12-21 15:00（北京时间）",
-          "verifiedAt": "2026-12-16 00:41（北京时间）",
-          "verifiedSource": "官方页面",
-          "claimUrl": "https://platform.moss.cn/docs/models/moss-live-1.1",
-          "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/platform.moss.cn.png"
-        },
-        {
-          "id": "aa76194869",
-          "title": "模思 MOSS-VL 两款视觉理解模型限时免费",
-          "provider": "模思 MOSS",
-          "amountText": "免费（两款视觉理解模型调用均为 0 积分）",
-          "amountNote": "两款视觉理解模型调用均为 0 积分",
-          "valueCny": null,
-          "howTo": "在 MOSS 开放平台创建接口密钥。MOSS-VL-1.0 可分析图片或视频，每次最多 5 张图或 1 段视频。实时版可连续分析图像帧。两款均计入账号共享请求限额，每分钟最多 70 次、每天最多 3 万次。",
-          "scope": "MOSS-VL-1.0、MOSS-VL-Realtime-1.0",
-          "tags": [
-            "测试版"
-          ],
-          "validity": null,
-          "deadline": "2026-12-21 15:00（北京时间）",
-          "verifiedAt": "2026-12-21 00:41（北京时间）",
-          "verifiedSource": "官方页面",
-          "claimUrl": "https://platform.moss.cn/docs/models",
-          "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/platform.moss.cn.png"
-        },
         {
           "id": "8aa3b7e71d",
           "title": "LandingAI 新用户领 1000 文档识别积分",
@@ -608,7 +589,7 @@
           ],
           "validity": null,
           "deadline": null,
-          "verifiedAt": "2026-12-20 12:41（北京时间）",
+          "verifiedAt": "2026-12-21 12:41（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://www.ucloud.cn/site/active/astraflow-credit",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/www.ucloud.cn.png"
@@ -1052,7 +1033,7 @@
           ],
           "validity": null,
           "deadline": null,
-          "verifiedAt": "2026-12-17 10:17（北京时间）",
+          "verifiedAt": "2026-12-21 10:54（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://opencode.ai/docs/console/models/",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/opencode.ai.png"
