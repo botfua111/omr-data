@@ -1,31 +1,33 @@
 {
   "schemaVersion": 1,
   "name": "free-models",
-  "version": "7d8a7462",
-  "updatedAt": "2026-12-21T07:47:04.696Z",
+  "version": "b26411d6",
+  "updatedAt": "2026-12-21T08:15:19.672Z",
   "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/",
   "stats": {
-    "api": 122,
-    "product": 58,
-    "channels": 124,
-    "perks": 56,
+    "api": 121,
+    "product": 59,
+    "channels": 125,
+    "perks": 55,
     "notices": 40
   },
   "channels": {
     "items": {
-      "hash": "3bd1e3f7",
-      "file": "data/free-models/v/3bd1e3f7/items.json",
-      "syncedAt": "2026-12-21T07:47:04.696Z",
+      "hash": "017571d4",
+      "file": "data/free-models/v/017571d4/items.json",
+      "syncedAt": "2026-12-21T08:15:19.672Z",
       "count": 180
     },
     "notices": {
-      "hash": "b0d53fe1",
-      "file": "data/free-models/v/b0d53fe1/notices.json",
-      "syncedAt": "2026-12-21T07:47:04.696Z",
+      "hash": "9e83019d",
+      "file": "data/free-models/v/9e83019d/notices.json",
+      "syncedAt": "2026-12-21T08:15:19.672Z",
       "count": 40
     }
   },
   "retained": [
+    "data/free-models/v/017571d4/items.json",
+    "data/free-models/v/9e83019d/notices.json",
     "data/free-models/v/3bd1e3f7/items.json",
     "data/free-models/v/b0d53fe1/notices.json"
   ]
