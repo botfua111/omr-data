@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "name": "free-models",
+  "version": "7d8a7462",
+  "updatedAt": "2026-12-21T07:47:04.696Z",
+  "cdnBase": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/",
+  "stats": {
+    "api": 122,
+    "product": 58,
+    "channels": 124,
+    "perks": 56,
+    "notices": 40
+  },
+  "channels": {
+    "items": {
+      "hash": "3bd1e3f7",
+      "file": "data/free-models/v/3bd1e3f7/items.json",
+      "syncedAt": "2026-12-21T07:47:04.696Z",
+      "count": 180
+    },
+    "notices": {
+      "hash": "b0d53fe1",
+      "file": "data/free-models/v/b0d53fe1/notices.json",
+      "syncedAt": "2026-12-21T07:47:04.696Z",
+      "count": 40
+    }
+  },
+  "retained": [
+    "data/free-models/v/3bd1e3f7/items.json",
+    "data/free-models/v/b0d53fe1/notices.json"
+  ]
+}

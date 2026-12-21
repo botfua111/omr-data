@@ -1,0 +1,327 @@
+{
+  "schemaVersion": 1,
+  "syncedAt": "2026-12-21T07:47:04.696Z",
+  "count": 40,
+  "items": [
+    {
+      "id": "94d1f3ef-e653-41bc-b3b7-d1b5d739d40d",
+      "kind": "new-channel",
+      "title": "新渠道上线",
+      "content": "Google Antigravity 已上线，可前往查看免费模型与使用方式。",
+      "time": "2026-12-21T02:49:45.235Z",
+      "url": "https://antigravity.google/"
+    },
+    {
+      "id": "0603604d-8ca9-4e7e-bee6-66a7c0cb0e32",
+      "kind": "new-channel",
+      "title": "新渠道上线",
+      "content": "SilvR AI 已上线，可前往查看免费模型与使用方式。",
+      "time": "2026-12-19T08:13:37.521Z",
+      "url": "https://silvrai.net/"
+    },
+    {
+      "id": "f53af308-5f8e-4df3-b0e0-db0d731e2d28",
+      "kind": "new-channel",
+      "title": "新渠道上线",
+      "content": "Munito AI 已上线，可前往查看免费模型与使用方式。",
+      "time": "2026-12-19T08:13:33.344Z",
+      "url": "https://munito.ai/"
+    },
+    {
+      "id": "7e444e35-6b54-4800-bb9f-2e6e7960c3d2",
+      "kind": "new-channel",
+      "title": "新渠道上线",
+      "content": "ScoutCode 已上线，可前往查看免费模型与使用方式。",
+      "time": "2026-12-19T08:13:29.764Z",
+      "url": "https://www.scoutcode.dev/"
+    },
+    {
+      "id": "e9c334cd-ccc1-486e-9659-b722fee21f3d",
+      "kind": "new-channel",
+      "title": "新渠道上线",
+      "content": "Hive 已上线，可前往查看免费模型与使用方式。",
+      "time": "2026-12-19T08:13:22.995Z",
+      "url": "https://hive.codes"
+    },
+    {
+      "id": "867826e4-2481-4b68-ba65-4a4e3d848331",
+      "kind": "new-channel",
+      "title": "新渠道上线",
+      "content": "ZCode 周末包（12-18期） 已上线，可前往查看免费模型与使用方式。",
+      "time": "2026-12-19T08:13:14.765Z",
+      "url": "https://zcode.z.ai/"
+    },
+    {
+      "id": "02ef2267-7505-498f-9034-c1fbe324b49d",
+      "kind": "reset",
+      "title": "Codex 重置提醒预告",
+      "content": "好的。明天下午4点PST前重置着陆页面。祝愉快 GPT-6.3 Astra。",
+      "time": "2026-12-19T05:45:51.483Z",
+      "url": "https://x.com/thsottiaux/status/2134162240869916889"
+    },
+    {
+      "id": "8f509b5b-4e08-4ca9-a4f4-992514dcb87f",
+      "kind": "new-channel",
+      "title": "新渠道上线",
+      "content": "支付宝大模型 已上线，可前往查看免费模型与使用方式。",
+      "time": "2026-12-18T09:57:26.276Z",
+      "url": "https://maas.antdigital.com/invite/S9XYHZJE"
+    },
+    {
+      "id": "a5c8b736-dcd1-4e9e-8f9c-d4749f5285c9",
+      "kind": "new-channel",
+      "title": "新渠道上线",
+      "content": "PiRouter 已上线，可前往查看免费模型与使用方式。",
+      "time": "2026-12-16T14:21:39.981Z",
+      "url": "https://pirouter.ai/"
+    },
+    {
+      "id": "cb2d4b8e-081f-435f-8a3e-a7fad28b4ae8",
+      "kind": "new-channel",
+      "title": "新渠道上线",
+      "content": "Dash 已上线，可前往查看免费模型与使用方式。",
+      "time": "2026-12-16T02:30:26.427Z",
+      "url": "https://dashpup.ai/"
+    },
+    {
+      "id": "a7164822-9ebe-49cb-b3e5-4c3adb46fd13",
+      "kind": "new-channel",
+      "title": "新渠道上线",
+      "content": "GrexLabs 已上线，可前往查看免费模型与使用方式。",
+      "time": "2026-12-16T02:30:18.610Z",
+      "url": "https://www.grexlabs.in/"
+    },
+    {
+      "id": "6f071eac-9876-4014-8a4d-2fc43cdccceb",
+      "kind": "new-channel",
+      "title": "新渠道上线",
+      "content": "WorkBuddy 国际版 已上线，可前往查看免费模型与使用方式。",
+      "time": "2026-12-16T02:30:13.481Z",
+      "url": "https://www.workbuddy.ai/"
+    },
+    {
+      "id": "448515c1-37f0-4470-8a1a-2ae9b7a15cb3",
+      "kind": "new-channel",
+      "title": "新渠道上线",
+      "content": "Malibu 已上线，可前往查看免费模型与使用方式。",
+      "time": "2026-12-14T14:08:25.734Z",
+      "url": "https://malibu.tech"
+    },
+    {
+      "id": "f79dc7af-deee-4524-a7ca-f603977898e3",
+      "kind": "new-channel",
+      "title": "新渠道上线",
+      "content": "MegaSeek 已上线，可前往查看免费模型与使用方式。",
+      "time": "2026-12-14T14:08:21.776Z",
+      "url": "https://megaseek.dev"
+    },
+    {
+      "id": "4f9d188b-3b96-4d08-a110-a1221c8d6e44",
+      "kind": "new-channel",
+      "title": "新渠道上线",
+      "content": "EUrouter 已上线，可前往查看免费模型与使用方式。",
+      "time": "2026-12-14T14:08:09.696Z",
+      "url": "https://www.eurouter.ai/"
+    },
+    {
+      "id": "97279122-eab7-48b5-9550-e69f1df1bc91",
+      "kind": "new-channel",
+      "title": "新渠道上线",
+      "content": "ZCode 周末包第二轮 已上线，可前往查看免费模型与使用方式。",
+      "time": "2026-12-13T01:31:47.762Z",
+      "url": "https://zcode.z.ai/"
+    },
+    {
+      "id": "e13b18c9-3904-45a7-85f7-269c132e0a09",
+      "kind": "reset",
+      "title": "Codex 重置提醒预告",
+      "content": "Happy GPT-6.3 星际日。重置已上线。",
+      "time": "2026-12-12T04:12:25.284Z",
+      "url": "https://x.com/thsottiaux/status/2131602423676641488"
+    },
+    {
+      "id": "6a8b4429-007c-4ce7-96c3-fd4978660bd7",
+      "kind": "reset",
+      "title": "Codex 重置提醒预告",
+      "content": "有趣的是，GPT-6.3 Astra 的第 3 次使用意味着重置效果会增强 3 倍 👀\n\n另一个有趣的事实，今天是 OpenAI 的第 11 个生日。今天是 12 月 11 日。推文在 11:11 发出。\n\n有两个理由值得庆祝。重置将在太平洋时间晚上 8 点落地。尽情享受。",
+      "time": "2026-12-11T21:09:00.236Z",
+      "url": "https://x.com/thsottiaux/status/2131494304573215049"
+    },
+    {
+      "id": "411107cd-2305-4921-93ba-3f090a26d1bb",
+      "kind": "new-channel",
+      "title": "新渠道上线",
+      "content": "OpenMinds 已上线，可前往查看免费模型与使用方式。",
+      "time": "2026-12-07T14:31:55.823Z",
+      "url": "https://openminds.one"
+    },
+    {
+      "id": "6ef6b58d-8e54-40b9-84ed-d1a212d374bc",
+      "kind": "new-channel",
+      "title": "新渠道上线",
+      "content": "Fortytwo 已上线，可前往查看免费模型与使用方式。",
+      "time": "2026-12-06T23:57:54.733Z",
+      "url": "https://fortytwo.network/"
+    },
+    {
+      "id": "67df0e87-2284-489a-b412-dd5edd9e57aa",
+      "kind": "reset",
+      "title": "Antigravity 重置提醒预告",
+      "content": "Antigravity周活达500万，Gemini配额重置，感谢用户反馈，后续将有更多更新。",
+      "time": "2026-12-05T22:21:37.618Z",
+      "url": "https://x.com/_mohansolo/status/2129336314948681895"
+    },
+    {
+      "id": "2a952050-858e-47c0-bcd2-3c88d00fb838",
+      "kind": "new-channel",
+      "title": "新渠道上线",
+      "content": "Mixlayer 已上线，可前往查看免费模型与使用方式。",
+      "time": "2026-12-05T14:13:30.541Z",
+      "url": "https://www.mixlayer.com/"
+    },
+    {
+      "id": "77fb90a1-4560-4916-b49e-aebb972d7a43",
+      "kind": "new-channel",
+      "title": "新渠道上线",
+      "content": "Kado 已上线，可前往查看免费模型与使用方式。",
+      "time": "2026-12-04T14:20:25.158Z",
+      "url": "https://kado.so"
+    },
+    {
+      "id": "2d625411-c03c-463c-b8f3-ef635f5d8fe3",
+      "kind": "new-channel",
+      "title": "新渠道上线",
+      "content": "Vikasit AI 已上线，可前往查看免费模型与使用方式。",
+      "time": "2026-12-04T14:20:19.575Z",
+      "url": "https://vikasit.ai/"
+    },
+    {
+      "id": "5de0905f-cc81-4411-b751-13fe3e01bc53",
+      "kind": "new-channel",
+      "title": "新渠道上线",
+      "content": "Logits 已上线，可前往查看免费模型与使用方式。",
+      "time": "2026-12-03T23:23:56.984Z",
+      "url": "https://logits.com/"
+    },
+    {
+      "id": "0bca30d9-807e-4289-b4de-86e98c11348c",
+      "kind": "new-channel",
+      "title": "新渠道上线",
+      "content": "SubQ Savant 已上线，可前往查看免费模型与使用方式。",
+      "time": "2026-12-03T14:45:06.868Z",
+      "url": "https://subq.ai/"
+    },
+    {
+      "id": "ca75e137-76f4-4ab3-b4b9-dd0977dae420",
+      "kind": "reset",
+      "title": "Codex 重置提醒预告",
+      "content": "用户@thsottiaux发布简短状态更新，确认其个人系统中的重置操作已完成，无其他技术细节。",
+      "time": "2026-12-03T07:48:22.542Z",
+      "url": "https://x.com/thsottiaux/status/2128395632465576043"
+    },
+    {
+      "id": "61e2c2af-e4a3-4688-98cc-5bc4cf096050",
+      "kind": "new-channel",
+      "title": "新渠道上线",
+      "content": "Party 已上线，可前往查看免费模型与使用方式。",
+      "time": "2026-12-02T08:11:38.380Z",
+      "url": "https://party.build"
+    },
+    {
+      "id": "ae4c007e-c067-4a88-9183-bcb834546f47",
+      "kind": "reset",
+      "title": "Codex 重置提醒预告",
+      "content": "作者确认传播延迟问题已解决，计划明天重置，为避免僵化将完成时间模糊设定为当天结束前。",
+      "time": "2026-12-02T04:46:49.040Z",
+      "url": "https://x.com/thsottiaux/status/2127987172976529572"
+    },
+    {
+      "id": "9450e3a1-7611-434f-9d97-5f2f4deb29c2",
+      "kind": "reset",
+      "title": "Antigravity 重置提醒预告",
+      "content": "AGY 平台重置所有用户 Gemini 配额，下架 Gemini 3.8 Flash 和 Argon 等模型以精简选择器，集中资源于 Neon 模型，鼓励用户继续使用该模型。",
+      "time": "2026-12-01T06:27:33.005Z",
+      "url": "https://x.com/_mohansolo/status/2127648858826223888"
+    },
+    {
+      "id": "ea877615-1a41-46ab-95ad-069790c52101",
+      "kind": "reset",
+      "title": "Codex 重置提醒预告",
+      "content": "作者预告全球服务器重置时间为明天下午4点PST，暗示服务将全面恢复。",
+      "time": "2026-12-01T06:21:42.989Z",
+      "url": "https://x.com/thsottiaux/status/2127647342405054646"
+    },
+    {
+      "id": "b7973117-e812-4561-8589-89c9a854ddd4",
+      "kind": "new-channel",
+      "title": "新渠道上线",
+      "content": "Inferway 已上线，可前往查看免费模型与使用方式。",
+      "time": "2026-12-01T03:13:29.015Z",
+      "url": "https://inferway.ai/"
+    },
+    {
+      "id": "1819c38d-f67f-4851-b508-8d4b907fc8a2",
+      "kind": "new-channel",
+      "title": "新渠道上线",
+      "content": "Argo 已上线，可前往查看免费模型与使用方式。",
+      "time": "2026-12-01T03:13:11.533Z",
+      "url": "https://argoai.top/"
+    },
+    {
+      "id": "e832d771-d7ba-4445-bdb7-841fb6936911",
+      "kind": "new-channel",
+      "title": "新渠道上线",
+      "content": "CCode 已上线，可前往查看免费模型与使用方式。",
+      "time": "2026-11-29T08:39:04.757Z",
+      "url": "https://ccode.si"
+    },
+    {
+      "id": "e0d90c72-31f8-4f40-852b-466895256f65",
+      "kind": "new-channel",
+      "title": "新渠道上线",
+      "content": "中国电信天翼AI 已上线，可前往查看免费模型与使用方式。",
+      "time": "2026-11-29T08:38:56.102Z",
+      "url": "https://www.teleai.com.cn/"
+    },
+    {
+      "id": "d37ada94-f84d-4eea-a589-35c4b9875749",
+      "kind": "new-channel",
+      "title": "新渠道上线",
+      "content": "ZCode 已上线，可前往查看免费模型与使用方式。",
+      "time": "2026-11-28T03:19:08.586Z",
+      "url": "https://zcode.z.ai/"
+    },
+    {
+      "id": "7dc9394c-67f0-4a0e-88e1-436f5e08da6e",
+      "kind": "new-channel",
+      "title": "新渠道上线",
+      "content": "Dots（小红书） 已上线，可前往查看免费模型与使用方式。",
+      "time": "2026-11-27T02:19:12.300Z",
+      "url": "https://dots.ai/platform"
+    },
+    {
+      "id": "7e48cf1e-a8ea-40e3-8433-74235758ed85",
+      "kind": "reset",
+      "title": "Codex 重置提醒预告",
+      "content": "作者@thsottiaux宣布Banked reset功能已上线。",
+      "time": "2026-11-26T07:58:17.996Z",
+      "url": "https://x.com/thsottiaux/status/2125853628250599730"
+    },
+    {
+      "id": "bc2f06cc-842c-43de-87ff-9473c7c94893",
+      "kind": "reset",
+      "title": "Antigravity 重置提醒预告",
+      "content": "为感恩节快乐，向所有Antigravity用户重置Gemini使用配额，感谢用户支持并承诺持续优化体验。",
+      "time": "2026-11-26T07:29:38.004Z",
+      "url": "https://x.com/_mohansolo/status/2125851902009311306"
+    },
+    {
+      "id": "cd17504d-0c9d-46e4-9b0e-ab1d28ab43fd",
+      "kind": "reset",
+      "title": "Codex 重置提醒预告",
+      "content": "OpenAI承认GPT-6.2计费错误已修复，用户额度消耗加速40%或25%，但不追溯收费，并为所有付费用户赠送一次重置额度以示歉意。",
+      "time": "2026-11-26T03:08:32.305Z",
+      "url": "https://x.com/thsottiaux/status/2125784147889393806"
+    }
+  ]
+}
