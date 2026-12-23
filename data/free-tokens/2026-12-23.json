@@ -1,11 +1,11 @@
 {
   "meta": {
-    "sourceUpdatedAt": "2026-12-23 06:41",
-    "syncedAt": "2026-12-23T02:30:22.208Z",
-    "fetchedAt": "2026-12-23T02:30:22.208Z",
+    "sourceUpdatedAt": "2026-12-23 12:41",
+    "syncedAt": "2026-12-23T07:50:57.137Z",
+    "fetchedAt": "2026-12-23T07:50:57.137Z",
     "conversionRule": "valueCny 取自「能领多少」中的 ≈¥N / ¥N（人民币元）；标注「不折钱」或无法折算时为 null",
-    "etag": "W/\"free-tokens-3600-md-cca67eee25f42cac\"",
-    "totalItems": 56
+    "etag": "W/\"free-tokens-3600-md-91452a06e7231464\"",
+    "totalItems": 57
   },
   "sections": [
     {
@@ -70,8 +70,8 @@
           "deadline": null,
           "verifiedAt": "2026-12-23 00:41（北京时间）",
           "verifiedSource": "官方页面",
-          "claimUrl": "https://lf3-cdn-tos.draftstatic.com/obj/ies-hotsoon-draft/music/credit_terms.html",
-          "logo": null
+          "claimUrl": "https://www.haimian.com/",
+          "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/www.haimian.com.png"
         },
         {
           "id": "be6c6aba8e",
@@ -333,7 +333,7 @@
           ],
           "validity": "每月 1 日刷新，未用额度不结转",
           "deadline": null,
-          "verifiedAt": "2026-12-11 00:41（北京时间）",
+          "verifiedAt": "2026-12-23 10:53（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://livekit.com/pricing",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/livekit.com.png"
@@ -427,7 +427,7 @@
     {
       "key": "other",
       "name": "其他福利",
-      "declaredCount": 37,
+      "declaredCount": 38,
       "items": [
         {
           "id": "8aa3b7e71d",
@@ -589,7 +589,7 @@
           ],
           "validity": null,
           "deadline": null,
-          "verifiedAt": "2026-12-22 12:41（北京时间）",
+          "verifiedAt": "2026-12-23 12:41（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://www.ucloud.cn/site/active/astraflow-credit",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/www.ucloud.cn.png"
@@ -938,6 +938,23 @@
           "verifiedSource": "官方页面",
           "claimUrl": "https://platform.modelbest.cn/console/docs/models",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/platform.modelbest.cn.png"
+        },
+        {
+          "id": "9135072f60",
+          "title": "模思 MOSS-MOVA-1.1 视频生成限时免费",
+          "provider": "模思 MOSS",
+          "amountText": "免费（限时免费调用，0积分）",
+          "amountNote": "限时免费调用，0积分",
+          "valueCny": null,
+          "howTo": "注册后在控制台创建调用密钥，使用 MOSS-MOVA-1.1 根据文字或首尾帧生成带音轨视频，免费期间不冻结或扣除积分。每位用户同时处理 1 个任务，含排队最多 3 个。默认右下角有 AI 生成水印，可通过 watermark=false 关闭；视频保留 90 天，单次下载链接有效 24 小时。 支持生成 4–15 秒视频，分辨率 480p 或 768p。",
+          "scope": "MOSS-MOVA-1.1 视频生成模型",
+          "tags": [],
+          "validity": "限时免费，结束时间另行公告",
+          "deadline": null,
+          "verifiedAt": "2026-12-23 10:53（北京时间）",
+          "verifiedSource": "官方页面",
+          "claimUrl": "https://platform.moss.cn/docs/models/moss-mova-1.1",
+          "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/platform.moss.cn.png"
         },
         {
           "id": "d880e08357",
