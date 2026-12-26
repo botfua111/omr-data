@@ -1,10 +1,10 @@
 {
   "meta": {
-    "sourceUpdatedAt": "2026-12-26 10:17",
-    "syncedAt": "2026-12-26T02:30:21.022Z",
-    "fetchedAt": "2026-12-26T02:30:21.022Z",
+    "sourceUpdatedAt": "2026-12-26 12:41",
+    "syncedAt": "2026-12-26T07:49:24.950Z",
+    "fetchedAt": "2026-12-26T07:49:24.950Z",
     "conversionRule": "valueCny 取自「能领多少」中的 ≈¥N / ¥N（人民币元）；标注「不折钱」或无法折算时为 null",
-    "etag": "W/\"free-tokens-3600-md-2669807e08d0a544\"",
+    "etag": "W/\"free-tokens-3600-md-67939fad77c151d4\"",
     "totalItems": 57
   },
   "sections": [
@@ -776,7 +776,7 @@
           ],
           "validity": null,
           "deadline": null,
-          "verifiedAt": "2026-12-25 12:41（北京时间）",
+          "verifiedAt": "2026-12-26 12:41（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://www.ucloud.cn/site/active/astraflow-credit",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/www.ucloud.cn.png"
@@ -1192,7 +1192,7 @@
           ],
           "validity": "开放至服务器承载上限",
           "deadline": null,
-          "verifiedAt": "2026-12-25 00:41（北京时间）",
+          "verifiedAt": "2026-12-26 12:41（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://somark.cn/oxr",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/somark.cn.png"
