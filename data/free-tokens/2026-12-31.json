@@ -1,10 +1,10 @@
 {
   "meta": {
-    "sourceUpdatedAt": "2026-12-31 06:41",
-    "syncedAt": "2026-12-31T02:30:21.626Z",
-    "fetchedAt": "2026-12-31T02:30:21.626Z",
+    "sourceUpdatedAt": "2026-12-31 12:41",
+    "syncedAt": "2026-12-31T08:36:02.669Z",
+    "fetchedAt": "2026-12-31T08:36:02.669Z",
     "conversionRule": "valueCny 取自「能领多少」中的 ≈¥N / ¥N（人民币元）；标注「不折钱」或无法折算时为 null",
-    "etag": "W/\"free-tokens-3600-md-fbf4468ba40f33b0\"",
+    "etag": "W/\"free-tokens-3600-md-337349b9d51ee020\"",
     "totalItems": 53
   },
   "sections": [
@@ -174,7 +174,7 @@
           ],
           "validity": "每笔到账后 30 天",
           "deadline": null,
-          "verifiedAt": "2026-12-30 12:41（北京时间）",
+          "verifiedAt": "2026-12-31 12:41（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://code.phanthy.com/work/daily",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/code.phanthy.com.png"
@@ -274,7 +274,7 @@
           ],
           "validity": "按注册日每月发放，下次到账时旧额度失效",
           "deadline": null,
-          "verifiedAt": "2026-12-30 12:41（北京时间）",
+          "verifiedAt": "2026-12-31 12:41（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://console.nace.ai/docs/drex/reference/pricing",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/console.nace.ai.png"
@@ -653,7 +653,7 @@
           ],
           "validity": null,
           "deadline": null,
-          "verifiedAt": "2026-12-30 12:41（北京时间）",
+          "verifiedAt": "2026-12-31 12:41（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://www.ucloud.cn/site/active/astraflow-credit",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/www.ucloud.cn.png"
@@ -1115,7 +1115,7 @@
           ],
           "validity": "开放至服务器承载上限",
           "deadline": null,
-          "verifiedAt": "2026-12-27 12:41（北京时间）",
+          "verifiedAt": "2026-12-31 12:41（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://somark.cn/oxr",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/somark.cn.png"
