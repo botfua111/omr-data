@@ -1,10 +1,10 @@
 {
   "meta": {
-    "sourceUpdatedAt": "2027-01-02 06:41",
-    "syncedAt": "2027-01-02T02:30:18.219Z",
-    "fetchedAt": "2027-01-02T02:30:18.219Z",
+    "sourceUpdatedAt": "2027-01-02 12:44",
+    "syncedAt": "2027-01-02T08:30:00.541Z",
+    "fetchedAt": "2027-01-02T08:30:00.541Z",
     "conversionRule": "valueCny 取自「能领多少」中的 ≈¥N / ¥N（人民币元）；标注「不折钱」或无法折算时为 null",
-    "etag": "W/\"free-tokens-3600-md-6369f633d282df91\"",
+    "etag": "W/\"free-tokens-3600-md-c279df7e9b0914fe\"",
     "totalItems": 48
   },
   "sections": [
@@ -174,7 +174,7 @@
           ],
           "validity": "每笔到账后 30 天",
           "deadline": null,
-          "verifiedAt": "2027-01-01 12:41（北京时间）",
+          "verifiedAt": "2027-01-02 12:41（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://code.phanthy.com/work/daily",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/code.phanthy.com.png"
@@ -510,7 +510,7 @@
           ],
           "validity": null,
           "deadline": null,
-          "verifiedAt": "2027-01-01 12:41（北京时间）",
+          "verifiedAt": "2027-01-02 12:41（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://www.ucloud.cn/site/active/astraflow-credit",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/www.ucloud.cn.png"
@@ -600,35 +600,13 @@
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/xiaohuanxiong.com.png"
         },
         {
-          "id": "dd2d6cd7f2",
-          "title": "微信小程序成长计划三期可单领 14 亿视频 Token",
-          "provider": "腾讯云开发",
-          "amountText": "14 亿 Token（仅限产品内使用，不按 API 官方价折价）",
-          "amountNote": "仅限产品内使用，不按 API 官方价折价",
-          "valueCny": null,
-          "howTo": "在微信公众平台进入「行业能力 → 小程序成长计划」，参加三期后在计划页面单独领取视频额度。领取生文和生图资源包时不会自动到账。每个小程序账号只能参加一次成长计划，前两期不含视频额度。",
-          "scope": "视频生成模型 pixverse-video-v7",
-          "tags": [
-            "要实名",
-            "限产品内使用",
-            "需微信小程序账号",
-            "仅限云开发内使用"
-          ],
-          "validity": null,
-          "deadline": "2027-06-30 23:59（北京时间）",
-          "verifiedAt": "2027-01-01 08:01（北京时间）",
-          "verifiedSource": "官方页面",
-          "claimUrl": "https://docs.cloudbase.net/ai/ai-inspire-plan",
-          "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/docs.cloudbase.net.png"
-        },
-        {
           "id": "c40f822aee",
           "title": "微信小程序成长计划三期送 10 亿 Token 和 10 万张生图",
           "provider": "腾讯云开发",
           "amountText": "10 亿 Token（仅限产品内使用，不按 API 官方价折价）",
           "amountNote": "仅限产品内使用，不按 API 官方价折价",
           "valueCny": null,
-          "howTo": "在微信公众平台进入「行业能力 → 小程序成长计划」报名，选择微信云开发环境。每个小程序账号只能参加一次，已参加过的不能重复报名。仅小程序基础库、小程序调用的云函数或云托管、云开发控制台可用赠额，其他来源可能扣套餐额度。生文单次输入超过 5 万 Token 会暂停使用。视频额度需另领。",
+          "howTo": "在微信公众平台进入「行业能力 → 小程序成长计划」报名，选择微信云开发环境。每个小程序账号只能参加一次，已参加过的不能重复报名。仅小程序基础库、小程序调用的云函数或云托管、云开发控制台可用赠额，其他来源可能扣套餐额度。生文单次输入超过 5 万 Token 会暂停使用。仅企业主体的小程序可另领视频额度。",
           "scope": "生文可用 hy4、hy4-flash、deepseek-v4.1-flash-1214，生图可用 hy-image-v3.5-preview。；Hy4 flash",
           "tags": [
             "要实名",
@@ -638,7 +616,29 @@
           ],
           "validity": "资源包自申请成功起 6 个月有效",
           "deadline": "2027-06-30 23:59（北京时间）",
-          "verifiedAt": "2027-01-01 08:01（北京时间）",
+          "verifiedAt": "2027-01-02 12:44（北京时间）",
+          "verifiedSource": "官方页面",
+          "claimUrl": "https://docs.cloudbase.net/ai/ai-inspire-plan",
+          "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/docs.cloudbase.net.png"
+        },
+        {
+          "id": "6b77a517f8",
+          "title": "微信小程序成长计划三期送 14 亿视频 Token（仅限企业主体）",
+          "provider": "腾讯云开发",
+          "amountText": "14 亿 Token（仅限产品内使用，不按 API 官方价折价）",
+          "amountNote": "仅限产品内使用，不按 API 官方价折价",
+          "valueCny": null,
+          "howTo": "仅企业主体的微信小程序可领，个人主体不能领取。在微信公众平台进入「行业能力 → 小程序成长计划」，选择微信云开发环境报名三期，再在计划页单独领取视频额度。领取生文和生图资源包时不会自动到账。每个小程序账号只能参加一次成长计划。",
+          "scope": "视频生成模型 pixverse-video-v7",
+          "tags": [
+            "要实名",
+            "限产品内使用",
+            "仅限企业主体小程序",
+            "仅限云开发内使用"
+          ],
+          "validity": null,
+          "deadline": "2027-06-30 23:59（北京时间）",
+          "verifiedAt": "2027-01-02 12:44（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://docs.cloudbase.net/ai/ai-inspire-plan",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/docs.cloudbase.net.png"
@@ -1016,7 +1016,7 @@
           ],
           "validity": "开放至服务器承载上限",
           "deadline": null,
-          "verifiedAt": "2027-01-01 12:41（北京时间）",
+          "verifiedAt": "2027-01-02 12:41（北京时间）",
           "verifiedSource": "官方页面",
           "claimUrl": "https://somark.cn/oxr",
           "logo": "https://cdn.jsdelivr.net/gh/botfua111/omr-data@main/data/free-tokens/logos/somark.cn.png"
